@@ -1567,5 +1567,53 @@
         "en": "Tea is not required; water or juice is also fine."
       }
     ]
-  }
+  },
+  "mindMapGroups": [
+    {
+      "title": "入座与用餐礼貌",
+      "pinyin": "rù zuò yǔ yòng cān lǐ mào",
+      "englishTitle": "Seating and table behavior",
+      "sectionIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "summary": {
+        "cn": "长辈先入座，吃饭不看手机，嘴里有食物时最好不说话。",
+        "py": "zhǎng bèi xiān rù zuò, chī fàn bú kàn shǒu jī, zuǐ lǐ yǒu shí wù shí zuì hǎo bù shuō huà.",
+        "en": "Seat elders first, avoid phones, and avoid talking with food in your mouth."
+      }
+    },
+    {
+      "title": "筷子与夹菜",
+      "pinyin": "kuài zi yǔ jiā cài",
+      "englishTitle": "Chopsticks and serving food",
+      "sectionIndices": [
+        4,
+        5,
+        6
+      ],
+      "summary": {
+        "cn": "用公筷夹菜，别人夹菜要道谢，不把筷子插在有食物的碗里。",
+        "py": "yòng gōng kuài jiā cài, bié rén jiā cài yào dào xiè, bù bǎ kuài zi chā zài yǒu shí wù de wǎn lǐ.",
+        "en": "Use serving chopsticks, thank others for serving you, and do not stick chopsticks into a bowl of food."
+      }
+    },
+    {
+      "title": "餐后礼仪与饮品",
+      "pinyin": "cān hòu lǐ yí yǔ yǐn pǐn",
+      "englishTitle": "Finishing a meal and drinks",
+      "sectionIndices": [
+        7,
+        8,
+        9
+      ],
+      "summary": {
+        "cn": "吃饱了可以说“我吃饱了”，离开前先告诉同桌的人，也可以喝水或果汁。",
+        "py": "chī bǎo le kě yǐ shuō “wǒ chī bǎo le”, lí kāi qián xiān gào su tóng zhuō de rén, yě kě yǐ hē shuǐ huò guǒ zhī.",
+        "en": "Say you are full, tell the people at your table before leaving, and choose water or juice if you wish."
+      }
+    }
+  ]
 }
