@@ -1727,6 +1727,24 @@
         "question": "你喜欢李子柒展示的生活方式吗？为什么？请用至少两个完整的句子回答。",
         "sampleAnswer": "我喜欢她展示的生活方式，因为它既简单又独特。她的视频让我看到了中国传统文化的魅力。"
       }
-    ]
+    ],
+    "submission": {
+      "viewUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdbUVZ1Q58cXPuPXGlee9nHjUSQDt4NbEuHmbARlMEfK184GA/viewform",
+      "fields": {
+        "name": "entry.1909031695",
+        "class": "entry.1973365849",
+        "lesson": "entry.1703992047",
+        "completion": "entry.323818972",
+        "score": "entry.1212641146",
+        "mcq": "entry.2078959764",
+        "saq1": "entry.1093035305",
+        "saq2": "entry.2038283067"
+      },
+      "values": {
+        "class": "Pre Ap",
+        "lesson": "第五单元 课文二",
+        "completion": "Yes"
+      }
+    }
   }
 }
