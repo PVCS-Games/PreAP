@@ -1,0 +1,1732 @@
+{
+  "schemaVersion": 1,
+  "title": "中国网红主播",
+  "sections": [
+    {
+      "title": "网红现象与报告",
+      "pinyin": "wǎng hóng xiàn xiàng yǔ bào gào",
+      "englishTitle": "Influencers and the report",
+      "paragraph": [
+        {
+          "c": "近年来",
+          "p": "jìn nián lái"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "随着",
+          "p": "suí zhe",
+          "d": "v:along with"
+        },
+        {
+          "c": "科技",
+          "p": "kē jì"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "发展",
+          "p": "fā zhǎn"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "现象",
+          "p": "xiàn xiàng"
+        },
+        {
+          "c": "日渐",
+          "p": "rì jiàn"
+        },
+        {
+          "c": "普遍",
+          "p": "pǔ biàn",
+          "d": "v:widespread"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "而",
+          "p": "ér"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "也",
+          "p": "yě"
+        },
+        {
+          "c": "越来越",
+          "p": "yuè lái yuè",
+          "d": "g:more and more"
+        },
+        {
+          "c": "流行",
+          "p": "liú xíng"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "尤其",
+          "p": "yóu qí"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "年轻人",
+          "p": "nián qīng rén"
+        },
+        {
+          "c": "当中",
+          "p": "dāng zhōng"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "王老师",
+          "p": "Wáng lǎo shī"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "中文课",
+          "p": "zhōng wén kè"
+        },
+        {
+          "c": "上",
+          "p": "shàng"
+        },
+        {
+          "c": "针对",
+          "p": "zhēn duì",
+          "d": "v:to focus on; address"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "和",
+          "p": "hé"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "进行",
+          "p": "jìn xíng"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "讨论",
+          "p": "tǎo lùn"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "并",
+          "p": "bìng"
+        },
+        {
+          "c": "让",
+          "p": "ràng",
+          "d": "g:let; cause someone to do something"
+        },
+        {
+          "c": "学生",
+          "p": "xué sheng"
+        },
+        {
+          "c": "以",
+          "p": "yǐ",
+          "d": "g:以…为…: take … as …"
+        },
+        {
+          "c": "“"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "”"
+        },
+        {
+          "c": "为",
+          "p": "wéi",
+          "d": "g:以…为…: take … as …"
+        },
+        {
+          "c": "话题",
+          "p": "huà tí"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "一个",
+          "p": "yí ge"
+        },
+        {
+          "c": "报告",
+          "p": "bào gào",
+          "d": "v:report"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "对",
+          "p": "duì"
+        },
+        {
+          "c": "一些",
+          "p": "yì xiē"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "比较",
+          "p": "bǐ jiào"
+        },
+        {
+          "c": "后",
+          "p": "hòu"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "决定",
+          "p": "jué dìng"
+        },
+        {
+          "c": "介绍",
+          "p": "jiè shào"
+        },
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "下面",
+          "p": "xià miàn"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "报告",
+          "p": "bào gào",
+          "d": "v:report"
+        },
+        {
+          "c": "："
+        }
+      ],
+      "translation": "In recent years, with the development of technology, internet celebrities have become increasingly common, and online hosts have become more popular, especially among young people. In Chinese class, Teacher Wang discussed internet celebrities and online hosts and asked students to give a report on Chinese social media influencers. After comparing several influencers, Liu Yue decided to introduce Li Ziqi. Here is Liu Yue's report:",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "为什么？",
+            "items": [
+              "随着科技的发展，网红现象日渐普遍"
+            ]
+          },
+          {
+            "label": "做什么？",
+            "items": [
+              "王老师让学生做报告",
+              "刘月决定介绍李子柒"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "cn": "随着",
+          "py": "suí zhe",
+          "en": "along with"
+        },
+        {
+          "cn": "网红",
+          "py": "wǎng hóng",
+          "en": "internet celebrity"
+        },
+        {
+          "cn": "普遍",
+          "py": "pǔ biàn",
+          "en": "widespread"
+        },
+        {
+          "cn": "主播",
+          "py": "zhǔ bō",
+          "en": "online host"
+        },
+        {
+          "cn": "孝顺",
+          "py": "xiào shùn",
+          "en": "filial; devoted to one's elders"
+        },
+        {
+          "cn": "山村",
+          "py": "shān cūn",
+          "en": "mountain village"
+        },
+        {
+          "cn": "针对",
+          "py": "zhēn duì",
+          "en": "to focus on; address"
+        },
+        {
+          "cn": "勤劳",
+          "py": "qín láo",
+          "en": "hardworking"
+        },
+        {
+          "cn": "报告",
+          "py": "bào gào",
+          "en": "report"
+        },
+        {
+          "cn": "善良",
+          "py": "shàn liáng",
+          "en": "kind-hearted"
+        },
+        {
+          "cn": "能干",
+          "py": "néng gàn",
+          "en": "capable"
+        },
+        {
+          "cn": "目前",
+          "py": "mù qián",
+          "en": "currently"
+        },
+        {
+          "cn": "平台",
+          "py": "píng tái",
+          "en": "platform"
+        },
+        {
+          "cn": "拥有",
+          "py": "yōng yǒu",
+          "en": "to have"
+        },
+        {
+          "cn": "粉丝",
+          "py": "fěn sī",
+          "en": "fans"
+        },
+        {
+          "cn": "场景",
+          "py": "chǎng jǐng",
+          "en": "scene"
+        },
+        {
+          "cn": "高楼大厦",
+          "py": "gāo lóu dà shà",
+          "en": "high-rise buildings"
+        },
+        {
+          "cn": "田园",
+          "py": "tián yuán",
+          "en": "countryside"
+        },
+        {
+          "cn": "展示",
+          "py": "zhǎn shì",
+          "en": "to show"
+        },
+        {
+          "cn": "打动",
+          "py": "dǎ dòng",
+          "en": "to move emotionally"
+        },
+        {
+          "cn": "独特",
+          "py": "dú tè",
+          "en": "unique"
+        },
+        {
+          "cn": "魅力",
+          "py": "mèi lì",
+          "en": "charm"
+        }
+      ]
+    },
+    {
+      "title": "介绍李子柒",
+      "pinyin": "jiè shào Lǐ Zǐ qī",
+      "englishTitle": "Introducing Li Ziqi",
+      "paragraph": [
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "-"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "传统",
+          "p": "chuán tǒng"
+        },
+        {
+          "c": "文化",
+          "p": "wén huà"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "\n"
+        },
+        {
+          "c": "同学们",
+          "p": "tóng xué men"
+        },
+        {
+          "c": "好",
+          "p": "hǎo"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "今天",
+          "p": "jīn tiān"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "来",
+          "p": "lái"
+        },
+        {
+          "c": "给",
+          "p": "gěi"
+        },
+        {
+          "c": "大家",
+          "p": "dà jiā"
+        },
+        {
+          "c": "介绍",
+          "p": "jiè shào"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "她",
+          "p": "tā"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "YouTube",
+          "p": "YouTube"
+        },
+        {
+          "c": "平台",
+          "p": "píng tái",
+          "d": "v:platform"
+        },
+        {
+          "c": "上",
+          "p": "shàng"
+        },
+        {
+          "c": "拥有",
+          "p": "yōng yǒu",
+          "d": "v:to have"
+        },
+        {
+          "c": "数以万计",
+          "p": "shù yǐ wàn jì"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "粉丝",
+          "p": "fěn sī",
+          "d": "v:fans"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "最",
+          "p": "zuì"
+        },
+        {
+          "c": "喜欢",
+          "p": "xǐ huan"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "网红",
+          "p": "wǎng hóng",
+          "d": "v:internet celebrity"
+        },
+        {
+          "c": "主播",
+          "p": "zhǔ bō",
+          "d": "v:online host"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Li Ziqi—An online host of traditional Chinese culture\nHello, classmates. Today I am going to introduce the Chinese social media influencer Li Ziqi. She has tens of thousands of fans on YouTube and is my favorite Chinese social media influencer.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "谁？",
+            "items": [
+              "李子柒"
+            ]
+          },
+          {
+            "label": "在哪个平台？",
+            "items": [
+              "YouTube平台"
+            ]
+          },
+          {
+            "label": "有多少粉丝？",
+            "items": [
+              "数以万计的粉丝"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "生活与视频内容",
+      "pinyin": "shēng huó yǔ shì pín nèi róng",
+      "englishTitle": "Life and video content",
+      "paragraph": [
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "一位",
+          "p": "yí wèi"
+        },
+        {
+          "c": "年轻",
+          "p": "nián qīng"
+        },
+        {
+          "c": "、"
+        },
+        {
+          "c": "孝顺",
+          "p": "xiào shùn",
+          "d": "v:filial; devoted to one's elders"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "姑娘",
+          "p": "gū niang"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "她",
+          "p": "tā"
+        },
+        {
+          "c": "跟",
+          "p": "gēn"
+        },
+        {
+          "c": "奶奶",
+          "p": "nǎi nai"
+        },
+        {
+          "c": "生活",
+          "p": "shēng huó"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "四川省",
+          "p": "Sì chuān shěng"
+        },
+        {
+          "c": "一个",
+          "p": "yí ge"
+        },
+        {
+          "c": "美丽",
+          "p": "měi lì"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "小",
+          "p": "xiǎo"
+        },
+        {
+          "c": "山村",
+          "p": "shān cūn",
+          "d": "v:mountain village"
+        },
+        {
+          "c": "里",
+          "p": "lǐ"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "勤劳",
+          "p": "qín láo",
+          "d": "v:hardworking"
+        },
+        {
+          "c": "、"
+        },
+        {
+          "c": "善良",
+          "p": "shàn liáng",
+          "d": "v:kind-hearted"
+        },
+        {
+          "c": "、"
+        },
+        {
+          "c": "能干",
+          "p": "néng gàn",
+          "d": "v:capable"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "她",
+          "p": "tā"
+        },
+        {
+          "c": "能",
+          "p": "néng"
+        },
+        {
+          "c": "爬树",
+          "p": "pá shù"
+        },
+        {
+          "c": "、"
+        },
+        {
+          "c": "骑马",
+          "p": "qí mǎ"
+        },
+        {
+          "c": "、"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "秋千",
+          "p": "qiū qiān"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "还",
+          "p": "hái"
+        },
+        {
+          "c": "会",
+          "p": "huì"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "很多",
+          "p": "hěn duō"
+        },
+        {
+          "c": "好吃",
+          "p": "hǎo chī"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "中国菜",
+          "p": "Zhōng guó cài"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "视频",
+          "p": "shì pín"
+        },
+        {
+          "c": "中",
+          "p": "zhōng"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "总是",
+          "p": "zǒng shì"
+        },
+        {
+          "c": "穿着",
+          "p": "chuān zhe"
+        },
+        {
+          "c": "漂亮",
+          "p": "piào liang"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "传统",
+          "p": "chuán tǒng"
+        },
+        {
+          "c": "服装",
+          "p": "fú zhuāng"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "展示",
+          "p": "zhǎn shì",
+          "d": "v:to show"
+        },
+        {
+          "c": "怎样",
+          "p": "zěn yàng"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "各种",
+          "p": "gè zhǒng"
+        },
+        {
+          "c": "美食",
+          "p": "měi shí"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "她",
+          "p": "tā"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "视频",
+          "p": "shì pín"
+        },
+        {
+          "c": "让",
+          "p": "ràng",
+          "d": "g:let; cause someone to do something"
+        },
+        {
+          "c": "全世界",
+          "p": "quán shì jiè"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "人",
+          "p": "rén"
+        },
+        {
+          "c": "有",
+          "p": "yǒu"
+        },
+        {
+          "c": "机会",
+          "p": "jī huì"
+        },
+        {
+          "c": "了解",
+          "p": "liǎo jiě"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "传统",
+          "p": "chuán tǒng"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "乡村",
+          "p": "xiāng cūn"
+        },
+        {
+          "c": "生活",
+          "p": "shēng huó"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Li Ziqi is a young, filial woman who lives with her grandmother in a beautiful little mountain village in Sichuan Province. She is hardworking, kind-hearted and capable. She can climb trees, ride horses, make swings and cook many delicious Chinese dishes. In her videos, she always wears beautiful traditional Chinese clothing and demonstrates how to make various delicious foods. Her videos give people around the world a chance to learn about traditional rural life in China.",
+      "mindMap": {
+        "images": [
+          "data:image/webp;base64,UklGRhYiAABXRUJQVlA4IAoiAADQaACdASrKAHEAPk0ei0QioaEZPAZcKATEoAtzdVrnd6CI/lPxG4X3Q8w33zvy/9L1jf3X0hejL5i/N69MP9+6bz1iPRP6Yz/M5PjKj3N/gvAnxce3P3X9zfXuwd9YmoR8z/C38f/EegH/d8Ffi39CewX7N87H7Dsr9u/1noEe833L/seHL/yeiH2S/7fuA/rh6V/8Pw0fxP/I9gb+pf5D/2f6D2YP/j/degn6v9gz9iPTq9lf71+zL+6IhefyYPH+PTvgcI4NieiFQ+ItNsJWBQ8H4qBWyOmW8iu0CSuAYjqL4BX5E5BS+EtxvvG3llSZNagMPCmTtbE25s6jIaITfGmeGRcYx/TEJ66lTe//VjfQmQRsft0g+J9GpdGXLpZeAmwMUV/gb3hRCiOi4qHiKfgY0zG15uwQa9HJdvk7XOvdum6e84G+uI+JtuF9/ZBC/Ty5j0rYgdXctqbxTER/1Of49KolccaNnsP9CjLaCLVTLpyCQVTiX7gOFAEG1ukNTL9L+OMUcmMyLob/jOYxhyGx7KSVrj+2jyKpAaKTzifbf4t7XaBZDfytWuI587aa+AnkD3djfODqXmctKzBcWpvQtvUM5oB0C2ytj5RV89WLIBPoXiJx7XWfrOYzvtZpw8PS9hhA5JaPDCJS/x/pPdasQdKNpRRt0ecMn+mCncPl8iKPGEduAkzshP+SuzNee83OJF6MMudu6HNChSoV4MUr0b1TNNFntfcl7r9ZT9qyBpCTOdy9BoclJJ8jweKTXlOH/JofeQyzKJnSh+vFDXrybSHTUSwQ7pbl2fLuEUc1EA9clHjqSpyXzEOxkt8U3pYvL9Hu/DB+IYRZVV5G2im1Np3+KM7bx28BpVuKzmfcw2EuNkFd/L893x7iQa6I3+EXvBlkSBkiTS2b1LH6ZxdRekqD87RVee6DXFGxdDUO28iB0one+Xglx+ibwZKqAER/YB7BVwmUYqbmXwjf0rSSnRsPdlEdy2zaHkNHe89ojJNCsdRknLSUGohKorj93W6d/mESvFpwKzWVoirHljNd5yDtgtdKnxqgGEGa5DKCZUwQ9osD5Bs1EgSudXFBnsW6IN150/vspLqDGOsFJ3rMSbdveoDiYMuGoQIIAP7+wN2lWD+qseXA70Od8V2ErI+PS12pQi9asUi7uB4JnRKDsgW7rVKrGa2lZwkY4SePlm3MyYkPPKyZ6yrjo/ilhCZX31PIHbKwYnlR0FKi7UN+ED8ekxHN+M0Yn9dH5nub7JH2bTQAMwFGUgzseBImaI0SML/fqPXeFIBLeYDIJ2aU0DyNkqpkgvW2SFiVggYw3x55HVW3PK3dah++dV415CPDRPV812OXPu8OCQzYOcgXFCnpssONlM44qAQPGmGnrBLo2Jkh3solMImHpSt/HR1cMwsNKSLTF3F36iFJR8unwyxfGZHxKbB7YGq6Ozv0UyaN4BLkKBCu7EX5xj9BDy3GQ1L+pI+ktXcjJQ4E5XP81YyGTKtkTmj7vIVtX5OcjKDdpz06uHuzF0o1Xln2QZpxAfUUhsEkSfroPs/ECA3oKhJBasVlwzrX6/GJf2KhupoMOFyBCoQdWuRzD/EDasrDdUpEwtxGwh3xoT7UxLdVxVKL8o89abQpJLwV7Vy/Rnr4t68TDvUymXUc0gZw7JPqzmsOXe55ERu+UWmtfRgMgnRwqqAsO5EW3EXQlmKNx9UOjB+mJ7K8ig7P+DoTlXZLnvA9NkNbAK46sFtQ0w5rQAOiFLaX/xGKxXUKMfXj2RWJVqPDd4hhQWGKwbvOXy9/Yjq2NCtnCZPd6mg1LkM00LjxwC8PkMsUWpDc4fHihATpED0XFJIG7Oug7gKeks4qz8chqINpxOSoKgDhXDDdqYI8oUyhrWB30aZ6wmGq+dGrCxCFuth9vpeissMkrdHHyJ6s7Yfm9ctEzp4/N5KCztDzweIpe/MRwbHY0gF0a0Jhimgz3AU2Ps+v6myrQZBzch+6X/6L0oXQfbGJtvKred4KLpvdJLXiXbIg5dNqE5by2U8iuHZTdJQNvFxZavSRKaS8AM4uLpJsm6c8gOm42gZnHkSmq/abFarCZJHmOS/RYv4iy36JzSlv8wJOAEdAkKUne1vyj9DHrNuhyY9/8kXt8TVHezYtlrxHpJzHi77Wcak4xbLXUYpaWckYlZhHGvYv2J7ybx/JV/Cm2ApEtNFyFkGDCjoPEs730HjmmoopD3Z4lQoJtSoE/zlJ5IzFEsY7qGZZwFMWJlgh2heSFfNR9jiM8zy+z5UgukCdVdf1ZEgoZvvfF71zzKZWUm+nzQ3KV4RnvGoH8iYHxNK7TGECETbWCteFy+8xDJXprHAL4xM765ODXR8EywYetl3opWN+/lVLKgQJKISzmO8Y8nF6WCmCT3LYzAtG1yGiO/vTEzN5S0BtzQCZqfgVy418f1PfhRGQk/8beFmviJfpFYBWBLc2X1/dDuIcyJ2hPfsfBgfk+CQDrpA5mbKbAHPQ06aQLgV0pLjz21gYRHBgBX1eR6UQTWbv0FeipJdtnAVes/NE6p5J5Y0DrRpPDKEcicEMnfZ+Y8o5H6ifRvd5hAnVhylxRdO1Z/epUA3dUVsAIrSJxU1u+ZGibxGxHAZeF0Q+bdPjt/WAdRB3HicQ214Kk3+HABXLkOwJ7fmhUxf4eJaDKW4utjWNwXzq3Xw71TIzanatxKGUcmWGDVQ12q72r6xPE9kDKJn8dL8Pg+pHcXoLJ4xloruLkgeR4RYw8EmDjYjkc9S1oTTDVdzWqYud10XRvNFvAbc3tnECT2WwzRX3h6JY53WhiW03P9dO4Ot29A2K08br8YaRiK44Z29ROAoQLCSy/97l94HXLL0C/hQzFUTstFhwNmBPPqlL4W8r3gM11gKBeNHq6vHJq72k07v9i1pjER/EBjFOa1uD8Q1C+wJwPX7a3aM73Eu8AWTO3h5eDxJyPCXORNjR8w2P9DMO0ldesp2pCy7WoTx3hDW15g1e8Ax0a6DQm61+y03fHkBYOtyJPi1ky6AYKz8mS35DVA8F8ypXDO3067G6IS+hZ2JpNQzkXYp6ZUrYkH+xBsAHcnwHHL30Ay3kaIxi6N8Z40wwdOZSkj6LCuXWyzvVWTrO4+5+Y2nAk56ZsYVMdroDKKtImes4Kluqrc8crltJ/eJU46zZ/DP/Z54z1FmfU/RerFuboOuDcUC9nENj30AQVCW4iPOOeCZeWj0ZQ3bLvuEqbUrCqQxBDPuSRao1I68QySPl1O+YNmVV2q8YLVgbIaeE5GoUG7+5/9wzKmsG8dQeVlQbXHAMDTptKSUUSatpm/PcFSK2kC85Vs63v/E0vU7IeydHMoNku4pWj+INSLY0UTpqHjYyZAyTUMsELugfUGCAwAZZk2zkYYJ9Ee0pDh4vsYHA6fnFOkFTFEXzKpge0QQEsTbc0dxrpx3yWCzbDiwpjOr3NChxstZsDavOLJhuQMfWK1r/vw94rECIBLokyyj9vbtlstKNTp7rwu6MDvUstvienmHhmZcLXr/xhFwaJthqIi6G2Q5jdtz/x8tX15VcjxJpdd7lfzYOMldzoaq7oNq+gfVmIJMogP+L3Z1ZsO93haOinjMt76fKotSK+F+l+XYU2wy7GmQ6A9l9+iAbaLaBY13CB0lNeQS6rZvUeZhs4shKDg22713BOvRiuSk+u7sDInI9WmusxBsy6cJN6BBKq5InUvMR29XHoapqaKi5enpPszEuHGdmJLVrS/0qsnPkeJ1CQA7ennPzMm5OJ7ix85ND2wLi6dTAz5Xh1ncuBxOczWDW4RSw3hRG45vIG/XELYJBOtLeaJF0H8HOaVst9rOlRJB6k9Z28dVLofeZgpkLLUl751ReiHHOMZhOlKqV0nqNh2pedAfyE9IDheK8v9pI0V2fO9u9ovaIDyifsALPHJyY9/wfL/5XN0b9Z0WrrTZk6QDew1OPLO6ZoCfNlTh0MBSMzHi4YN0J97d7g6BKA4LW4rX1wgmy/A9yEGz+rLY9vxKxafBYyQSACHfJA3lpVXqNO3aU3cjkM/Ifci4xnWr543zrOoaU1IYTIXlFDINB098L0lmBJSPEacDbC9CY5lV0LZXiV6U2Qvx8YyKtsygHTNMzM6siF1ltB3K6zOwR/tCMLTy68MnC4UQQs0NEkwtiLnBFsb40UUybgnSrsd2TRDuhFwRWeuSmMtuahtTqVDBE1iWCtXOljE2i8rm5yFTsaQPtpfqXfa4xv13yEUlF3YMdVIcrSZiNyyNuLnb0f1r2IKD0zYb6plwdlxJ1dFmuCQSXE+1qdVnP+0arAbBkVVBCdj9iiL4sVN2EKAjruHkK4n2W0u0Eb/u+8C5gEqrfU6hJmM8UdJvdS9SlL3r37FrfG/8y67FuuBzMoxF7b+E64zZiY5+5L+Fm67xcG8zJsLKMenO5foivlunMu1Okdlys5mrHDm3+dhvh8ncOgWtJzD/mvrRrQONbWTs1C+xxSZ3ZTEr4Bx/Ywc7d6JlDKXPfntWJCMu3YLGs/ARIY7T14UJUoNud8pLe47snvAU4Nzc1JFXBs0JZ7VKVZhJz+8vO77gK+DIDkq0NCiQ/kSa6QR+O0IHTm6ACS7tM6m/0UL0SOtNoAR6Cx2jDXYfLHjF89ysoGAL+lB8tzKXden2lMHdLc8cHY5VvKlAzTH2UzwX2Hx2emzAdXegu71XxL3yPpoiDMoSljBM2qP3lR88K37xtQ8F/Z9/9VinqEdgEH+xkj36xbDY/Avkg237uyJRkvVvqgAT6pw8l3NY/iZ6GbGiNeAv7gSEUMVDJlcjcTbdGlrH9M6VUw2VAR0FRVJX0MVnGc2KAoesm8aqL2Br6a51L+EyNPJr0NPT7nnqOmugOm4IUogIj2kCR5lxlkapKLnRrFVu8pYSwFHNJL6zrPkACxeNRuiMujBtHadEopMmFCFBs0nHEvVlu/Thy2TS8NPzaHbff1t4N/j64PHLQqrF2O9IMZAauYazpyHsQNzL59CXCr0JvbE52cnkNOMnUvzFPmJBDN3YVNGuy/0DfGW40SwKoHLMIYesUYj7U+CINiAbLbMi79XCpoZBI271TQCip7G0jvFNkq+3jHAZIZBHd7lHh5Lo+XpvEtTMwiyf5kHIpuQ/KS99rPMrjsL7ez/ReouE66lTmbm+pvnHEo7DI3b3ZeI7cSoaLUnLEdEj4Tk4uCGrHbpW5RGlYjrXHOP6dtlC0ftaGzUhwst3xRWe+V9FcsIMPTcutyFaaS0fosDa0v/ryWAJZQKlKr++tlgyJq6n+MhM50tACby8J+5Y7o4eMqdwZMLm3wmOHny2qyZT91iL/G6YABMLBtIKpWPU1oHeyma5AG7ScbN9hnedx3Es6GStUkXJvy9Rc4sPp3VZTCNY7OsXzqV6lX5NVsZYx0pIzFNaODQ+tjg6Qblmx/ItcPOBfla1Z/0xKwG7kEwABXjM1x3RaNck3UMRrlML1g5bgVrtqkczM1ZilN5rUhsl2OTIIFL1wenQaGxThsn4EivA2xOHeFGdXTKO0MnXNo0gr9vbyn/XxEw3nUrG4EhPMIdJTsklMIIYvufdVIslduRGIfnXdOt/mml4tZPH1i3Ki3E5u8ZxpPKSeI1mIbkVjp8gZlx1xnKZplEaVk46oCR/kGQeSjqwTDqx0x+G7OeJmacNyf6bZw6+zOsRnRInReklScXsPH+M6WldPMfLzn/GDLZu8tyNRT41QHA3L5g9GbtbY9oXkWPfLE+anpXKcKIhuoN+l5SngE3hebO8kjrpOeoGf+z6ReYLL+gRX6+iMQi++RTK2MaX/Gm3QViDxXIASUEr7PFkTnd965mXTB7H222PzPQoO8jfFOJ/Oqeb3oaJqYsx547ZeyRsdaC8rWqR0doNf5kAxZrhsf3bVurD7/fhSoHud+1iGDvtp8L4PTpSAtNeWO0/S1yMpsr5cTHbMda5BZPfS1ZQpmxupyIgmtDue0h24Pp4z+vf1gqf8yrGRHclAj4ihdG7GD7HfnkFqusTH7RHklOe1PmDUlfkRoWJSCPyct9QBRmnqXtzXkkycFL1kph2W0wN88M91dPcLYq5bxTDr3sLdqRLjIjmYvPe4yHznQynuxOT0WEF85STa/CaLS3yXd/Iwy0XYp9iuYiO78YrKPrkemwLjUSmJLk5dnm381VjddBLfVMKk6hh9/FjJQhbJesR/VyW8mGG7/GiwmBmLQkc+9MwEbSyECyyi1oEWcrLfQpq80BTLNJmTcaPlk5mMwzfBb1EczRL+ERabW6LVUMKTSFIOLaNndGc1CrddwxgAemH7e0iqOZfMRtnTN1/pQ9lJ9YpYAsTZTm/5Vha63N0FtFnkJw4w5gIs6rRCVeSdOvlnvrUhjkQfQ9QQdlNWAGjcUDvMBpY5DKqe4EF6ADN/R13YBKOOgNRxgGJDKSvj2QsadALjqckw7N84dqww2ciyBCmms5bNyhjvfr0NUoZOGUhANxw9F/KBYfxoN8a5L4R8HdaShK/TsuEDiy5d33AQEp10C5TetKVkowtRGwF6TSw50l1WI7pSAC3Ia2Tm6v/0hX5QC0ClvZ/I14IG6Gq1rD9BrdT2/dnGACVjy+E8rh4FsD85+k+3xgNZxAltAP1Gg9sQUT+35IzDG7qInsFRTVe9nuQ+eAUEMFaVugTU0pJLVxzNM0IKFbeXUO0+6h/Fc1mRqvvtGbHsilNnLKLKq7j8Os2XhheE/9nZzxpQ2nSYT63NHxN1pvOWB9iyYpc4VIpOH8MXtehBCMcMkXPtq4Ua1NrX3tFWQeMSzWT9jqDSLa3wg86tnhNtYXbYGXIwZ8myGmbeVOQ0Mg6UB+mgga75dmFl3/gOzAEQS5oS8MVC/NagR6u0rlPYKu0moxvROAEpOUud7Tg/4mtbqyuL5TVnl3BH3Ptn9ZJuRJ/BNkvkr7EOkK8D4bT6Jrn/KmddQXhTp/tRpO12FLvnTA+SRGQ9AuU+wkd0ahsBQovPrQUAm9ZelMzuPJc+m7Ou5lJTnOoiixsXJYW3AsD5nNPCNyTIrD/N2vr3AE01IWCpWLd6TFnr8sXy2xXiBESozC4s3DDYb9VIJTHydHmMojTORMYhZklrCS7eTavc9XhqcnGaYJu7bBoap0MiyH1V4g135wYUNP2VgxhMfVaVKQjDs/G9OPXmB7nFEyh+kk2H5in6gZcPj0oh0F8AYgju9ROSWcGYWRmIprxGKXf0MJ5R1MkJA2mJOveiIAKvuMGZgtv7Llmwa5YhKiWjNstuLEVYizXoKux6jsnoCOvqL61OxuJquDtIUNFWbphmo+14CwaEtZs4UwaMAzvsquWJkARRXsQYbNZoD63cwze5lvIW6JU9M/guZHZcHlAelyCR5JBxW0C7tdj3to7Xxm/nImKYT9vehh/0/N/jnIPamlSUHsLlcf54vyNahtrn83QTKNTSWN0RYP0qay8Iq4UekgA/xupa4t76f7jv8F0LvnAah0+mLr+20p+FWa4owGTQkKYQDRuAC9L0Ux7q/hqX0WEk93tAq5/v7MR6/GkMeDzQuPbey4FMwtNPYLf/GWaE6PTg3mlE1MqlgxV9ZE19CgCNE7k+RS2BbrStKnhe7lRQ5sCpo2ttQwFQ49Ldzz3zjG31IkxwHI0qPmNDUahVpvr/AHMHuZnki67scAmJbiNurEZE3uDHgw06PHMgWF5HT680LH4F97kFooLQRPcVAb+eu0Z/k1fhxuTXDHcR3TShLxrw/faDYTBpd69tnPeo6V/Y7rEC7vK9H+lYs7FS1IgqYxnsuz7dGyFHvrCighQ/63OXDWvbxkZPWTqcoVqnvlrejlDq7E3A7aRiaknCgxisTMOBxvAezXvjOm6sH8qpZs/OTw+q9mOIDbTIWBTfu2r9o1yQaYm/Ux/UVZxRUVL6S/2qM3Ezn9wGbfu4+M1J4RFA4i7RR4LjN/os8OWxqFwVuUc89iMM/UeICGQS0xFDEkYbi+f3P6yAT1gA3AMUGLyu5Y+tKM3fUrQIIkfN1trso0l3CUPiGZNTUNFm7k4rcp8w9C2Pq8ZAiE7O2StLR5I5oJJyJg0iaIDCpFKxUCriZjXMdRlxqiVw2UEJpHJhd4GPm/ybI7I5IvK+e0Yh2YRuTGcRGCJM+Ih8na9uVzwTE9+v1KvbJk6YTcScDd2bpkpGWNJI5KX+Knmad2oZu5T7nfcs1lqhWzHB0K2dpB8Vsg3at2zcA9k/4ftCZCMT45CIzKJN1f31hjzJkxUJVl9iY0Z8QN3zqL3dufopFrYw0ycKaiyarRK/JPCo5SUBxBjJUSRyTkJCaArJ/2ntK+ubG65XudUVH+Hl6w7MfDsUAcE96GCkxbUvVO5kqrNMlY20KmFPqT7MccWz4PnXYok1Ja/KD5bPPA3iFEVBeUl9VkKM8MuJCvzcmPgfiaexLGygZdx+XWNfKRYlKTdc3qMK82U2ERKNq0MrX0jrVDJ/YvxVlQ1Bu7tjnjiUCg0sTX52PF6HLWnwkO/kUeeoY7ZxJy3j74pJg9pVEzKodgnSWw7W21t+enGiBPQvWz2tRVer2cARnYQ1uvdDYaFiUxZlvnZdf2ZkFfstWbjswiUH76jWDds4W4+9wG7qmKRMXz/uw8bQHRHItOnxJUwRbvACkG9J2KJJ9rsu9KYwgfI0WITte+AQeBY9+HoiCEV9ATrPGQsJ4KKONb4WSxfkoCi1yzvy/Z6eMO5fXJjtY04CMSXr8NqnG7c7cZ+YGwcEU8SH9Zx+0nUCegf9qQl+gWeKLkWDpyIa/PglahyWjXBX+x6yBFC+TOwaRT5L72VFhmDHmO3RstwHr3fMBOgwFuZi6GW4b+sEblPsQhRnXJeU2gTZk29RasmevfAfXUvHGWqc5r1yUEo5AQVEYdbcY5mqVHfiduGHhmRg8Lcbvz69yrkeyfCWDV+wAO9ZbzCrcySJWfCJNCAsFwkxTaFTMElyeteGqxeUwV7D4OfZXXoydUOmHEfDXqU5fe94eYopzbaGf4aCXYRRYD1cdWnDN+5Wb/z+3tylvgX1y8kUIsuDwgIUEQlAgoF8/xjS6cQSfikmyXTd1LFXmSnTGvi42+AEMoSnF1Lh0fT6LbcP8Nc20PRCaOgRcR/CXk3M4BxbrdCwMEZ+aTs9/k7RftYNHzqdMvhYL8JMzCJwpYy5m2give3Z1V1IG8Y60YQfleOO6ZPILD+Z8z3nt8uX+TaGe1v/Kra4znjv2MScZawW3qutOLIw+W/nDwRfSJHYWcGtLewh33eqnPc0Xcr5yNt3pKX85Ow9sPxEElXivmToEhvJK+2dk2wNfBIVZZrmfwN3XTXP/1r42DXTWG+nG8/HiQKs9inj/C+cAv1fpQzE3KiSNj/kVJIG6v02fRR8bMeRP2RNowyhaBJNLS8SBPvbSEcNgA77rknKQym4L6GjAYr/m+9Gymm8iljWuUC6k7/9H2PIp6peY9SFT2UDopmYaIni+0OldJLdmfyKRto9sY7PaTl1sfBaOhPObUcfoqbGBEJuWo2llOI56YNiZhiucuOGEh8z4pQhQTZ2qPRXv+usHvf0jD8Sngmv8XN/iQFFuv2kv9OThiF2xPEGKgV1Rw8K8xJHAnJQRTR/X/hA5DxQa/B+BoTbfpSABgdYL22oyWV7jiXTg5ey0Ijls4OqYGmUnNhvKmBuDf57tZcJ2Ei7pQ4FJbLg+tpWlil3+Xxp1f76ZvefyZQ55EgHgDrekyMsBfauEpQiS9Ih6hUMFghRXdK/cH03g/NR4nN97p8o9CqXjBdijgwIiDEbxUYH55HGvYYbY10FHJm35LFSMlQ+FI+qUU6BqzIR6weNapYGDrh/BBwsZFbuxCWQLbJ8t0WbLIGIe8tFd6+jBP2Ldd7ZKPbdmEOcqExS9g4L8K4QE6+tvpyFNsf+IxP8E36S2A3E281IgdtngUMenZ2z5FH1Ir9YIqMPdEIv2XDuklYgG1wVOuJw96f387GCZAGBG/+/2yB6bWxFnD+jIfsTKOv8hcoBKrfPOKF3y1Z/m3PbPp2uJ+dExJ0DOaSejXAJ2rw5ZErkvdOsnRb94S6clVrwQoEESzL7GWm7TdqSY4XHX15SsOlxuvKu/h8g9j2Dvtyq6nXfTPGXqE4bqVQO3V7EFn15hzkL41tIWzs6aUjYzXDbRSzzSivzC9WB+uDAIa6EqC5QpEEbF7qfXuwbW30FEIXrHPMmcstp8I8bH28BULtcclHcuCayScfEnJxlAwTPqCmRoHDYr9LXlfVLANXX8bLD2RV4LXnzDlfIY81yJ4JVrm047JZEpVBkvbaiwNvS+nacygfDYp/348vgD6w5VA2aFxIMjFKJGCQ8s5bEnYn0f7FoR5k2lwaDqd3946K774+MOxKJSw4G7M2oE+W1fV7d1oMCc1F4RuSh6gRh3IPYM1t86H4zVDc8ic70eGrjhox9OAIRXJcj70dpiD79grs+lnO2wNR5fFG1c2hcn1cHm0AvtkVx+q0vJF08GJFvXLLOE+z/Tp4eZA+HHFA6pOb1xfOihliivLvemvkyV6rMMzWM3r/BSD1dpAN9c1I/kong/C1C9VRr9OoIJKEeWsEk0gE+1EQYCzYs3KkSug0vNLo+Mjpqt/hElieEH1/8+AZobFiU1+5slgoFrLXHz9PiaXj0xu3wfoJeWCH3V0MX36z/Z/qBIfINHeWp5/uyruqfcD3dkKAgd0H2mh5srLLHnsrehGg0BVARUo5t5M2TQXP5CvO1hsusXDEFF1EF14vW36Jltx1zjKn4B6HqdJCKwOp09URgD9d8GuLlj9/bdwGhyi9OOPQLACjYeaAayoRR4IPeloYltj6aBE9enqmG7MhZaTZXrDEr+loJzGdPdxX/ExuA0cLt061KSv89upi2j2mszMBmYtlYfgPCrzjLO5pef2cL5pJ1db8gzyhjj9O+eUptjFRs+Iu/B5dR+dtu8jEh4t+g3EFi71c3W8Tz1FWZpW2sSmBQv8X2UMKJ37a7fUajn9zFdC5VXUobP5EiMbG/5d1mNYNtqRbOIMn6dyOagUALwID3Rl3gD5oL2C/AqCttaE3WsJnlDdw+qlA8ZCUmrpMt1X1a+AD2VY2JS3GOq+tt8q3spfrS9YAatp+9kA+IakJuUNA8RQj0ICw7ZEgYwrAypCVrK0LIVSV6CoDoe9s3dUsr0blGsOBdn2fediapa1hVTlaLWEvZoXfS8tRAkxi3Hg1ro3JEheEmKJtG2K0q8cICzLwRLy6MtqyxAACjAEHyQzfb2zZT3EASYjQ2W0KC0AEn0nynu+Y4+cj3dNn785Hu6bTR/ecLTRh0rrz5kAGrHoFst1upiAULrXXP/xjIsgDKX1CEmK1XQAJJwRb+V5UFL1wv1xk73yfvTL/YmOstmgin+AADav5ML3h8ZML3TnP+oVr6gY3qWuu85yn3JqB69ejsAcivhbWW5LYrXfzhGQW6RepsF8ux6uTHuwfgwDkAADWj1YrWfkX1YeYhV+rACN0c9qJsd2L4adctII2LsnxVaxP8fcc+CKCGor13M3t+IBFdq3XsGpEkxi8hh4j/cWlw+QCm9DSeHzRIwdA16cNiOGEWDFP3T6jvY/iETgAAAAwPoQefcfMCiAAAAAAAAA==",
+          "data:image/webp;base64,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",
+          "data:image/webp;base64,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"
+        ],
+        "branches": [
+          {
+            "label": "在哪里生活？",
+            "items": [
+              "四川省的小山村",
+              "跟奶奶一起生活"
+            ]
+          },
+          {
+            "label": "性格怎么样？",
+            "items": [
+              "孝顺、勤劳、善良、能干"
+            ]
+          },
+          {
+            "label": "会做什么？",
+            "items": [
+              "爬树、骑马、做秋千",
+              "做中国菜"
+            ]
+          },
+          {
+            "label": "展示什么？",
+            "items": [
+              "中国传统服装和各种美食",
+              "中国传统的乡村生活"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "视频场景",
+      "pinyin": "shì pín chǎng jǐng",
+      "englishTitle": "Video settings",
+      "paragraph": [
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "视频",
+          "p": "shì pín"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "场景",
+          "p": "chǎng jǐng",
+          "d": "v:scene"
+        },
+        {
+          "c": "不是",
+          "p": "bú shì",
+          "d": "g:不是…而是…: not … but …"
+        },
+        {
+          "c": "城市",
+          "p": "chéng shì"
+        },
+        {
+          "c": "里",
+          "p": "lǐ"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "高楼大厦",
+          "p": "gāo lóu dà shà",
+          "d": "v:high-rise buildings"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "而是",
+          "p": "ér shì",
+          "d": "g:不是…而是…: not … but …"
+        },
+        {
+          "c": "美丽",
+          "p": "měi lì"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "乡村",
+          "p": "xiāng cūn"
+        },
+        {
+          "c": "田园",
+          "p": "tián yuán",
+          "d": "v:countryside"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "人们",
+          "p": "rén men"
+        },
+        {
+          "c": "通过",
+          "p": "tōng guò",
+          "d": "g:through; by means of"
+        },
+        {
+          "c": "视频",
+          "p": "shì pín"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "发现",
+          "p": "fā xiàn"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "传统",
+          "p": "chuán tǒng"
+        },
+        {
+          "c": "文化",
+          "p": "wén huà"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "美好",
+          "p": "měi hǎo"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "The setting of Li Ziqi's videos is not the high-rise buildings of the city, but the beautiful countryside. Through her videos, people discover the beauty of traditional Chinese culture.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "视频场景在哪里？",
+            "items": [
+              "不是城市里的高楼大厦",
+              "而是美丽的乡村田园"
+            ]
+          },
+          {
+            "label": "人们发现什么？",
+            "items": [
+              "中国传统文化的美好"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "文化魅力",
+      "pinyin": "wén huà mèi lì",
+      "englishTitle": "Cultural appeal",
+      "paragraph": [
+        {
+          "c": "李子柒",
+          "p": "Lǐ Zǐ qī"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "视频",
+          "p": "shì pín"
+        },
+        {
+          "c": "里",
+          "p": "lǐ"
+        },
+        {
+          "c": "展示",
+          "p": "zhǎn shì",
+          "d": "v:to show"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "田园",
+          "p": "tián yuán",
+          "d": "v:countryside"
+        },
+        {
+          "c": "生活",
+          "p": "shēng huó"
+        },
+        {
+          "c": "打动",
+          "p": "dǎ dòng",
+          "d": "v:to move emotionally"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "觉得",
+          "p": "jué de"
+        },
+        {
+          "c": "这种",
+          "p": "zhè zhǒng"
+        },
+        {
+          "c": "生活方式",
+          "p": "shēng huó fāng shì"
+        },
+        {
+          "c": "既",
+          "p": "jì",
+          "d": "g:既…又…: both … and …"
+        },
+        {
+          "c": "简单",
+          "p": "jiǎn dān"
+        },
+        {
+          "c": "又",
+          "p": "yòu",
+          "d": "g:既…又…: both … and …"
+        },
+        {
+          "c": "独特",
+          "p": "dú tè",
+          "d": "v:unique"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "它",
+          "p": "tā"
+        },
+        {
+          "c": "让",
+          "p": "ràng",
+          "d": "g:let; cause someone to do something"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "看",
+          "p": "kàn"
+        },
+        {
+          "c": "到",
+          "p": "dào"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "传统",
+          "p": "chuán tǒng"
+        },
+        {
+          "c": "文化",
+          "p": "wén huà"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "魅力",
+          "p": "mèi lì",
+          "d": "v:charm"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "让",
+          "p": "ràng",
+          "d": "g:let; cause someone to do something"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "越来越",
+          "p": "yuè lái yuè",
+          "d": "g:more and more"
+        },
+        {
+          "c": "爱",
+          "p": "ài"
+        },
+        {
+          "c": "中国",
+          "p": "Zhōng guó"
+        },
+        {
+          "c": "文化",
+          "p": "wén huà"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "The rural life Li Ziqi shows in her videos has touched me. I think this way of life is both simple and unique. It has allowed me to see the charm of traditional Chinese culture and made me love Chinese culture more and more.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "为什么被打动？",
+            "items": [
+              "生活方式既简单又独特"
+            ]
+          },
+          {
+            "label": "有什么影响？",
+            "items": [
+              "看到中国传统文化的魅力",
+              "越来越爱中国文化"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    }
+  ],
+  "mindMapLanguage": {
+    "为什么？": [
+      "wèi shén me?",
+      "Why?"
+    ],
+    "随着科技的发展，网红现象日渐普遍": [
+      "suí zhe kē jì de fā zhǎn, wǎng hóng xiàn xiàng rì jiàn pǔ biàn",
+      "Internet celebrities are increasingly common as technology develops"
+    ],
+    "做什么？": [
+      "zuò shén me?",
+      "Do what?"
+    ],
+    "王老师让学生做报告": [
+      "Wáng lǎo shī ràng xué sheng zuò bào gào",
+      "Teacher Wang asks students to give a report"
+    ],
+    "刘月决定介绍李子柒": [
+      "Liú Yuè jué dìng jiè shào Lǐ Zǐ qī",
+      "Liu Yue decides to introduce Li Ziqi"
+    ],
+    "谁？": [
+      "shéi?",
+      "Who?"
+    ],
+    "李子柒": [
+      "Lǐ Zǐ qī",
+      "Li Ziqi"
+    ],
+    "在哪个平台？": [
+      "zài nǎ ge píng tái?",
+      "On which platform?"
+    ],
+    "YouTube平台": [
+      "YouTube píng tái",
+      "YouTube platform"
+    ],
+    "有多少粉丝？": [
+      "yǒu duō shao fěn sī?",
+      "How many fans?"
+    ],
+    "数以万计的粉丝": [
+      "shù yǐ wàn jì de fěn sī",
+      "Tens of thousands of fans"
+    ],
+    "在哪里生活？": [
+      "zài nǎ lǐ shēng huó?",
+      "Where does she live?"
+    ],
+    "四川省的小山村": [
+      "Sì chuān shěng de xiǎo shān cūn",
+      "A small mountain village in Sichuan"
+    ],
+    "跟奶奶一起生活": [
+      "gēn nǎi nai yì qǐ shēng huó",
+      "Lives with her grandmother"
+    ],
+    "性格怎么样？": [
+      "xìng gé zěn me yàng?",
+      "What is her personality like?"
+    ],
+    "孝顺、勤劳、善良、能干": [
+      "xiào shùn, qín láo, shàn liáng, néng gàn",
+      "Filial, hardworking, kind and capable"
+    ],
+    "会做什么？": [
+      "huì zuò shén me?",
+      "What can she do?"
+    ],
+    "爬树、骑马、做秋千": [
+      "pá shù, qí mǎ, zuò qiū qiān",
+      "Climb trees, ride horses and make swings"
+    ],
+    "做中国菜": [
+      "zuò Zhōng guó cài",
+      "Cook Chinese dishes"
+    ],
+    "展示什么？": [
+      "zhǎn shì shén me?",
+      "What does she show?"
+    ],
+    "中国传统服装和各种美食": [
+      "Zhōng guó chuán tǒng fú zhuāng hé gè zhǒng měi shí",
+      "Traditional Chinese clothing and various foods"
+    ],
+    "中国传统的乡村生活": [
+      "Zhōng guó chuán tǒng de xiāng cūn shēng huó",
+      "Traditional rural life in China"
+    ],
+    "视频场景在哪里？": [
+      "shì pín chǎng jǐng zài nǎ lǐ?",
+      "Where are the videos set?"
+    ],
+    "不是城市里的高楼大厦": [
+      "bú shì chéng shì lǐ de gāo lóu dà shà",
+      "Not in city high-rises"
+    ],
+    "而是美丽的乡村田园": [
+      "ér shì měi lì de xiāng cūn tián yuán",
+      "But in the beautiful countryside"
+    ],
+    "人们发现什么？": [
+      "rén men fā xiàn shén me?",
+      "What do people discover?"
+    ],
+    "中国传统文化的美好": [
+      "Zhōng guó chuán tǒng wén huà de měi hǎo",
+      "The beauty of traditional Chinese culture"
+    ],
+    "为什么被打动？": [
+      "wèi shén me bèi dǎ dòng?",
+      "Why is she moved?"
+    ],
+    "生活方式既简单又独特": [
+      "shēng huó fāng shì jì jiǎn dān yòu dú tè",
+      "The lifestyle is both simple and unique"
+    ],
+    "有什么影响？": [
+      "yǒu shén me yǐng xiǎng?",
+      "What is the impact?"
+    ],
+    "看到中国传统文化的魅力": [
+      "kàn dào Zhōng guó chuán tǒng wén huà de mèi lì",
+      "See the charm of traditional Chinese culture"
+    ],
+    "越来越爱中国文化": [
+      "yuè lái yuè ài Zhōng guó wén huà",
+      "Love Chinese culture more and more"
+    ],
+    "网红现象与报告": [
+      "wǎng hóng xiàn xiàng yǔ bào gào",
+      "Influencers and the report"
+    ],
+    "介绍李子柒": [
+      "jiè shào Lǐ Zǐ qī",
+      "Introducing Li Ziqi"
+    ],
+    "生活与视频内容": [
+      "shēng huó yǔ shì pín nèi róng",
+      "Life and video content"
+    ],
+    "视频场景": [
+      "shì pín chǎng jǐng",
+      "Video settings"
+    ],
+    "文化魅力": [
+      "wén huà mèi lì",
+      "Cultural appeal"
+    ],
+    "刘月决定介绍李子柒。": [
+      "Liú Yuè jué dìng jiè shào Lǐ Zǐ qī.",
+      "Liu Yue decides to introduce Li Ziqi."
+    ],
+    "李子柒在YouTube平台上拥有数以万计的粉丝。": [
+      "Lǐ Zǐ qī zài YouTube píng tái shàng yōng yǒu shù yǐ wàn jì de fěn sī.",
+      "Li Ziqi has tens of thousands of fans on YouTube."
+    ],
+    "她的视频展示中国传统的乡村生活。": [
+      "tā de shì pín zhǎn shì Zhōng guó chuán tǒng de xiāng cūn shēng huó.",
+      "Her videos show traditional Chinese rural life."
+    ],
+    "人们发现中国传统文化的美好。": [
+      "rén men fā xiàn Zhōng guó chuán tǒng wén huà de měi hǎo.",
+      "People discover the beauty of traditional Chinese culture."
+    ],
+    "田园生活让刘月越来越爱中国文化。": [
+      "tián yuán shēng huó ràng Liú Yuè yuè lái yuè ài Zhōng guó wén huà.",
+      "Rural life makes Liu Yue love Chinese culture more and more."
+    ],
+    "网红现象与人物介绍": [
+      "wǎng hóng xiàn xiàng yǔ rén wù jiè shào",
+      "Influencers and introduction"
+    ],
+    "刘月选择介绍自己最喜欢的网红主播李子柒。": [
+      "Liú Yuè xuǎn zé jiè shào zì jǐ zuì xǐ huan de wǎng hóng zhǔ bō Lǐ Zǐ qī.",
+      "Liu Yue chooses to introduce her favorite influencer, Li Ziqi."
+    ],
+    "李子柒的生活与视频": [
+      "Lǐ Zǐ qī de shēng huó yǔ shì pín",
+      "Li Ziqi's life and videos"
+    ],
+    "她勤劳、善良、能干，展示中国传统乡村生活。": [
+      "tā qín láo, shàn liáng, néng gàn, zhǎn shì Zhōng guó chuán tǒng xiāng cūn shēng huó.",
+      "She is hardworking, kind and capable, and shows traditional rural life."
+    ],
+    "田园生活与文化魅力": [
+      "tián yuán shēng huó yǔ wén huà mèi lì",
+      "Rural life and cultural appeal"
+    ],
+    "美丽的乡村田园让人们发现中国传统文化的魅力。": [
+      "měi lì de xiāng cūn tián yuán ràng rén men fā xiàn Zhōng guó chuán tǒng wén huà de mèi lì.",
+      "The beautiful countryside helps people discover the charm of traditional Chinese culture."
+    ],
+    "通过视频展示中国传统文化的魅力。": [
+      "tōng guò shì pín zhǎn shì Zhōng guó chuán tǒng wén huà de mèi lì.",
+      "Show the charm of traditional Chinese culture through videos."
+    ]
+  },
+  "overview": {
+    "title": "中国网红主播",
+    "pinyin": "Zhōng guó wǎng hóng zhǔ bō",
+    "englishTitle": "Chinese Social Media Influencers",
+    "theme": {
+      "cn": "通过视频展示中国传统文化的魅力。",
+      "py": "tōng guò shì pín zhǎn shì Zhōng guó chuán tǒng wén huà de mèi lì.",
+      "en": "Show the charm of traditional Chinese culture through videos."
+    },
+    "sections": [
+      {
+        "cn": "刘月决定介绍李子柒。",
+        "py": "Liú Yuè jué dìng jiè shào Lǐ Zǐ qī.",
+        "en": "Liu Yue decides to introduce Li Ziqi."
+      },
+      {
+        "cn": "李子柒在YouTube平台上拥有数以万计的粉丝。",
+        "py": "Lǐ Zǐ qī zài YouTube píng tái shàng yōng yǒu shù yǐ wàn jì de fěn sī.",
+        "en": "Li Ziqi has tens of thousands of fans on YouTube."
+      },
+      {
+        "cn": "她的视频展示中国传统的乡村生活。",
+        "py": "tā de shì pín zhǎn shì Zhōng guó chuán tǒng de xiāng cūn shēng huó.",
+        "en": "Her videos show traditional Chinese rural life."
+      },
+      {
+        "cn": "人们发现中国传统文化的美好。",
+        "py": "rén men fā xiàn Zhōng guó chuán tǒng wén huà de měi hǎo.",
+        "en": "People discover the beauty of traditional Chinese culture."
+      },
+      {
+        "cn": "田园生活让刘月越来越爱中国文化。",
+        "py": "tián yuán shēng huó ràng Liú Yuè yuè lái yuè ài Zhōng guó wén huà.",
+        "en": "Rural life makes Liu Yue love Chinese culture more and more."
+      }
+    ]
+  },
+  "lessonInfo": {
+    "course": "Pre-AP Chinese",
+    "unit": "第五单元 科学与技术",
+    "unitEnglish": "Unit 5 · Science and Technology",
+    "lesson": "课文二",
+    "lessonEnglish": "Lesson 2",
+    "titleEnglish": "Chinese Social Media Influencers"
+  },
+  "mindMapGroups": [
+    {
+      "title": "网红现象与人物介绍",
+      "pinyin": "wǎng hóng xiàn xiàng yǔ rén wù jiè shào",
+      "englishTitle": "Influencers and introduction",
+      "sectionIndices": [
+        0,
+        1
+      ],
+      "summary": {
+        "cn": "刘月选择介绍自己最喜欢的网红主播李子柒。",
+        "py": "Liú Yuè xuǎn zé jiè shào zì jǐ zuì xǐ huan de wǎng hóng zhǔ bō Lǐ Zǐ qī.",
+        "en": "Liu Yue chooses to introduce her favorite influencer, Li Ziqi."
+      }
+    },
+    {
+      "title": "李子柒的生活与视频",
+      "pinyin": "Lǐ Zǐ qī de shēng huó yǔ shì pín",
+      "englishTitle": "Li Ziqi's life and videos",
+      "sectionIndices": [
+        2
+      ],
+      "summary": {
+        "cn": "她勤劳、善良、能干，展示中国传统乡村生活。",
+        "py": "tā qín láo, shàn liáng, néng gàn, zhǎn shì Zhōng guó chuán tǒng xiāng cūn shēng huó.",
+        "en": "She is hardworking, kind and capable, and shows traditional rural life."
+      }
+    },
+    {
+      "title": "田园生活与文化魅力",
+      "pinyin": "tián yuán shēng huó yǔ wén huà mèi lì",
+      "englishTitle": "Rural life and cultural appeal",
+      "sectionIndices": [
+        3,
+        4
+      ],
+      "summary": {
+        "cn": "美丽的乡村田园让人们发现中国传统文化的魅力。",
+        "py": "měi lì de xiāng cūn tián yuán ràng rén men fā xiàn Zhōng guó chuán tǒng wén huà de mèi lì.",
+        "en": "The beautiful countryside helps people discover the charm of traditional Chinese culture."
+      }
+    }
+  ],
+  "quiz": {
+    "title": "中国网红主播 · 阅读理解",
+    "mcq": [
+      {
+        "id": "q1",
+        "question": "王老师让学生以什么为话题做报告？",
+        "options": [
+          "中国网红主播",
+          "中国传统节日",
+          "中国城市生活",
+          "中国传统美食"
+        ],
+        "answer": 0,
+        "explanation": "王老师让学生以“中国网红主播”为话题做报告。"
+      },
+      {
+        "id": "q2",
+        "question": "刘月比较了一些网红主播后，决定介绍谁？",
+        "options": [
+          "王老师",
+          "李子柒",
+          "自己的奶奶",
+          "一位同学"
+        ],
+        "answer": 1,
+        "explanation": "刘月决定介绍李子柒。"
+      },
+      {
+        "id": "q3",
+        "question": "根据课文，李子柒在哪个平台上拥有很多粉丝？",
+        "options": [
+          "微信",
+          "微博",
+          "YouTube",
+          "抖音"
+        ],
+        "answer": 2,
+        "explanation": "报告中提到的是YouTube平台。"
+      },
+      {
+        "id": "q4",
+        "question": "李子柒跟谁生活在四川的小山村里？",
+        "options": [
+          "她的父母",
+          "她的朋友",
+          "她的老师",
+          "她的奶奶"
+        ],
+        "answer": 3,
+        "explanation": "她跟奶奶生活在四川省一个美丽的小山村里。"
+      },
+      {
+        "id": "q5",
+        "question": "下面哪一组最符合课文对李子柒的描述？",
+        "options": [
+          "勤劳、善良、能干",
+          "勤劳、严肃、害羞",
+          "善良、安静、紧张",
+          "能干、骄傲、着急"
+        ],
+        "answer": 0,
+        "explanation": "课文说她勤劳、善良、能干。"
+      },
+      {
+        "id": "q6",
+        "question": "李子柒在视频中主要展示什么？",
+        "options": [
+          "城市里的现代建筑",
+          "传统服装和各种美食",
+          "学校里的学习活动",
+          "世界各地的旅行"
+        ],
+        "answer": 1,
+        "explanation": "她穿着传统服装，展示怎样做各种美食。"
+      },
+      {
+        "id": "q7",
+        "question": "李子柒做视频的主要场景是什么？",
+        "options": [
+          "城市的高楼大厦",
+          "现代的购物中心",
+          "美丽的乡村田园",
+          "学校的中文教室"
+        ],
+        "answer": 2,
+        "explanation": "课文说场景不是高楼大厦，而是美丽的乡村田园。"
+      },
+      {
+        "id": "q8",
+        "question": "李子柒的视频对刘月有什么影响？",
+        "options": [
+          "让她想搬到城市",
+          "让她对传统文化失去兴趣",
+          "让她只关注粉丝的数量",
+          "让她越来越爱中国文化"
+        ],
+        "answer": 3,
+        "explanation": "刘月看到了中国传统文化的魅力，越来越爱中国文化。"
+      }
+    ],
+    "saq": [
+      {
+        "id": "q9",
+        "question": "李子柒的视频怎样让全世界的人了解中国传统文化？请用“展示”回答。",
+        "sampleAnswer": "李子柒穿着中国传统服装，展示怎样做各种美食，让全世界的人了解中国传统的乡村生活。"
+      },
+      {
+        "id": "q10",
+        "question": "你喜欢李子柒展示的生活方式吗？为什么？请用至少两个完整的句子回答。",
+        "sampleAnswer": "我喜欢她展示的生活方式，因为它既简单又独特。她的视频让我看到了中国传统文化的魅力。"
+      }
+    ]
+  }
+}
