@@ -1,0 +1,1571 @@
+{
+  "schemaVersion": 1,
+  "title": "餐桌礼仪",
+  "sections": [
+    {
+      "title": "什么是餐桌礼仪",
+      "pinyin": "shén me shì cān zhuō lǐ yí",
+      "englishTitle": "What is table etiquette?",
+      "paragraph": [
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "生日",
+          "p": "shēng rì"
+        },
+        {
+          "c": "快",
+          "p": "kuài"
+        },
+        {
+          "c": "到",
+          "p": "dào"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "他",
+          "p": "tā"
+        },
+        {
+          "c": "邀请",
+          "p": "yāo qǐng"
+        },
+        {
+          "c": "几个",
+          "p": "jǐ ge"
+        },
+        {
+          "c": "同学",
+          "p": "tóng xué"
+        },
+        {
+          "c": "去",
+          "p": "qù"
+        },
+        {
+          "c": "他家",
+          "p": "tā jiā"
+        },
+        {
+          "c": "庆祝",
+          "p": "qìng zhù"
+        },
+        {
+          "c": "他的",
+          "p": "tā de"
+        },
+        {
+          "c": "生日",
+          "p": "shēng rì"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "也",
+          "p": "yě"
+        },
+        {
+          "c": "被",
+          "p": "bèi",
+          "d": "g:passive marker"
+        },
+        {
+          "c": "邀请",
+          "p": "yāo qǐng"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "很",
+          "p": "hěn"
+        },
+        {
+          "c": "想",
+          "p": "xiǎng"
+        },
+        {
+          "c": "知道",
+          "p": "zhī dào"
+        },
+        {
+          "c": "中国人",
+          "p": "Zhōng guó rén"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "餐桌",
+          "p": "cān zhuō",
+          "d": "v:dining table"
+        },
+        {
+          "c": "礼仪",
+          "p": "lǐ yí",
+          "d": "v:etiquette"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "当",
+          "p": "dāng"
+        },
+        {
+          "c": "她",
+          "p": "tā"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "学校",
+          "p": "xué xiào"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "餐厅",
+          "p": "cān tīng"
+        },
+        {
+          "c": "碰到",
+          "p": "pèng dào"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "时",
+          "p": "shí"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "问",
+          "p": "wèn"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "一些",
+          "p": "yì xiē"
+        },
+        {
+          "c": "问题",
+          "p": "wèn tí"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "你",
+          "p": "nǐ"
+        },
+        {
+          "c": "听说过",
+          "p": "tīng shuō guo"
+        },
+        {
+          "c": "中国人",
+          "p": "Zhōng guó rén"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "餐桌",
+          "p": "cān zhuō",
+          "d": "v:dining table"
+        },
+        {
+          "c": "礼仪",
+          "p": "lǐ yí",
+          "d": "v:etiquette"
+        },
+        {
+          "c": "吗",
+          "p": "ma"
+        },
+        {
+          "c": "?"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "听说过",
+          "p": "tīng shuō guo"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "就是",
+          "p": "jiù shì",
+          "d": "g:means / namely"
+        },
+        {
+          "c": "吃饭",
+          "p": "chī fàn"
+        },
+        {
+          "c": "时",
+          "p": "shí"
+        },
+        {
+          "c": "有",
+          "p": "yǒu"
+        },
+        {
+          "c": "礼貌",
+          "p": "lǐ mào",
+          "d": "v:courtesy"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "行为",
+          "p": "xíng wéi",
+          "d": "v:action"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Wang Yu’s birthday is coming up. He invited some classmates to his home to celebrate his birthday, and Liu Yue was invited too. Liu Yue really wanted to learn about Chinese table etiquette. When she ran into Wang Yu in the school cafeteria, she asked him some questions.\nLiu Yue: Have you heard of Chinese table etiquette?\nWang Yu: Yes. It means behaving politely while eating.",
+      "mindMap": {
+        "images": [
+          "data:image/webp;base64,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uUe/d8MNMwKZC1n1EoYWkltIeT9UXonH3wQJqsq0K6xwB0UjiBKTGS//S7ceztpbq4XV3fDrdWabILTtGqjCl9N5gHuyPpc8ZD5qLagjHaYHLzvik+r1sBSXZreR2GpErdyUjnxaJ6j3PmUT1kHvi4iKapLpilXnzNVR8WQwBh5d/6BU+2wLqWmuUh9gWDDu3bTX1g1x6zwsw0rp7l6Kpgn5wF2863kaMzl0f/RdjskvHKKya1qGBREAYroN93azy/sPMSh4P3dAoGqhW58A3pU6y3NWyEfP05CWvSysgoQ1Siyjulj6wGh3qzXJN6jI2JyN6HlWxtvIhcyaArIJXwedZvLQWQP3TrFU16mqnE6zZxrSggRJuK0ErZ1PkLeaKP8An1GlYduzxAPxxgS5vw79mAgBW0F2lV2Dxn6MDVNHYf2jca2coXDRm/B3y1Wph3z9arJRBpr7dsLLw85KPFIgreficJtpFwuooWHUKNh7s/SYw90OyTGHuugWuGFl1AjUoDodkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkmMPdDskxh7odkl4AA/v+elgsB0PN3LKdso0ACctmCi+0rbejg6RY+0AApAZzOg7Z/69OVmlDUv7vyIPVxzisL80Zxv14aXxjZcwaf0kxUuRvtbCy23WUo2PydFz56Cv6T1gd+a9t6fPcjId7e8Ed7WHCS16qR5OyZVKTWCjQM+6olHKaJBPc7ScjNS8IHn/Llry2v1Pq4GbZRLg7VOeQo9Gt0H5XvWxEh5mY5iC6+xvZ18Afxo1MnJUuSdJ1C2VdsrC687IMha2uyXZftM07sWBNhPO5xWTZW68RWq9eK6FxOqp1jfsoOlHGkYyuca8GEEfYJkdEp53NxYWlfCFMLCNTh+f2azo8BbOQYesfktBDLHN097/aefD1FClOzIYE8IrNZaqRAJlIuu9Y14fQSdm6gRENbSy4TeSYLPSEaB6kPSSoXrwMjufboN/BOBoY5ASIcNIdtt47mg/YxHIyXLrTg+DrV1Pu+IGtVKNeik/9M6tUyRappkAKouvB44re3Uv+BSbvMqCQcGBEDU6FIq+fvkmGLjTAniasGV+cHkkBxkSZiuyWifI8U/NiXezHpBcpJzsAgTxoF8cUXrBj9BM+ZF/8QRJOYaLR67if4fQgg+T9bcRnet90E8kr8DN4B00Dfc2wzmpYM3mrHDlzme1wGADk+JVGs5uh488eab8SZ4HzhJpNYh6h31y/FFeX5xHyRhHfoEBShYaJ3L9AVHhGcL+QRYoh7F3DuMqKCmQ6ZdrbcO1FuRkwTTXZ81ukQ/1fJPfG1P+yN9zwCshNqRK3ZvAWBUIkn/zsmH6wgS2pvgWVRJKn3rTZYHWwwCtoexfhBRMtNblLbOi7wMhSyQZhRuS5CVy8Wonhx5YeSNeQeWo8b8+yZ4wQkPw/yfwUWWB8lsPxFPC2mZe0/6qSKl/A8/praz1c1cihAyL8uRMdjv0Zfyf30pjXOE3zwcnGvTSIIQ0EMgcvPBTknlex6+eCSubnmzQ8tsqGvIRPxlM4afGx0y5VcmbaNC/Aepr+SfvOLu2Pr3KrFGF7R4kBntstDKAl+JFxM5i72gHx5PQAMNikcScLiUEnHyItfOxqvR3O2MHV84wmCgGJqRHnR0Ya+IsYem9c0WyF0ECAen4V87jh59m9CUUMmV5maADco54sVGDTRlDlnuA/NDOjin/oZO31DksnfkOg2WqMBFSC1BidyG/8kLO3B6SQuItET7gKo0nZUKDqWlxGM+YJyxLvgj08Nz0ZBfjht6O64/L0lkHIxHBj37Ew5BNltwfq8BcFJKICEEmFAbSc5Dd9cyi8CrkiPfhbj207UwAORSeQfXTddu3POV5UL7V6SZrcMrXlHo7ZzZMv7tSxelTJCE0Ah1yGcNv+UDQ3ZgF/hO+k2LmNBpmKbqVavGzJgXWFOfO84D3JIKBKMA2nvDEs1MDWXWYj/J0pTbPC9mAa8m3t/ZdvBf0x+NxXCtXfJE1dhEp5Tiv9j3eJ8zBCYrgXlWuKm0weXyZ0aiumvyEkXQusTJtoXs3S4gmvawSOZmYKJ59tlJOZhAVlO1v498+1xFIEv1/3U/Yc5OAnjQmkd89slHbQeV299R0XhaXvzFthgvsTUNV1wQSA7tjPiuRjLfDWhtfBKFNXA94RM1X9jDsXWHZ7EZ79xUBNb5miLBwnxbQoKiCC6w/SN+y+9oteUwKf9jmTSJTT1hl8/wE7LoiEOI4HUgKWLGw8WzGISGqsMVDS6u10+7wxO4EdHZXMR8IBAEsynNoo/o8+ZfHwCEts2T2aNsfdLowjLfJzkUg39bHpUiEhOAegMNtemd/oowYjYy7kLM/V45i0h1IAxffd8PgTlUKlHk1q6NkUwD26nCwI2gwq9aSAEJnI/C6EKMbJJxtbucWEgUCeRIOkJgzpXo+k36TTf1P3ROAhCERUtL24C3Mj0dXUvvHDk8S8k9Y0UbbcIVrprHQzm4mntk6lpMo/pik64buRob+I0OA2aNIUImMGh9cCf8kG0Yby39b1Iy3koBDlR4IppV3g7NmxJYN0BGecJdzPgRpdAoqfAiypIr0QgDOk7EF58CJdj5AfS5X6zgtKn+OnFcJXu57TTxEnDpfrSNmbr5/QCx1uucIcP7f8NJcMvHnm17+H5W1lkPq4Ig26zMh/BteKKRtEdhZyY9V7yaDeOPsR3rpRHYOdxgLy/e33+rOPt18TYZe9yUU8OqWy2ttRPGONQdSFoOroYVvRg8sF67tavKM4MZEESUlfgy0A/CjEyw1vggj73pzom6xced+DaMcNgL12sQoR4WkFoXH/46P+BwMpggeYGKWXdigPmGMJnIfXyPoDw9RDhu/5MyJL4CM5h7IMdxWjH5gUZEvnC9dRaerxhJu9yVAWvLNI7vx0H/oQNd00uDhM06mJK4px7qW5tHoWDKIwH/hjfzffXl4qT2I2IvcQGCezSA8LnaE8Ui65J5eeMayGRyXjdQehinm2BEpIa6Ct5+KsyTOr11sQLM1TLtSELRcTpDQQG9JH/wRWo8CDNwh6aHjQ1HuSBlwu3e8Zu9i77wZIKtB5jgzhTE0Aujl61FDt0Hv7WAdBjDPuBXAOy16DMBFWa3JpqLte91w5hcn6PpVzG94RHV+6aDc3zNknY28KL5AXUH2Bybyvsk7JPYfAw2hAs+vjiZ/iAA6SdbWp+tFP/8O+pxdPqwIKv7QpPVU/tY50PRzwDmP3Ukpw2RQAtwK6zD2w8vZNyfNMYXdnTb+rPEQWd7AffeSmxUPmtjlG9m93GYMpLbcGGHwIbX1/8hJCVTtFhD0S/nMqAXC+iQaFBe4gPzwVbU+pf8TRqTK5fnVC/q/YgKjjxrr7aPtyjP/vMnWh4D+zedAVsVT5c8ta3dlz1VvEQ1Y2b2HP7Mk/XfKHImE5fu+BbPHc5Tv1weFvmxKwXKF6/3T3kx6/uhiOvPRw/b+9fvdpd2EZS1DYknnTrXbyCY7L2t5RJnSLiCON9pS6H+774piUNe3XFOPGG8VO1T4WBhsiEyI3jxPXwUe4Q4A1n2zmqrf5LusJ+LFzA8uMKnUuUDfLy3JH+gTUbWfWNVyLXNJGkenGD5+/rDkZq3A5K3qG/WLuJfqRbBid69fpSIPlxAU6rMgmAni/CVoTu8D4XsGLe8TlC1NnJ79Y65NRTpe8/rw9E8GQeBEqu53aJIWUvH/DtrKydOsqSB10AMqWLzLnalbcb0CnL4Du/RaJMuFVSlb8TyjDKNdVqRcfbuim6qyx6XcULW85y0sn+8xZGsDkl1bLaqtDEG3bqsytezmNT0Xd+1eiQ/4mx6XO4DoJM3DHOzZ8inyRy9vXZ/bQ1zBbyDK3hGlEngY5L23nFExeY/srb1dUNEp+8bNO0Vz3SzwG05z78kEblFmRHZ3+ctme5DcHOJ3ssCQSs9InB2TmdU6mcxqx+YL84iIsUiB+ccTI+mqQ3CwctS2bpxwSa6ZfUcdZCHZ7J4MkYaBI+ZEGvi28zsRIzEfh7Is4Nrdl6FaVrhDlsSHbv+Fq9IFwER6DWSj2qU8qCt0rMetIUnBsCJahQiyV4YMfoZI7Om53SZmiYZQhRlsAUZFhItG+8pi0momfsWWl3G7/7F/b6LOzGz9SfOR33aOpR/rI7kgoBZNIpRU+0H7veOACPLlZV+uogBOKTZw09ziGQt3/dAaMdeoykQ1RxGW01ZziwVZIFTKdC+UF7C3aMyXj5FrFycBfdHeeORM3qYF3PWBflaa9WxORuMqeQiVJA4mQtrtmmgxXQ59qQyakvXqXI9W/CzOksV4XolplNjdpWmA0Ol45OIncX+B80u+g0XNiAhE74xcuE7n6UjNqcHrKX91UuJaqd4vWaGVIfU3BVlnQ/5RE6wX6Jdnw7YmmG4EoezSHbLX0VzdZcgt3lRPhwL8+NHyD2l+tkFgE5YLsI+fFkTWgAeOMZ6CF+p/FTVJaJdS75vqppVkBGnOFeZhiXxDvqpAAj2mJhQT8YZLl4EJXsLd5cAKp4EwNNAVqWL4mVnZ/zHWH8+RHMWoE0Bg5+P9IX1UNjRBskFyCMnfO/7hbasS7EqKRBIwvfbsuCUHRI4esP/gR3bouSypq+HnoQ+SRDzHHLwOpwwUjZCH6UlPGGQJVDNYLPSBGD/600a+0kyuKoggjrFcN3Hvw17HYClHCaWtSHcZXmVX8WybE0ANgH4uZZR5dW05nRTjyKPcuNd172eUARAamxCyLrfuHeL6vqJoEurBO1lS5/kzEk4CovxkZnAtRs3qIMl/yTZJnehNlqft0v9qCqOOI5fjcBnFzvbcoY/v8FZmq2+f822B1i2hk2kN9kJ7JsiZQ+PHMi+YCMOzj10RRuttck7REG9Mx/i70tFPIRJQ7f/nJ8nubynpLca5tquOXAp+rHWMdXa6xIcsRSH2Phw9xKSrUagjyQqj8QWnHPRHvqnyKGjdwJmKPN86/FUwRJZniwrF8K6Us6NNyjHaD0MsqwUR9jD4E2BrGFbvEFP7Mdn5zo4orhfSUGmMMFJfi7bkQgBA6ppt9gzHq0PdpiKHz81Hoez3l2PCfGbBwy4vuh4/GPuZxR19o7rafvJOi60omN6+U87tK1bgy9JR2uqJa0ZibWHOvUSefBSDoE1tYAUtnYUV17Dn6gNw2Dl3UgC3+ZJCVxWZuBQ1swJSq0B8kyuicT3CJ8O1TFOSrwaGDg2eAFmrG+rMb3bbb9UU1LGzSKlGeWLWHqQiCRSeCUHacdfWiVp7F2cP99WEf70BIcg6uznmmPwjsRZBOY7HstijgWwb1u2T2ND7L/e5IeyJsO6M9XvXrfEU1VO+NHqSUeC5ZLQwf0Bw6nKmwVJxk8bkPaLTwK6Qyg9zbmb4J1a1Q4sIoQgBlE9OjkzI0MgtqOnA0dH7gWo/iDQG+ySaIfmesOv3FJ+N/sUkdP/BABCvrOBuvxrYzfjMfKzRHLlJbmygd326ClX3XkTAK2be0/+5xZ8WAcRy2iFz/bgjdhCQwOG/k6poM9AbKgkoQG3B8oyH9CQMgQqocrBGmUlaJ7q3g3cIxiSNkuHG57pvHtbLdTi/YZpVGMKRsxZHmayHDO8l1X+eaOen87SAvunSlXYtO6OYeWZzIZM733Nlb45CucCYJB2v17wXgbdc44Y7xhyigkQ1Q8z11oFixH9eBnaMc4DtNH0fiUpHTBFlBjCNEikXW+zNFlrBCZBoyOwFuzf/ObdVbVxMZSiEfsH6MNcLab2/ZCiw2hOJNNClyzRozWoajjg7K188eMZyvabnwcxBbageEcNdu83QYK/dRB99s3JjTUzII9IARWJm0SK7DLsNPJZlMN5RSfWCRyLvqtwaIX4aNe8/PSr2RLJbLiM0Kq9EaQ/XpswWsv8XSRo5YmV1x8tcvAY6oyZFL5t/IipqxLycsCOEK2bys1k/+BQJSWVMdT9FYJPjROrrsL1JIB9G+uIWbezUB735Gl5q/Y4wsPU0CkKYW5WAT5MAQQJWkaXhq9lOxYw2a+nzFPkaDv+vC1ZOHB0Lz3FJzUivNZTAMSjxwlooRw4gHFmPKWsMccAhuWK+a8T3NLOsLavbFqm3yUbCWPyNdskUo+yOiq3nP2iCiRcEktSYymOS0YjO0rhWXW2qa/EQWEth4tNlkNFUCC0o8G5Mf+xlLwfYFxHSOHr5Z366MFitcui0UMh0wzqJBantKKiaD87iNsadzv27wfD1HCqyP0HNFXpw4zi/F/N/tjbyHHCHnFM/4QE5unWE2FkH9Yz2LnDlgKyJIQQANxXnvw2SLvycK7+IWBcpk+okSUZkSenK0l5tAOrOhVXV80rLun2+D8mGqsymnzmjOWbgGImXqi/fHpuOeeYjwDLcgYNB/RZjQlHM8JopeRUxUBl/qkA2aIQf6eTF6iXm0joOecPjPgaGfdm2ZZ6hzrydal53r+JxHE9NDWCpAf2jcaHkTaAuJM5PR8meLZe388lC5emh3H+2UtH4gVq84v6zWiyfNw05q6GXR0B3iyziXAxSiHO7LC9IOsz80kyvfrtzLaiK/ZKVXYJAp70z9C8k44v4w+SnJxlawTFTxh0Wogj9PWdob6riqsVRQVSxGMTu5rh1Bmg1rQCoJEOsszXLE0cchCvp1fPSavbpxAspgrMp6+eZywojLwMZ6U5/Y+offpRJB8+vHdovqfjgIvcadwEU1w68YHB7ztwdxZ/4VAiKONCNa5U0c2IC4ZMzYgIAZP5AQpyAvPn4RSdObVqhMnyPQBGBA4qvHDwB7seV99pYmjPr7Im9SQvAN/CPWCTsAAUZAfvxnUUpWV1AOCA/cKiNOM6XW60q7yoRkX1HSr09ie9o+JTSLiMCUEVmU/79hoXeZjVsgvmvHSXV02FmZ4q+psH/cO65cW5KO19UjkNu3T3CvZ89Zkacb/AJo2cT5VfZcjz5uiNMEhgTOOroeY+VrZX0AiHNR50wNnc7N8RD8EoQbTv9abkBOI0Vc3tnn8kWWhwqY7ow5f5j2hY2mZYL3YehubSVikXNnZgxnOJ9eyHSJ/vPzknKWLoMp4JCZOlntgD2Og8JrvBiXlS/4d9lSnSMQyCOtKSiO9hbvXqZOQBdhPHmX90TVQaBLbVcUjPfAoKInK9nInFnsLncpYkZbG+rSfLetO1zPqT7rMnqrEQx+ji5NQthTTGLG4LyAabVOq/Ir6Ej8gU8ugQNAPnSQtR1YpJx0hn4Th2zc5exI1ZBWHS3yPH69/252YWWrZP5r6Lwms5EP2wOxdIKM946Hg/GM/GOiYdPa17W9ARn4HFc8bGAp8OlsfExNv0qLBUCC7Wr/Tjl9b/Mg2+1TtCOzqj9ZZehU38QPAKDLR6as/ZPP3+SfH0uCi51z3fmbncpJUAA4opzWBCMSLp9LV+ZTxWVWpH2IrJVXcGaEQPAVq3+pv/4UMZsQhdAO1zR2C2FhVzNDH1ec+7leYjiJc3xgqnpRsdrJjtYNcfi6qcBlowmvePl7HHZKy1vgkV49Z5Jy3fjD62Hpjr3yxNWvifF/AHe79ghcqKCn0tL5vV4ddxGLhpUNrE5zNCo1M21QFa2kAhwcSGvLJVKGQo0N1rPYNU1BxwU+tKYajvRcTnTNX/luibIP5z6KhokWUdpFF/a039H+vGbxRawhta+M93bNt9T6Z04QWVqJ9v0kCK4wY5dNFFUGONsyGyo5GRj6DNMvDAMqjcyayKQ30/4gTxyVqGbYAo1hF+8wQdR1cX4n+xc8bs8xNZox6eEFtMYyZPv3Z9evMVlrPI5Km1VykvOPSbroj53uNQLuSLosyFOrPJ3fsAioETM0metZcg5nw9JmYwSrr0ohez5a5WejHGQqX4REY+oVTgJRqgjvlG/r+697JLKnKI4rpU3vmukjQ7EQo4DybXKtDMPbHex9kOyd4x1f7Bc1sqqaqrrZn6mF4BThl8r5egrZ/rkIcZnZopEWTmEkIVuvywaM/aLlha3y/KrrFMKvKqcorj7kb+yEGVKpqsG5uYxf6BjVxlgatSCV2pgtZLj7pClZII9ULXEyV1MstVTDpfRDDINgEM8C0jwoU5mBpL5VcDaDtYN6avxTEILlZ9RvuvG0HIwLYF9xwASA7rH9+SfXk/sRVFhhg5R4Sj4Mf2lu/tmxOPmbWWkDZMOVWH4gd5/nDtXJQNVgSFq1r/U9KT4tNp6IqS21+BWBIqHNcESn+UtAa/w4/LLKQINoQAAAAkYyn84l78jqEhcBaWeyl1ogVwSs7HlLYIKpa55s9TSeeT7lyZBA6ThhRAFXnIx7PQ9PEc0WAAR1MZVOUfyungfRDQiqNB22912T2n6hwkA3NyPegUHYX5jhkndrVNJNXhO5LNSCarNQe/DsDonwYwEDKs9s9Pdqc8WDP9q4VyHF+fAs8yNU7S3ScG+7YT4v7IoXs9l3dV3lsqWUpdPxcWGjLZR/Hg2awE/CLg6sR7HfSxLmqnrGRvSaDRiCyYbqZvAgG1ES9dKwAva3Ln47VLbMPVvDTPnHiULGkReJ8fQC0R11p5my1ZuvdQ/+8yHSJH8Y5Ivpy/adbzN7cA8+waQGXbfY+LCapII+ONcEatTZxAMA6kuefGZKo1+k+MSk2/Vdlfhqt9W18FDd4yaiS0c3X1QNqowZ+6QXljd1qqmvmYxRZgiHan80PWhK+ZTvk/CfoPC4bigqbEcY4ffuKE2Xf31CkBeitPVETZFlZNIS0axcvrznYWbsGBCycIPFpuPbBGv85smr97XBEOmIWEnxHqX/Qq68eZY4DMeMhuSYmNYsEE77gCnn1G5U5b9gtL7zrxdmZqIuR6nJIctDxEQ9ATVfRjI7I3oGujYXCFlSNzC7fTorCeuOsuPe5FfAtYQgHaYYxFDdG59sdbPCMapBITUurErYfVFHyJxIW1z1A8Qc2UO4ML/FFrJf0avoV7Lh2sAG3xQ3bnmb5QuOZkI8UMqmD7BsSAZOS5sVxUEaFvsJ0usUDLerm3/CUPsPzYrchcnMl2pGT7F0nRC6rrkMD0NKX9jfDwkhpiTsycglAV+oDZmMf62cwkPj1EyD/oNvFGx3Bjt/i6wmwCIK7jJhLKB3E6ZoB0be/vl61vKoBmcHGjtfHiJLwvo7yiR5zQZcVKVginhFyNUEVpLYKz+ZLzQeT3e0zvxdszqOcB7sZQQfkCdNZ4sQ4v0QM0ll/7Qe1KjpjFdROcGNZSjMsskSE4A3wY06nsdmrUaBxUPC/vDgWGfY7yKYQqx3GMlHrpD204wSNYgMdgjCoM1TCPvwJwzIroAa6xbHF3JqUxij9rgX9llHaETNv8BxaNf/1G0mU0AE3kK+gLV0pEcWjpzJyrnqLj6cCbeI0avGaA3rW/iSAW+0nSnTckt4j/JJkSvF/lg4NebdRtN7QT5lxIgQIUQdYY3wMnKV63Kkew0sTGtKWV19eXHnLnfvhT9GIJicsdB5Bvq+ktCF3UVnmR4wPXaoeByFcVfBMHVijX4yqOLmoI0x8BtnrQy480WFi7Ff5wfaZ7+jnjy8iaCdEFqgIDQcjwXWlLGClLH7dDXQ8+oRwG6sqW44TxWCbza65MJ6mF3OlxmKP+5f2IwhrJFBasg9+NuT+hM1H5a/YpOs5AOcJ63seRPZPBn2a/46/OKiRhjcZVS2h+I46vrEAcLVRilbyiWTYs9c/sziqASqpGfoG59/Yfp6c9lsP8E4ZwkQFgX1fA/6MPlRCAymOlKjkPfoSq/Wi8SRFgyyhDY1yln1ipW3/lAuYZDadgfYHrmAE+2PAFCelGDdLCstaowkn62qH26VS4Kp5cDFVZKN2u69fljUbgNZXufKeaBSzZ9xq4iFJPjF3VYUdBzEY23ZLM8epEgK0f4jRFImNFTmn3VJA+MZlgxWixsR2YVy+7/GeFI2f9LjhGe4MAu73uwzvTjlgIQTh56FLNSFzSFhNY/b0HAcyTJBgGuh7kqSF4xbpi3Lw9GR4v1fWYctE4ycgzBFCiu2fHnkr4z+O7oJyvl6Ev7Oi0KLK2zlfv7DbK8U3q1oUkWc1uA1N/ipTHKGdlp9qkXWz6EiKp8qr28ieMRjoyRHEc00C/v/0QalsFzA1hsd0CLtxTUbCr5dP5hEtggvRPVxLUZ/FcXsChZae8iyMTQakKvgP9vqHG7RYWq5psBSHeQ0Q60KZgr0qNahhBARGP1dHTsVXql3GCFaKcEb1DDxUVuOg4HpfteVRA8edjKrxeG1ATdRRzsjKZiQI411EK2Qnh/1i0bjEVQud7kJA46/l9IwFCbovV7IPmfIqOsG07fwYg0EuVAT3CmZRrjsV065utNIXcRXY0Pr1PSNrNoZ1WfUYM61RNPp6DPJZ9GLsVNEiwO5OyxBxHmgASTP/6inkF4ym8pi5ORjVxnMKr6ucqsziUVXUpVu/+xwktDwdxFyiCPScX44pyJEB1gNqB36FAZ341s3HbZ8xnhRTIrjc+DtdMxqnfH0fPPMUsHVA5TW8+gNtybJ0C11oQQv8xduec12/MAkY7tfGpBkLdIJvo92EI+HmbEOFwtwdqPa9FBvApDXqwQe6QMlw1UlWC/Tc7HoH7TgDenHvhMyW7KF/9dtW8lg1XEjKK5N35jV9hE2wJMluo8snN3G3aIMhrc6hxbs8TkbksAL5tJMztI8qH/B6AK+wh2ue0WujRZldoq4ui8xqsG43+Ql1l6T2PkGiskCESgcZJynxH1Ve5McdbydkhV46F5L/scR0nviPojdDCQrUTYP2D0bTa8zHpk7kS7/wV4K8w9QUeJzJsKtfPcRc8nKPLSeYK6de9rD9Q2T6ACE+FKMMWAH5I7c5mX/Ke6ZLmlVKdbilqg1UKZer7uW+FQn97rdyuYCLAzAk1lIbuyf3ur8TdrVQVVLjGpeM6uHMhb8QaL6DDR/r4qL9vOM6T8Sh2PaIUi794SccF3o1F8++geuxvUViuZbwEpBnpgfutXd2xBV0MlJ/VUCVDKeYXNZYxHNwJI27ekwSjFjVeadR77KeItPkHe2dIvyu7zcDivYL445TsOz3lHqAmLJIIuTWDrHvq9Brpu+AvmEoqlGJSOIqZQDn0jOdThUKYlqa2aH3Il2Seu9PV9pA9IVDZtTYSmh70P7+MVtbhP17eL328hi+gq2zMKN7QRca+0sfAgFqYWBKEP7pXHM/oXL2B5jwSAeDqCn+2vSLNtplgIR4B6RDyOotKYwtHjg+PRqPopZUIiW7Pk3emPn9BuL20aXf1e3k8SriEztXIFVDNH4AVZ8n9dkemsmH6kPdufiyMN54DGFPgu1hJIhmBuJpcYEkd7NUDmoFacIKYZcZYY6ZjknTwJtqB2U9sQ29oSyPJ/GX3Mlq6h3IAuVM5/I5GRo4312EEChJK813/sJlBqhZ9+Cw0SLgy/ywst98MBgDxgOwpisAptEQbG0ugIdu5ncbtKVcQYvavQTiu4eS/k01CZdxM+Y42PBpbkZWVO9wJLajGRU0lR43acNVTKI7XI3v+gcK2okWXSeVwOguMnAdJFJX5BdwwkkhvYFBllWb8BjIfdiqLonz8tD+mb44X+Cx+8R5tgh4/w+3vRSk9cQBBJ7jOriGqA7pp40HI5BmHpDXJN9LUQ8xBKkJm/w9SrmfimiAWVt/9zurDG6/tQ5gaYyiQPDcH7CDTcyTXVXtqkyYz1/+B3+JGN6/jDxoXmOqUKAghKVDUl0DvPon6kWhbjgNCuVOs9arn/cdMtvOFon33pExPDGXX/9kYBZCQ3Zl2241G1O2Z80RQti+eNBt28aFUvSblu2nPWsU3230TQgwP/NSOnr/IjyXJBTfza5bGgnD5YyeY2YuSaTgHHR1yIFUwk7FajxXFrCi+Qbn/wX9Dd6tOI1czPHXTWKAM8+jtandGQNRbrOWMPiP3PlLgnzP2mI6a95vkVeuP0/7YqFm1RL+zBVFxhDj5C+QyfF81Coao1tL7/QNvDETovgcbY2mZ51HV2hjb2Ny/D8ADzpFff3rExx9SCPvaulHJn2DopafZPUawWpCIAeLpUPue2sAhxqst0weWy2RHjqykoXBOXPvxlaVRRkzddX2tKC1GDMvzZ0RnM1ttOVo3VCktu7+1zAJa9q+TZkT5UcVh0FTVfE78RdETyUmKEX4SOvGg/QhZNrYRLKe2ypAegCiVpD7p9hLPnXdiAx9NxzhyDUmT1VhciDVHkvGVg89bsiIBqqUUTfdhbWcwEYqjygpZDk+fFhOt0Afp/1yump6pU7fI/lygE78gH1YWCZOC2P+6d2xsBHft5sHNc79P/CF/MaX5fPjzzEqrhG+nZ8ihC3YVHxm5YdMD8tex+VzbaqzVdVNatb/SEf8H/L8M3zDYrnbNp5S1VK6yoV0URiZL+2Mtm2LTyIwnCr6s/1RlYOtYD0oR27RnXCZftRIaPQ9LNNIElfffRC/f++ibl0rEysMqvm9j0MUXww75WGVTOEN/EpvHA8mf2cEWwUwGrjJKYGwP1plWUxwAuNewre2xGRhMKOBSxRohWjVlQxPq+qXnJsSF00Pqm5N1NxnTWXLUeT1MM+l5ojMdvmr6lWO2O2Hi86/AoGZTojTxaB9KNi7ALv2/3rCkB9cZgLRZiqrXcLNRW6bNznAwBuiuKxBXLpQpeoDUMvu7GkPLEKmb90ctn58sjskPcfHmzDcS+CSEvKzpSKRVo+lXPWn3QrhEsgRAYhVL3+dnL0G20ePGpO7Xk8okOqMpY6bhvYuP2qd5vzA3780AAD9vzXrq5n1uwbUGA79tta9ozi6EY9pv9O9ca/APKSBle9uZLqDrzd324VWCxplzwX94zBXkKtDuuJgLC2S7VqGGN57e83/UNbAGB3cD3Ik9d0ZBYf4Lt9GdiiOy6D5KUUELxlGhJNXdhtKTMWfYtAX3e1pg2WTnwVB3/POtWuENnQJjJ4UADoLpfopRGx+rpMs3avd2WYGpMerGJQDifcwjon5NEfrfq69pSPreCjwO3CzvnRPylQJ1Ul5aj7PGt+fCQrym3cTnGl8oklykBcSFume8IR3ZLhOQrR0+UotQD3tGRmdXBDUFvCqNpXhhzUFU+yyFBv68rBMkIjPSAs1FMwnsilJ5UBhDn9xXPP8e6Bq1sw+8sbJx9mR9OX96cChKTXjHK171+yZGoTQiMh60IoRZabtpa3mI++rHjgVjg9AV6Xm8lWABNRjVg6e1+ohcYce9xpmyO/lkOSFp8L8MrWunVoi1MdNed9lv39QWEJQ3sVZPgAXjoL5EarKfHBulsnO8Th4s9QelSFyplmXSER8pQPPykauAZ43hU3srQwCoUvun3WtvRd+zAG7hD1TrvlJW7ZwnXxNfsrAR4kPeDQyrtg48uYwc6qgIxJuPy63W+HtePVsvpxTtNA95ABRk218G4dxHh+8TKXXE185KgMGLrNL8NF7bgrEf7pYhu2CKEiN05uGz4wqN6U29sOgYq7bxVmMccscDIR8cDSecMm4y4X1zjICFj16UTxJDQrgYLLVvDwhWs15SbxCj+yh8m6fR6HdCPGX3KCBNNeygwEbfhFrF+9a0Qg3VLX/3qw8yzDXA7+esguKuBOJBO9mNTGuig9JLYi0MYJanNbGnrILY+FF+srRLmc24zZzprUWbCdY6tR4b08vXoN4wQDg/3tMHxRk4tJSkcylSg3OSJ/PbyncPBsHLDx4aezlbueUZ4rwyNucou0et7Nn8qwfpQkcrYXRXSilE39mXBYNxucKHAUYZegAXmWibletBGkI51RiJs+LAk06J/0c6aVF4GBH2m6LgRyx1sygGWllxgy4435KVkCjX2G1cGHtPdg7SCiDhS1midkG6WcNkMhRPivETRFW7tPLiqn32UHoNcXxpaUft7yLrtCPiwI8R+yHXQQD975hgkFdjMgHBVQHhdgwUNKio0+qP/AtTwQuNfYhug2un6zP8YDN/xxsUVrsQgSX0X7hTP02hGpHUjtNvMbUZKmcZ140530FGIu2N5V7MNJ6jXuA7pPpG/HHeAgjaZjcwIJaytv3bNKGAAAAHbChmY2Ef67P6mWv96DrOnkACPXrDibUO1HgkETH+wgM6FgZd2sw8kqS8Pzhb61xZnzFgr+hXrAmQe7Gbz2V9mpB++M2LFwxIOrrwcj6+tgKJMT9BlOpKeloeZc6bY7MhMUvnCjkzP1mfRx3Z7/TRxOQyQr1F9plftfnNDCvDVBIAFiHdYlrVWmQOFV0o4zx/w28wd2jo6u6rXjz/8AnQRlNcP4ZV1XcrYPqCfGd8W51hBlH75B/5aHSTy3O26PIsMSQwfP6NS/3qPRitTcCSDic1KeBuV2TQr8Lw4dcBUzjU0XciWGtQhh0LjUU4W2V6pBELtbFVjjTXd5RfwkOHohH16Y/oXeZmB/OtYSK1vEbsbKyFI/BcvpYyFj81OX4xdcq/0d95b2J8EyeaX3coR4Zg1l34uN8aDSZlUcfMbaWIPM9jPoHuHDkMyl9B8FESVuBYoPIHoAikWdFlByBgT+kigwsZ5iebvBZYH4ocPqPDc/F6ul/DoTtktYY1ZZ5JL/78D6L6kIi5pBhVp3d3DQ54/o/ClaqCJM8c9DkhvR5pVMJbQJz3NWQfEWLC8GHKwr+2O1CCepfC/Ih+QWFtFiNq6dufhR+2uOeHDqQzGaI44mHqrGmYChlbjyOxjWQtCfzseP7I2jyydYQ5uB95uKQqPl3dgoWf+e0L5OM39I4FK6gu61AZ+t0K19taqEeUWR8PeAzQ8cXsrox39VhyQ+ZTCZYM+YMMNQMlxWCsptVQq9/MR2kkIf2i8ZV3tszeuUP0rhwX1exzFwhCgdf3gLghpTMB3Ilmrc0jYyaKQwyApg5thdmM6jJqllxjPNPExOhk/ZDaF6dLA3pKLGr3hiH57/rjtnQHlncH3+cJNfJEXS3b49WKcvZm8TvpVkJ++0/l6P1g6bnhxEdeul0N9U3UWgA+JTjZTI5o+IQIVz+Li54kw95+UnPtcHs78L9orxbkAaJa7jPc9drXf8xgvG8AMAVlw8JRM7sde4Jsc8hPvESQZuPu1eJgN/D46zr9fuC9pNEwEodaJtnRhu4yJFoJn3bPmFSw8H6/5DQDNn8kV/hJ/zG2dXQm+uthm0AvIG0amG4qokHm8fWMEw4R5qpxbWdDxG/xJcpcDKQUhbdS6P5KJQOOXpNmLz0/6togMpyz1nPgPe/cWSO3HPfVDDJVvbO77PuLbU/drPd5FTCyHY5vwIYjMRacQXtrDzmMuGErCjnW8gJDq1NJObekkFMbzS+RmgM9hD0pb4sVwO2f8M4eOlKqqVwTxaZN/mRKS28Xde9C2f/GFBId5iXd6I7a0p+FqtDV8/bQjAMcBeXNMNO/88or5+ll55Wfssv8PCcE6DqTp6fO4IZNea6lzkZO9ffuSg3F8rSvzvx5e1Q3VK89LqRt67Aoi5CROZiRB0vRTnD1k5hm377hpaEniTf771bFx9pMNS6l0qXgHEKrlfi8I+CGE/e9ArQPbnbMcv/lGU6LEzcabL66A7E7dWAkR8mHFEJo3bt1PxXeeAcSplPajdgbzlCotZ0il3CCzJSSn+mJ5LvpDuBzfrY5zEP3QTguUROoMw9z5bDDufzgWN8JK8oTMWj/BqiiZg3KVu+2OPeHuRB7oMJGc1Lk1Aj39LZzgmKZeGwIBTAYW3JSU4rzUzl1RsmSipFnQgXuZ/2IP0ktnE1GLe2YaF35R4xnJcM+IiHsMuj0Yy83HD6LIm+4C+EZmycMW+IDW7feFGI6/hOBJ5nIqZkTWgP/t7+E29FfOVddI/uvzt+Ie5i6n4zmPXxtrrBm86/gE8lFTdcGivPyb2O6NDrH3PJ+teZPqeVGaaKblLpQljMCnsZV6CK935BIP4CftBCGnXkzW2w7nzp9QVKcfINXbkVesv55OSKlk2oA31M8ZgAV2brYSxmVKO5NUEDVT+fWiRtlD3/dB99OD776nAwHPHShVyo8JvR52OvgV9/xRl7TN6w8z2I4ptQ9kTh7NFwO8dlKdLw9PNww5TW9Bf3smly22ohzXwN6vuEaMnr1KPzQJwIPWis3FwdTf+H5YNKfibSEFgYSR+BbQ8Da1fVXoVdjn3O+Hu6m81D/0oowDDbYHu2vGgUgGBVD7iRUToa544qv5aqofHUz/Y16YrCxQ/sHm7ixncmK0gbsSeJVXLj68u1qCdBu42SBBKtivR2LxRcBrdCyEL13js81eLigFZ//EwubFUJ9hw8rTZOnN0M8e4qLCVuossBoW7MXu4Y9j2J6A8L7q4dpf8J3AblUAprNSVEI4bqdxlbFyz90Yk4mdfRmmznnVlHBqi0caH9cyNsoTe1n7PiVG3kd+4RWTsRkZv+Du43jHvr2EteIX7VgqhmcuVMGs/NxGUjmz4pgmJ6KOGoQXmhN1jov/hlcVvedqF+Frm2Nf1MURqGP0pPaDNS7ffwkgzf/ulhBMkdpQVqabdk+6SoTI0uFwtOGkiZA0yU7ChfGKxwYgxoK+vQKafay2drT2x5FOPRD83Ff44m/nSvBTQTSbVK/r4gKFTdPebO7KiuiCEVbCi6Hm6YJ9coBqZgNMJHSZdzC9FZ/rYCl141YE2kWFM0ZiifnVgaRMFWyTrfh4IgxkDwsNtjl51ffAYaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+        ],
+        "branches": [
+          {
+            "label": "什么是餐桌礼仪？",
+            "items": [
+              "吃饭时要有礼貌"
+            ]
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "cn": "餐桌",
+          "py": "cān zhuō",
+          "en": "dining table"
+        },
+        {
+          "cn": "礼仪",
+          "py": "lǐ yí",
+          "en": "etiquette"
+        },
+        {
+          "cn": "礼貌",
+          "py": "lǐ mào",
+          "en": "courtesy"
+        },
+        {
+          "cn": "入座",
+          "py": "rù zuò",
+          "en": "to be seated"
+        },
+        {
+          "cn": "行为",
+          "py": "xíng wéi",
+          "en": "action"
+        },
+        {
+          "cn": "最好",
+          "py": "zuì hǎo",
+          "en": "had better"
+        },
+        {
+          "cn": "说话",
+          "py": "shuō huà",
+          "en": "to speak"
+        },
+        {
+          "cn": "公用",
+          "py": "gōng yòng",
+          "en": "public use"
+        },
+        {
+          "cn": "夹",
+          "py": "jiā",
+          "en": "to place in between; clip"
+        },
+        {
+          "cn": "一般",
+          "py": "yì bān",
+          "en": "generally"
+        },
+        {
+          "cn": "饱",
+          "py": "bǎo",
+          "en": "full"
+        },
+        {
+          "cn": "一定",
+          "py": "yí dìng",
+          "en": "definitely"
+        }
+      ]
+    },
+    {
+      "title": "入座顺序",
+      "pinyin": "rù zuò shùn xù",
+      "englishTitle": "Seating order",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "开始",
+          "p": "kāi shǐ"
+        },
+        {
+          "c": "吃饭",
+          "p": "chī fàn"
+        },
+        {
+          "c": "时",
+          "p": "shí"
+        },
+        {
+          "c": "要",
+          "p": "yào"
+        },
+        {
+          "c": "让",
+          "p": "ràng",
+          "d": "g:let / have someone do something"
+        },
+        {
+          "c": "长辈",
+          "p": "zhǎng bèi"
+        },
+        {
+          "c": "先",
+          "p": "xiān",
+          "d": "g:first"
+        },
+        {
+          "c": "入座",
+          "p": "rù zuò",
+          "d": "v:to be seated"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "对",
+          "p": "duì"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "小孩子",
+          "p": "xiǎo hái zi"
+        },
+        {
+          "c": "最后",
+          "p": "zuì hòu"
+        },
+        {
+          "c": "入座",
+          "p": "rù zuò",
+          "d": "v:to be seated"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: At the start of a meal, elders should be seated first.\nWang Yu: Right. Children are seated last.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "谁先入座？",
+            "items": [
+              "长辈先入座，小孩子最后入座"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "用餐时看手机",
+      "pinyin": "yòng cān shí kàn shǒu jī",
+      "englishTitle": "Phones at meals",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "能",
+          "p": "néng"
+        },
+        {
+          "c": "一边",
+          "p": "yì biān",
+          "d": "g:一边…一边…: doing two things at once"
+        },
+        {
+          "c": "吃饭",
+          "p": "chī fàn"
+        },
+        {
+          "c": "一边",
+          "p": "yì biān",
+          "d": "g:一边…一边…: doing two things at once"
+        },
+        {
+          "c": "看",
+          "p": "kàn"
+        },
+        {
+          "c": "手机",
+          "p": "shǒu jī"
+        },
+        {
+          "c": "吗",
+          "p": "ma"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "不能",
+          "p": "bù néng"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "这是",
+          "p": "zhè shì"
+        },
+        {
+          "c": "没有",
+          "p": "méi yǒu"
+        },
+        {
+          "c": "礼貌",
+          "p": "lǐ mào",
+          "d": "v:courtesy"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "行为",
+          "p": "xíng wéi",
+          "d": "v:action"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: Can you look at your phone while eating?\nWang Yu: No. That is impolite behavior.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "可以看手机吗？",
+            "items": [
+              "吃饭时不看手机"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "用餐时说话",
+      "pinyin": "yòng cān shí shuō huà",
+      "englishTitle": "Talking while eating",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "用餐",
+          "p": "yòng cān"
+        },
+        {
+          "c": "时",
+          "p": "shí"
+        },
+        {
+          "c": "说话",
+          "p": "shuō huà",
+          "d": "v:to speak"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "不",
+          "p": "bù"
+        },
+        {
+          "c": "礼貌",
+          "p": "lǐ mào",
+          "d": "v:courtesy"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "吗",
+          "p": "ma"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "如果",
+          "p": "rú guǒ",
+          "d": "g:if"
+        },
+        {
+          "c": "嘴里",
+          "p": "zuǐ lǐ"
+        },
+        {
+          "c": "有",
+          "p": "yǒu"
+        },
+        {
+          "c": "食物",
+          "p": "shí wù"
+        },
+        {
+          "c": "的话",
+          "p": "de huà",
+          "d": "g:if / in the event that"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "最好",
+          "p": "zuì hǎo",
+          "d": "v:had better"
+        },
+        {
+          "c": "不",
+          "p": "bù"
+        },
+        {
+          "c": "说话",
+          "p": "shuō huà",
+          "d": "v:to speak"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: Is talking during a meal impolite?\nWang Yu: If you have food in your mouth, it is best not to speak.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "什么时候最好不说话？",
+            "items": [
+              "嘴里有食物时，最好不说话"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "公筷的用法",
+      "pinyin": "gōng kuài de yòng fǎ",
+      "englishTitle": "Serving chopsticks",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "“"
+        },
+        {
+          "c": "公筷",
+          "p": "gōng kuài"
+        },
+        {
+          "c": "”"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "什么",
+          "p": "shén me"
+        },
+        {
+          "c": "意思",
+          "p": "yì si"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "它",
+          "p": "tā"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "公用",
+          "p": "gōng yòng",
+          "d": "v:public use"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "筷子",
+          "p": "kuài zi"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "就是",
+          "p": "jiù shì",
+          "d": "g:means / namely"
+        },
+        {
+          "c": "大家",
+          "p": "dà jiā"
+        },
+        {
+          "c": "用来",
+          "p": "yòng lái"
+        },
+        {
+          "c": "夹",
+          "p": "jiā",
+          "d": "v:to place in between; clip"
+        },
+        {
+          "c": "菜",
+          "p": "cài"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "筷子",
+          "p": "kuài zi"
+        },
+        {
+          "c": ","
+        },
+        {
+          "c": "一般",
+          "p": "yì bān",
+          "d": "v:generally"
+        },
+        {
+          "c": "不",
+          "p": "bù"
+        },
+        {
+          "c": "放到",
+          "p": "fàng dào"
+        },
+        {
+          "c": "口里",
+          "p": "kǒu lǐ"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: What does “serving chopsticks” mean?\nWang Yu: They are shared chopsticks used to pick up food, and generally are not put in your mouth.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "公筷怎么用？",
+            "items": [
+              "用公筷夹菜，一般不放到口里"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "别人帮忙夹菜",
+      "pinyin": "bié rén bāng máng jiā cài",
+      "englishTitle": "When someone serves you",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "如果",
+          "p": "rú guǒ",
+          "d": "g:if"
+        },
+        {
+          "c": "有人",
+          "p": "yǒu rén"
+        },
+        {
+          "c": "给",
+          "p": "gěi"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "夹",
+          "p": "jiā",
+          "d": "v:to place in between; clip"
+        },
+        {
+          "c": "菜",
+          "p": "cài"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "该",
+          "p": "gāi"
+        },
+        {
+          "c": "怎么办",
+          "p": "zěn me bàn"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "一般",
+          "p": "yì bān",
+          "d": "v:generally"
+        },
+        {
+          "c": "情况",
+          "p": "qíng kuàng"
+        },
+        {
+          "c": "下",
+          "p": "xià"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "会",
+          "p": "huì"
+        },
+        {
+          "c": "谢谢",
+          "p": "xiè xie"
+        },
+        {
+          "c": "那",
+          "p": "nà"
+        },
+        {
+          "c": "个人",
+          "p": "ge rén"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: If someone serves me food, what should I do?\nWang Yu: Generally, I would thank that person.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "别人夹菜怎么办？",
+            "items": [
+              "别人夹菜，要说谢谢"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "筷子的礼仪",
+      "pinyin": "kuài zi de lǐ yí",
+      "englishTitle": "Chopstick etiquette",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "吃饭",
+          "p": "chī fàn"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "时候",
+          "p": "shí hou"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "筷子",
+          "p": "kuài zi"
+        },
+        {
+          "c": "可以",
+          "p": "kě yǐ"
+        },
+        {
+          "c": "插",
+          "p": "chā"
+        },
+        {
+          "c": "在",
+          "p": "zài"
+        },
+        {
+          "c": "有",
+          "p": "yǒu"
+        },
+        {
+          "c": "食物",
+          "p": "shí wù"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "碗",
+          "p": "wǎn"
+        },
+        {
+          "c": "里",
+          "p": "lǐ"
+        },
+        {
+          "c": "吗",
+          "p": "ma"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "不",
+          "p": "bù"
+        },
+        {
+          "c": "可以",
+          "p": "kě yǐ"
+        },
+        {
+          "c": "。"
+        },
+        {
+          "c": "这样",
+          "p": "zhè yàng"
+        },
+        {
+          "c": "做",
+          "p": "zuò"
+        },
+        {
+          "c": "是",
+          "p": "shì"
+        },
+        {
+          "c": "很",
+          "p": "hěn"
+        },
+        {
+          "c": "不",
+          "p": "bù"
+        },
+        {
+          "c": "礼貌",
+          "p": "lǐ mào",
+          "d": "v:courtesy"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: When eating, can chopsticks be stuck into a bowl containing food?\nWang Yu: No. Doing that is very impolite.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "筷子可以插在碗里吗？",
+            "items": [
+              "不要把筷子插在有食物的碗里"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "吃饱以后",
+      "pinyin": "chī bǎo yǐ hòu",
+      "englishTitle": "After finishing a meal",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "吃",
+          "p": "chī"
+        },
+        {
+          "c": "好",
+          "p": "hǎo"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "饭",
+          "p": "fàn"
+        },
+        {
+          "c": "要",
+          "p": "yào"
+        },
+        {
+          "c": "说",
+          "p": "shuō"
+        },
+        {
+          "c": "什么",
+          "p": "shén me"
+        },
+        {
+          "c": "呢",
+          "p": "ne"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "可以",
+          "p": "kě yǐ"
+        },
+        {
+          "c": "说",
+          "p": "shuō"
+        },
+        {
+          "c": "“"
+        },
+        {
+          "c": "我",
+          "p": "wǒ"
+        },
+        {
+          "c": "吃",
+          "p": "chī"
+        },
+        {
+          "c": "饱",
+          "p": "bǎo",
+          "d": "v:full"
+        },
+        {
+          "c": "了",
+          "p": "le"
+        },
+        {
+          "c": "”"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: What should you say when you have finished eating?\nWang Yu: You can say “I am full.”",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "吃好了饭要说什么？",
+            "items": [
+              "可以说“我吃饱了”"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "离开餐桌",
+      "pinyin": "lí kāi cān zhuō",
+      "englishTitle": "Leaving the table",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "如果",
+          "p": "rú guǒ",
+          "d": "g:if"
+        },
+        {
+          "c": "想",
+          "p": "xiǎng"
+        },
+        {
+          "c": "离开",
+          "p": "lí kāi"
+        },
+        {
+          "c": "餐桌",
+          "p": "cān zhuō",
+          "d": "v:dining table"
+        },
+        {
+          "c": "的话",
+          "p": "de huà",
+          "d": "g:if / in the event that"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "怎么办",
+          "p": "zěn me bàn"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "你",
+          "p": "nǐ"
+        },
+        {
+          "c": "可以",
+          "p": "kě yǐ"
+        },
+        {
+          "c": "先",
+          "p": "xiān",
+          "d": "g:first"
+        },
+        {
+          "c": "告诉",
+          "p": "gào su"
+        },
+        {
+          "c": "同桌",
+          "p": "tóng zhuō"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "人",
+          "p": "rén"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "然后",
+          "p": "rán hòu",
+          "d": "g:then"
+        },
+        {
+          "c": "再",
+          "p": "zài",
+          "d": "g:then / afterward"
+        },
+        {
+          "c": "离开",
+          "p": "lí kāi"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: What if you want to leave the table?\nWang Yu: You can first tell the people at your table, then leave.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "离开餐桌前要做什么？",
+            "items": [
+              "先告诉同桌的人，然后再离开"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    },
+    {
+      "title": "用餐时喝什么",
+      "pinyin": "yòng cān shí hē shén me",
+      "englishTitle": "Drinks with a meal",
+      "paragraph": [
+        {
+          "c": "刘月",
+          "p": "Liú Yuè"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "吃",
+          "p": "chī"
+        },
+        {
+          "c": "中餐",
+          "p": "zhōng cān"
+        },
+        {
+          "c": "时",
+          "p": "shí"
+        },
+        {
+          "c": "一定",
+          "p": "yí dìng",
+          "d": "v:definitely"
+        },
+        {
+          "c": "要",
+          "p": "yào"
+        },
+        {
+          "c": "喝",
+          "p": "hē"
+        },
+        {
+          "c": "茶",
+          "p": "chá"
+        },
+        {
+          "c": "吗",
+          "p": "ma"
+        },
+        {
+          "c": "？"
+        },
+        {
+          "c": "王宇",
+          "p": "Wáng Yǔ"
+        },
+        {
+          "c": "："
+        },
+        {
+          "c": "你",
+          "p": "nǐ"
+        },
+        {
+          "c": "可以",
+          "p": "kě yǐ"
+        },
+        {
+          "c": "喝",
+          "p": "hē"
+        },
+        {
+          "c": "其他",
+          "p": "qí tā"
+        },
+        {
+          "c": "的",
+          "p": "de"
+        },
+        {
+          "c": "，"
+        },
+        {
+          "c": "比如",
+          "p": "bǐ rú"
+        },
+        {
+          "c": "水",
+          "p": "shuǐ"
+        },
+        {
+          "c": "、"
+        },
+        {
+          "c": "果汁",
+          "p": "guǒ zhī"
+        },
+        {
+          "c": "。"
+        }
+      ],
+      "translation": "Liu Yue: Must you drink tea when eating Chinese food?\nWang Yu: You can drink other things, such as water or juice.",
+      "mindMap": {
+        "images": [],
+        "branches": [
+          {
+            "label": "一定要喝茶吗？",
+            "items": [
+              "不一定喝茶，也可以喝水或果汁"
+            ]
+          }
+        ]
+      },
+      "vocabulary": []
+    }
+  ],
+  "mindMapLanguage": {
+    "什么是餐桌礼仪": [
+      "shén me shì cān zhuō lǐ yí",
+      "What is table etiquette?"
+    ],
+    "什么是餐桌礼仪？": [
+      "shén me shì cān zhuō lǐ yí?",
+      "What is table etiquette?"
+    ],
+    "吃饭时要有礼貌": [
+      "chī fàn shí yào yǒu lǐ mào",
+      "Be polite while eating."
+    ],
+    "入座顺序": [
+      "rù zuò shùn xù",
+      "Seating order"
+    ],
+    "谁先入座？": [
+      "shéi xiān rù zuò?",
+      "Who sits first?"
+    ],
+    "长辈先入座，小孩子最后入座": [
+      "zhǎng bèi xiān rù zuò, xiǎo hái zi zuì hòu rù zuò",
+      "Elders sit first; children sit last."
+    ],
+    "用餐时看手机": [
+      "yòng cān shí kàn shǒu jī",
+      "Phones at meals"
+    ],
+    "可以看手机吗？": [
+      "kě yǐ kàn shǒu jī ma?",
+      "Can you look at your phone?"
+    ],
+    "吃饭时不看手机": [
+      "chī fàn shí bú kàn shǒu jī",
+      "Do not look at your phone while eating."
+    ],
+    "用餐时说话": [
+      "yòng cān shí shuō huà",
+      "Talking while eating"
+    ],
+    "什么时候最好不说话？": [
+      "shén me shí hou zuì hǎo bù shuō huà?",
+      "When is it best not to speak?"
+    ],
+    "嘴里有食物时，最好不说话": [
+      "zuǐ lǐ yǒu shí wù shí, zuì hǎo bù shuō huà",
+      "Avoid talking with food in your mouth."
+    ],
+    "公筷的用法": [
+      "gōng kuài de yòng fǎ",
+      "Serving chopsticks"
+    ],
+    "公筷怎么用？": [
+      "gōng kuài zěn me yòng?",
+      "How are serving chopsticks used?"
+    ],
+    "用公筷夹菜，一般不放到口里": [
+      "yòng gōng kuài jiā cài, yì bān bú fàng dào kǒu lǐ",
+      "Use serving chopsticks to pick up food; generally do not put them in your mouth."
+    ],
+    "别人帮忙夹菜": [
+      "bié rén bāng máng jiā cài",
+      "When someone serves you"
+    ],
+    "别人夹菜怎么办？": [
+      "bié rén jiā cài zěn me bàn?",
+      "What if someone serves you food?"
+    ],
+    "别人夹菜，要说谢谢": [
+      "bié rén jiā cài, yào shuō xiè xie",
+      "Thank someone who serves you food."
+    ],
+    "筷子的礼仪": [
+      "kuài zi de lǐ yí",
+      "Chopstick etiquette"
+    ],
+    "筷子可以插在碗里吗？": [
+      "kuài zi kě yǐ chā zài wǎn lǐ ma?",
+      "Can chopsticks be stuck into a bowl?"
+    ],
+    "不要把筷子插在有食物的碗里": [
+      "bú yào bǎ kuài zi chā zài yǒu shí wù de wǎn lǐ",
+      "Do not stick chopsticks into a bowl of food."
+    ],
+    "吃饱以后": [
+      "chī bǎo yǐ hòu",
+      "After finishing a meal"
+    ],
+    "吃好了饭要说什么？": [
+      "chī hǎo le fàn yào shuō shén me?",
+      "What should you say after finishing?"
+    ],
+    "可以说“我吃饱了”": [
+      "kě yǐ shuō “wǒ chī bǎo le”",
+      "You can say “I am full.”"
+    ],
+    "离开餐桌": [
+      "lí kāi cān zhuō",
+      "Leaving the table"
+    ],
+    "离开餐桌前要做什么？": [
+      "lí kāi cān zhuō qián yào zuò shén me?",
+      "What should you do before leaving?"
+    ],
+    "先告诉同桌的人，然后再离开": [
+      "xiān gào su tóng zhuō de rén, rán hòu zài lí kāi",
+      "Tell the people at your table before leaving."
+    ],
+    "用餐时喝什么": [
+      "yòng cān shí hē shén me",
+      "Drinks with a meal"
+    ],
+    "一定要喝茶吗？": [
+      "yí dìng yào hē chá ma?",
+      "Must you drink tea?"
+    ],
+    "不一定喝茶，也可以喝水或果汁": [
+      "bù yí dìng hē chá, yě kě yǐ hē shuǐ huò guǒ zhī",
+      "Tea is not required; water or juice is also fine."
+    ]
+  },
+  "overview": {
+    "title": "餐桌礼仪",
+    "pinyin": "cān zhuō lǐ yí",
+    "englishTitle": "Table Manners",
+    "theme": {
+      "cn": "用餐时尊重别人，注意礼貌。",
+      "py": "yòng cān shí zūn zhòng bié rén, zhù yì lǐ mào.",
+      "en": "Respect others and be polite during meals."
+    },
+    "sections": [
+      {
+        "cn": "吃饭时要有礼貌",
+        "py": "chī fàn shí yào yǒu lǐ mào",
+        "en": "Be polite while eating."
+      },
+      {
+        "cn": "长辈先入座，小孩子最后入座",
+        "py": "zhǎng bèi xiān rù zuò, xiǎo hái zi zuì hòu rù zuò",
+        "en": "Elders sit first; children sit last."
+      },
+      {
+        "cn": "吃饭时不看手机",
+        "py": "chī fàn shí bú kàn shǒu jī",
+        "en": "Do not look at your phone while eating."
+      },
+      {
+        "cn": "嘴里有食物时，最好不说话",
+        "py": "zuǐ lǐ yǒu shí wù shí, zuì hǎo bù shuō huà",
+        "en": "Avoid talking with food in your mouth."
+      },
+      {
+        "cn": "用公筷夹菜，一般不放到口里",
+        "py": "yòng gōng kuài jiā cài, yì bān bú fàng dào kǒu lǐ",
+        "en": "Use serving chopsticks to pick up food; generally do not put them in your mouth."
+      },
+      {
+        "cn": "别人夹菜，要说谢谢",
+        "py": "bié rén jiā cài, yào shuō xiè xie",
+        "en": "Thank someone who serves you food."
+      },
+      {
+        "cn": "不要把筷子插在有食物的碗里",
+        "py": "bú yào bǎ kuài zi chā zài yǒu shí wù de wǎn lǐ",
+        "en": "Do not stick chopsticks into a bowl of food."
+      },
+      {
+        "cn": "可以说“我吃饱了”",
+        "py": "kě yǐ shuō “wǒ chī bǎo le”",
+        "en": "You can say “I am full.”"
+      },
+      {
+        "cn": "先告诉同桌的人，然后再离开",
+        "py": "xiān gào su tóng zhuō de rén, rán hòu zài lí kāi",
+        "en": "Tell the people at your table before leaving."
+      },
+      {
+        "cn": "不一定喝茶，也可以喝水或果汁",
+        "py": "bù yí dìng hē chá, yě kě yǐ hē shuǐ huò guǒ zhī",
+        "en": "Tea is not required; water or juice is also fine."
+      }
+    ]
+  }
+}
