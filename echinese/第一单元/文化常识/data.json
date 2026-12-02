@@ -1615,5 +1615,126 @@
         "en": "Say you are full, tell the people at your table before leaving, and choose water or juice if you wish."
       }
     }
-  ]
+  ],
+  "lessonInfo": {
+    "course": "Pre-AP Chinese",
+    "unit": "第一单元 家庭与社区",
+    "unitEnglish": "Unit 1 · Families and Communities",
+    "lesson": "文化常识",
+    "lessonEnglish": "Cultural Knowledge",
+    "titleEnglish": "Table Manners"
+  },
+  "quiz": {
+    "title": "餐桌礼仪 · 阅读理解",
+    "mcq": [
+      {
+        "id": "q1",
+        "question": "什么是餐桌礼仪？",
+        "options": [
+          "吃饭时选择自己喜欢的菜",
+          "吃饭时有礼貌的行为",
+          "吃饭时使用不同的餐具",
+          "吃饭时了解菜的做法"
+        ],
+        "answer": 1,
+        "explanation": "餐桌礼仪指吃饭时有礼貌的行为。"
+      },
+      {
+        "id": "q2",
+        "question": "开始吃饭时，应该让谁先入座？",
+        "options": [
+          "小孩子",
+          "同学",
+          "主人",
+          "长辈"
+        ],
+        "answer": 3,
+        "explanation": "长辈先入座，小孩子最后入座。"
+      },
+      {
+        "id": "q3",
+        "question": "根据课文，一边吃饭一边看手机怎么样？",
+        "options": [
+          "这是没有礼貌的行为",
+          "这是用餐时的好习惯",
+          "只要不说话就可以",
+          "只要吃完饭就可以"
+        ],
+        "answer": 0,
+        "explanation": "王宇认为吃饭时看手机没有礼貌。"
+      },
+      {
+        "id": "q4",
+        "question": "什么时候最好不说话？",
+        "options": [
+          "刚入座的时候",
+          "别人给你夹菜的时候",
+          "嘴里有食物的时候",
+          "准备喝水的时候"
+        ],
+        "answer": 2,
+        "explanation": "嘴里有食物时，最好不说话。"
+      },
+      {
+        "id": "q5",
+        "question": "公筷主要是用来做什么的？",
+        "options": [
+          "自己吃饭",
+          "给大家夹菜",
+          "把食物放进口里",
+          "搅拌自己的饮料"
+        ],
+        "answer": 1,
+        "explanation": "公筷是大家用来夹菜的筷子，一般不放到口里。"
+      },
+      {
+        "id": "q6",
+        "question": "如果别人给你夹菜，你应该怎么做？",
+        "options": [
+          "马上离开餐桌",
+          "请那个人自己吃",
+          "先看自己的手机",
+          "向那个人说谢谢"
+        ],
+        "answer": 3,
+        "explanation": "别人给你夹菜时，一般应该向对方道谢。"
+      },
+      {
+        "id": "q7",
+        "question": "根据课文，哪一种使用筷子的行为不礼貌？",
+        "options": [
+          "把筷子插在有食物的碗里",
+          "用公筷给别人夹菜",
+          "用自己的筷子吃饭",
+          "用公筷夹自己想吃的菜"
+        ],
+        "answer": 0,
+        "explanation": "不可以把筷子插在有食物的碗里。"
+      },
+      {
+        "id": "q8",
+        "question": "吃中餐时，如果不想喝茶，可以怎么办？",
+        "options": [
+          "只能等到吃完饭再喝",
+          "一定要喝一点茶",
+          "也可以喝水或果汁",
+          "只能请别人帮忙倒茶"
+        ],
+        "answer": 2,
+        "explanation": "不一定要喝茶，也可以喝水或果汁。"
+      }
+    ],
+    "saq": [
+      {
+        "id": "q9",
+        "question": "如果你已经吃饱了，想离开餐桌，你应该说什么、做什么？请用完整的句子回答。",
+        "sampleAnswer": "我可以说“我吃饱了”，然后先告诉同桌的人，再离开餐桌。"
+      },
+      {
+        "id": "q10",
+        "question": "你认为哪一条餐桌礼仪最重要？为什么？请用至少两个完整的句子回答。",
+        "sampleAnswer": "我认为吃饭时不看手机最重要。因为这样可以尊重同桌的人，也可以和大家交流。"
+      }
+    ]
+  }
 }
