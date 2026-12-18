@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026–2027 Pre-AP Final Interactive Test</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f9;color:#203047;font:16px/1.55 Arial,sans-serif}
+main{width:min(100%,1020px);margin:auto;padding:clamp(10px,3vw,26px)}
+header,section{background:#fff;border:1px solid #d8e1ed;border-radius:14px;padding:clamp(15px,3vw,24px);margin-bottom:16px}
+h1,h2,h3,p{margin:0 0 12px}
+h1{font-size:clamp(21px,4vw,28px)}
+h2{font-size:clamp(20px,3vw,25px)}
+h3{font-size:19px}
+button,input,select,textarea{font:inherit}
+button,select,input[type=text],textarea{border:1px solid #879db8;border-radius:7px;padding:7px 10px;background:white;color:#203047}
+button{font-weight:600;color:#214a74;cursor:pointer}
+button:disabled{cursor:default;opacity:.55}
+button.primary,button[aria-pressed=true]{background:#24578b;color:white;border-color:#24578b}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #488cbd;outline-offset:2px}
+.row,nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+nav{margin-top:16px;gap:6px}
+nav button{padding:6px 11px}
+.cn{font-family:KaiTi,STKaiti,"Kaiti SC","Noto Serif CJK SC",serif;font-size:clamp(20px,3vw,23px);line-height:1.95}
+.en{font-size:17px;line-height:1.65}
+ruby rt{font:12px Arial,sans-serif;color:#456280}
+.audio{font:600 13px/1.2 Arial,sans-serif;padding:5px 8px;white-space:nowrap;align-self:start;margin-top:5px}
+.audio.playing{background:#d9eaff}
+.listen{display:flex;gap:9px;align-items:baseline;margin:3px 0}
+.passage{padding:15px;background:#f6f9fd;border:1px solid #e0e9f4;border-radius:9px;margin:16px 0}
+.passage .listen+.listen{margin-top:4px}
+.passage .paragraph+.paragraph{margin-top:14px}
+fieldset{margin:14px 0 0;padding:12px 0;border:0;border-top:1px solid #dce5ef;min-width:0}
+legend{padding:0 5px 0 0;max-width:100%}
+.option{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:8px;padding:3px 8px;border-radius:7px}
+.option:has(input:checked){background:#e7f0fc}
+.option label{cursor:pointer}
+.option input{accent-color:#24578b}
+.writing{margin-top:20px}
+textarea{display:block;width:100%;min-height:90px;resize:vertical;margin:5px 0 14px}
+.essay{line-height:2.45;margin:.6em 0}
+.essay input{font-family:inherit;font-size:.9em;width:min(100%,14em);padding:.11em .45em;vertical-align:baseline;margin:.16em .22em;background:#fbfdff}
+.match-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:15px;margin:12px 0}
+.match-row{display:flex;align-items:baseline;gap:7px;border-bottom:1px solid #e6ecf3;padding:6px 0;min-width:0}
+.match-row .listen{margin:0}
+select{min-width:3.5em}
+.status{color:#465f78;font-size:14px;margin-top:8px}
+.status:empty{display:none}
+.test-timing{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:12px}
+.test-timing .reminder{font-size:14px;color:#465f78}
+.test-timing .reminder strong{color:#214a74}
+footer{margin-top:20px}
+dialog{width:min(92vw,460px);border:1px solid #d8e1ed;border-radius:14px;padding:24px;color:#203047;background:#fff;box-shadow:0 14px 50px #20304733}
+dialog::backdrop{background:#20304799}
+dialog .row{justify-content:flex-end;margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:620px){.match-grid{grid-template-columns:1fr}.audio{font-size:12px}.option{padding-inline:4px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>2026–2027 普慕纳中文学校秋季考试 · Pre‑AP</h1>
+<p>December 12, 2026</p>
+<div class="row">
+<label for="student-name">Student name / 姓名</label>
+<input id="student-name" type="text" autocomplete="name" maxlength="120">
+<button class="primary" type="button" id="submit">Submit Test / 提交</button>
+</div>
+<div id="submission-status" class="status" role="status"></div>
+<div class="test-timing">
+  <span class="reminder" id="submit-reminder"><strong>Remember to submit your test before closing this tab.</strong> 关闭页面前，请记得提交考试。</span>
+</div>
+<p style="margin-top:14px"><strong>Please complete the parts that are currently available (Parts 3, 7, 8, and 9).</strong></p>
+<nav id="parts" aria-label="Test sections"></nav>
+</header>
+<section id="exam" aria-labelledby="heading">
+<h2 id="heading" tabindex="-1"></h2>
+<div class="row">
+<button type="button" id="play-passage">🔊 Read passage</button>
+<button type="button" id="stop">Stop audio</button>
+<label for="speed">Speed</label>
+<select id="speed"><option value="0.85">Slow</option><option value="1">Normal</option></select>
+</div>
+<div id="audio-status" class="status" role="status"></div>
+<div id="section-body"></div>
+<footer class="row">
+<button id="previous" type="button">Previous part</button>
+<button id="next" type="button">Next part</button>
+</footer>
+</section>
+</main>
+<dialog id="submit-confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-description">
+  <h2 id="confirm-title">Submit your test? / 确认提交？</h2>
+  <p id="confirm-description">Your answers in Parts 3, 7, 8 and 9 will be sent to your teacher, including any unanswered questions.</p>
+  <p class="cn">第3、7、8、9部分的答案将提交给老师，未完成的题目也会一并提交。</p>
+  <div class="row">
+    <button type="button" id="cancel-submit" autofocus>Cancel / 继续作答</button>
+    <button class="primary" type="button" id="confirm-submit">Confirm Submission / 确认提交</button>
+  </div>
+</dialog>
+<script>
+'use strict';
+const sections = [{"title":"Part 3. 音乐的好处｜配对题（共 16分）","num":3,"points":16,"matches":[["1.（　　）放松身心（fàng sōng shēn xīn）","A. 用歌声告诉别人自己是开心还是难过。",["开心","难过"],"放松"],["2.（　　）表达感情（biǎo dá gǎn qíng）","B. 专心做一件事，不容易分心。",["专心做一件事"],"感情"],["3.（　　）引起共鸣（yǐn qǐ gòng míng）","C. 听了音乐，没那么紧张，心情也变好了。",["没那么紧张"],"共鸣"],["4.（　　）集中注意力（jí zhōng zhù yì lì）","D. 听到一首歌，觉得它唱出了自己的心情。",["唱出了自己的心情"],"注意力"],["5.（　　）增强记忆力（zēng qiáng jì yì lì）","E. 听讲述历史故事的歌曲，可以知道以前发生过什么。",["历史"],"记忆"],["6.（　　）传承文化（chuán chéng wén huà）","F. 更容易记住学过的东西。",["记住学过的东西"],"文化"],["7.（　　）了解历史（liǎo jiě lì shǐ）","G. 和朋友一起唱歌，让彼此更亲近。",["让彼此更亲近"],"历史"],["8.（　　）增进友谊（zēng jìn yǒu yì）","H. 教下一代唱老歌，让传统文化传下去。",["文化"],"友谊"]],"writing":["二、写作题 (4分)","9. 音乐让你有什么感觉？ 从第 1–8 题中选两个词语，用「首先」和「另外」各写一句话。每句用一个你选的词语。每句 2 分。"],"example":["范例一","首先，听轻柔的音乐能让我放松身心，让我没那么紧张。另外，有些歌会引起共鸣，让我觉得有人懂我的心情。"]},{"title":"Part 7. 乐器和歌曲介绍 · Instrument and Song (共4分)","num":7,"points":4,"writing":["我们在课堂上讨论过春节表演。你想介绍哪一种乐器和哪一首歌？你可以选一首适合春节的歌，也可以选一首关于爱的歌。请简单介绍你选的乐器和歌曲，并各写两个选择的理由。","In class, we discussed Chinese New Year performances. What instrument and song would you like to introduce? Choose a Chinese New Year song or a love song. Briefly introduce both and give two reasons for each choice. You may write in English."]},{"title":"Part 8. 最喜欢的 YouTuber (共 20分)","num":8,"points":20,"essay":["我最喜欢的 YouTuber 是＿＿＿＿＿＿＿＿。他／她常常拍＿＿＿＿＿＿＿＿的影片。我喜欢他／她，因为_____________________________________。","我最喜欢的一部影片是＿＿＿＿＿＿＿＿。这部影片里，＿＿＿＿＿＿＿＿。我看的时候觉得很＿＿＿＿＿＿＿＿，因为_______________________________。我从影片里学到了________________________________________________________。","如果我可以和他／她一起拍影片，我想拍____________________________，因为______________________________________。","我的同学＿＿＿＿＿＿最喜欢的 YouTuber 是＿＿＿＿＿＿。他们的影片都＿＿＿＿＿＿＿。","不一样的是，我喜欢的 YouTuber 是＿＿＿＿＿＿＿，同学喜欢的 YouTuber 是＿＿＿＿＿＿。","我会推荐＿＿＿＿＿＿＿＿给朋友，因为___________________________________＿＿＿＿＿。"]},{"title":"Part 9. Extra Credit 加分题（可用汉字、拼音或英文作答）（共5分）","num":9,"points":5,"writing":["选两项 （歌曲, 视频, 画作）。简单介绍每一项，写一些你喜欢或不喜欢，并各给两个具体理由。","Choose two items (Song, Video, Painting. Briefly describe each one, write whether you liked or disliked it, and give two specific reasons for each.  You may answer in Chinese characters, pinyin, or English."]}];
+const storeKey = 'pvcs-preap-final-2026-2027-restricted-3-7-8-9-v1';
+const letters = 'ABCDEFGH';
+const fields = ['359354765','814696726','130139712','1393175','1565507108',
+  '319887422','1185713746','712873246','1500013165'];
+const formEndpoint = 'https://docs.google.com/forms/d/e/1FAIpQLSfAo7JyaYeEzBSbPs5vBAOV9oui5lltssbpjVPRvsj89FoGiw/formResponse';
+const $ = id => document.getElementById(id);
+const sectionBody = $('section-body');
+const timingKey = storeKey + '-tab-opened-at';
+let openedAt = Date.now();
+try {
+  const storedStart = Number(sessionStorage.getItem(timingKey));
+  if (Number.isFinite(storedStart) && storedStart > 0 && storedStart <= openedAt) {
+    openedAt = storedStart;
+  } else {
+    sessionStorage.setItem(timingKey, String(openedAt));
+  }
+} catch {}
+let confirmedAt = null;
+let submissionSent = false;
+function elapsedTime(end = Date.now()) {
+  const seconds = Math.max(0, Math.floor((end - openedAt) / 1000));
+  return [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
+    .map(n => String(n).padStart(2,'0')).join(':');
+}
+let index = 0;
+let state = {name:'', answers:{}};
+try {
+  const saved = JSON.parse(localStorage.getItem(storeKey));
+  if (saved?.answers && typeof saved.answers === 'object') {
+    state = {name: typeof saved.name === 'string' ? saved.name : '', answers:{}};
+    sections.forEach(section => {
+      if (saved.answers[section.num] && typeof saved.answers[section.num] === 'object')
+        state.answers[section.num] = saved.answers[section.num];
+    });
+  }
+} catch {}
+$('student-name').value = state.name;
+function save() {
+  try { localStorage.setItem(storeKey, JSON.stringify(state)); } catch {}
+}
+$('student-name').oninput = event => { state.name = event.target.value; save(); };
+function hasEnteredAnswers() {
+  return !!state.name.trim() || Object.values(state.answers).some(part =>
+    Object.values(part).some(answer => typeof answer === 'string' && answer.trim()));
+}
+window.addEventListener('beforeunload', event => {
+  if (submissionSent || !hasEnteredAnswers()) return;
+  // Browsers choose their own wording for this native leave-page warning.
+  event.preventDefault();
+  event.returnValue = '';
+});
+function element(tag, className='', content='') {
+  const node = document.createElement(tag);
+  node.className = className;
+  node.textContent = content;
+  return node;
+}
+const chinese = /[\u3400-\u9fff]/;
+const annotation = /([\u3400-\u9fff]+)（([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüńňǹê\s]+)）/gi;
+function textMarkup(node, source, emphasis = []) {
+  function appendHighlighted(target, text) {
+    let cursor = 0;
+    for (const clue of emphasis) {
+      const start = text.indexOf(clue, cursor);
+      if (start === -1) continue;
+      target.append(text.slice(cursor, start), element('strong','',clue));
+      cursor = start + clue.length;
+    }
+    target.append(text.slice(cursor));
+  }
+
+  let offset = 0;
+  for (const match of source.matchAll(annotation)) {
+    const length = match[2].trim().split(/\s+/).length;
+    appendHighlighted(node, source.slice(offset, match.index) + match[1].slice(0, -length));
+    const ruby = element('ruby');
+    appendHighlighted(ruby, match[1].slice(-length));
+    ruby.append(element('rt', '', match[2]));
+    node.append(ruby);
+    offset = match.index + match[0].length;
+  }
+  appendHighlighted(node, source.slice(offset));
+}
+function plainSpeech(source) {
+  return source.replace(annotation, '$1').replace(/[_＿]{2,}/g, '，')
+    .replace(/^\s*\d+[.．]\s*/, '').replace(/[ \t]+/g, ' ').trim();
+}
+const synth = window.speechSynthesis;
+let audioRun = 0;
+let activeButton;
+function stopAudio() {
+  audioRun++;
+  if (synth) synth.cancel();
+  if (activeButton) activeButton.classList.remove('playing');
+  activeButton = null;
+  $('audio-status').textContent = '';
+}
+function playAudio(sources, button) {
+  const same = activeButton === button;
+  stopAudio();
+  if (same) return;
+  if (!synth || !window.SpeechSynthesisUtterance) {
+    $('audio-status').textContent = 'Audio needs a browser with text-to-speech support.';
+    return;
+  }
+  const run = audioRun;
+  activeButton = button;
+  button.classList.add('playing');
+  const queue = sources.map(plainSpeech).filter(Boolean);
+  function next() {
+    if (run !== audioRun) return;
+    if (!queue.length) { stopAudio(); return; }
+    const text = queue.shift();
+    const isChinese = chinese.test(text) && !/^[A-Za-z]{2,}\s/.test(text);
+    const lang = isChinese ? 'zh-CN' : 'en-US';
+    const utterance = new SpeechSynthesisUtterance(text);
+    const voices = synth.getVoices();
+    const voice = voices.find(voice => voice.lang.toLowerCase() === lang.toLowerCase()) ??
+      voices.find(voice => voice.lang.toLowerCase().startsWith(lang.slice(0,2)));
+    if (isChinese && !voice && voices.length) {
+      stopAudio();
+      $('audio-status').textContent = 'Install or enable a Mandarin text-to-speech voice on this device.';
+      return;
+    }
+    utterance.lang = lang;
+    utterance.rate = Number($('speed').value);
+    if (voice) utterance.voice = voice;
+    utterance.onend = () => setTimeout(next, 80);
+    utterance.onerror = () => {
+      if (run !== audioRun) return;
+      stopAudio();
+      $('audio-status').textContent = 'Audio could not play. Check the Mandarin or English voice settings on this device.';
+    };
+    synth.speak(utterance);
+  }
+  next();
+}
+$('stop').onclick = stopAudio;
+function audioButton(source) {
+  const button = element('button','audio','🔊');
+  button.type = 'button';
+  button.setAttribute('aria-label', 'Listen / 朗读');
+  button.title = 'Listen / 朗读';
+  button.onclick = () => playAudio([source], button);
+  return button;
+}
+function listenLine(source, emphasis = []) {
+  const line = element('div','listen');
+  const text = element('span',chinese.test(source) ? 'cn' : 'en');
+  textMarkup(text, source, emphasis);
+  line.append(audioButton(source),text);
+  return line;
+}
+function write(part, key, value) {
+  (state.answers[part] ??= {})[key] = value;
+  save();
+}
+function value(part,key) { return state.answers[part]?.[key] ?? ''; }
+function written(parent,part,key,label) {
+  const id = 'response-' + part + '-' + key;
+  const caption = element('label','en',label);
+  caption.htmlFor = id;
+  const box = element('textarea','cn');
+  box.id = id;
+  box.value = value(part,key);
+  box.oninput = () => write(part,key,box.value);
+  parent.append(caption,box);
+}
+function sentences(source) {
+  return (source.match(/[^。！？]+[。！？]*[”’」]?/g) ?? [source]).map(s=>s.trim()).filter(Boolean);
+}
+function renderQuestions(section) {
+  if (section.intro) sectionBody.append(listenLine(section.intro));
+  section.questions.forEach(([prompt,options],i) => {
+    const question = element('fieldset');
+    const legend = element('legend');
+    legend.append(listenLine(prompt));
+    question.append(legend);
+    const key = 'q' + (i+1);
+    options.forEach((option,j) => {
+      const row = element('div','option');
+      const radio = element('input');
+      radio.type = 'radio';
+      radio.name = 'part' + section.num + '-' + key;
+      radio.id = radio.name + '-' + j;
+      radio.value = letters[j];
+      radio.checked = value(section.num,key) === radio.value;
+      radio.onchange = () => write(section.num,key,radio.value);
+      const label = element('label',chinese.test(option) ? 'cn' : 'en');
+      label.htmlFor = radio.id;
+      textMarkup(label,option);
+      row.append(radio,label,audioButton(option));
+      question.append(row);
+    });
+    sectionBody.append(question);
+  });
+}
+function renderMatching(section) {
+  const selectors = [];
+  function syncMatching() {
+    const used = new Set(selectors.map(select => select.value).filter(Boolean));
+    selectors.forEach(select => Array.from(select.options).forEach(option => {
+      option.disabled = !!option.value && option.value !== select.value && used.has(option.value);
+    }));
+  }
+  for (let group=0;group<2;group++) {
+    const grid = element('div','match-grid');
+    const words = element('div');
+    const meanings = element('div');
+    words.append(element('h3','','词语和拼音'));
+    meanings.append(element('h3','','简单的意思'));
+    section.matches.slice(group*4,group*4+4).forEach(([term,meaning,clues,keyword],j) => {
+      const number = group*4+j+1;
+      const key = 'q' + number;
+      const row = element('div','match-row');
+      const select = element('select');
+      select.setAttribute('aria-label','第 ' + number + ' 题配对答案');
+      ['',...letters.slice(group*4,group*4+4)].forEach(letter => {
+        const option = element('option','',letter || '—');
+        option.value = letter;
+        select.append(option);
+      });
+      select.value = value(section.num,key);
+      select.onchange = () => { write(section.num,key,select.value); syncMatching(); };
+      selectors.push(select);
+      row.append(select,listenLine(term.replace(/（[　 ]+）/,''),[keyword]));
+      words.append(row);
+      meanings.append(listenLine(meaning,clues));
+    });
+    grid.append(words,meanings);
+    sectionBody.append(grid);
+  }
+  syncMatching();
+}
+function renderWriting(section) {
+  const block = element('div','writing');
+  section.writing.forEach(chunk => chunk.split('\n').filter(Boolean).forEach(line => block.append(listenLine(line))));
+  if (section.num === 3) {
+    written(block,3,'first','首先，');
+    written(block,3,'also','另外，');
+    section.example.forEach(line => block.append(listenLine(line)));
+  }
+  if (section.num === 7) written(block,7,'response','乐器和歌曲介绍 / Your response');
+  if (section.num === 9) {
+    written(block,9,'item1','第一项 / First item (optional)');
+    written(block,9,'item2','第二项 / Second item (optional)');
+  }
+  sectionBody.append(block);
+}
+function renderEssay(section) {
+  sectionBody.append(element('p','status','Type your answers directly in the blanks. 请直接在空格中输入答案。'));
+  let blank = 0;
+  section.essay.forEach(source => {
+    const line = element('div','listen essay');
+    const text = element('div','cn');
+    line.append(audioButton(source),text);
+    for (const segment of source.split(/([_＿]{2,})/)) {
+      if (!/^[_＿]{2,}$/.test(segment)) { text.append(segment); continue; }
+      const key = 'blank' + (++blank);
+      const input = element('input');
+      input.type = 'text';
+      input.setAttribute('aria-label','写作第 ' + blank + ' 空');
+      input.value = value(8,key);
+      input.onpaste = event => event.preventDefault();
+      input.ondrop = event => event.preventDefault();
+      input.onbeforeinput = event => {
+        if (event.inputType.startsWith('insertFromPaste') || event.inputType === 'insertFromDrop') {
+          event.preventDefault();
+        }
+      };
+      input.oninput = () => write(8,key,input.value);
+      text.append(input);
+    }
+    sectionBody.append(line);
+  });
+}
+const navButtons = [];
+for (let part = 1; part <= 9; part++) {
+  const i = sections.findIndex(section => section.num === part);
+  const button = element('button','', 'Part ' + part + (i === -1 ? ' 🔒' : ''));
+  button.type = 'button';
+  if (i === -1) {
+    button.disabled = true;
+    button.title = 'Locked / 暂未开放';
+    button.setAttribute('aria-label','Part ' + part + ' — Locked');
+  } else {
+    button.onclick = () => show(i);
+    navButtons[i] = button;
+  }
+  $('parts').append(button);
+}
+function show(i, announce=true) {
+  if (!Number.isInteger(i) || i < 0 || i >= sections.length) return;
+  index = i;
+  stopAudio();
+  const section = sections[i];
+  $('heading').textContent = section.title;
+  navButtons.forEach((button,n) => button.setAttribute('aria-pressed', String(n === i)));
+  sectionBody.replaceChildren();
+  $('play-passage').hidden = !section.passages;
+  $('previous').disabled = i === 0;
+  $('next').disabled = i === sections.length-1;
+  if (section.passages) {
+    const passage = element('div','passage');
+    section.passages.forEach(source => {
+      const paragraph = element('div','paragraph');
+      paragraph.append(...sentences(source).map(sentence => listenLine(sentence)));
+      passage.append(paragraph);
+    });
+    sectionBody.append(passage);
+    $('play-passage').onclick = () => playAudio(section.passages.flatMap(sentences), $('play-passage'));
+  }
+  if (section.questions) renderQuestions(section);
+  if (section.matches) renderMatching(section);
+  if (section.writing) renderWriting(section);
+  if (section.essay) renderEssay(section);
+  if (announce) $('heading').focus();
+}
+$('previous').onclick = () => show(index-1);
+$('next').onclick = () => show(index+1);
+const writtenResponseKeys = {3:['first','also'],7:['response'],9:['item1','item2']};
+const responseLabels = {first:'首先',also:'另外',response:'乐器和歌曲',item1:'第一项',item2:'第二项'};
+function responseFor(section) {
+  const objective = section.questions ?? section.matches ?? [];
+  const lines = objective.map((item,i) => {
+    const choice = value(section.num,'q'+(i+1));
+    const selected = section.questions ? item[1][letters.indexOf(choice)] :
+      section.matches[letters.indexOf(choice)]?.[1];
+    return (i+1)+'. '+(choice ? (selected ?? choice) : '[Unanswered]');
+  });
+  if (section.num === 8) lines.push(...section.essay.map((line,i) => {
+    const indexBefore = section.essay.slice(0,i).join('').match(/[_＿]{2,}/g)?.length ?? 0;
+    let blank = indexBefore;
+    return line.replace(/[_＿]{2,}/g, () => value(8,'blank'+(++blank)).trim() || '[Unanswered]');
+  }));
+  const textKeys = writtenResponseKeys[section.num] ?? [];
+  textKeys.forEach(key => lines.push(responseLabels[key]+' '+(value(section.num,key).trim() || '[Unanswered]')));
+  return section.title+'\n'+lines.join('\n');
+}
+const confirmation = $('submit-confirmation');
+$('submit').onclick = () => {
+  const status = $('submission-status');
+  if (!state.name.trim()) {
+    status.textContent='Enter your name before submitting.';
+    $('student-name').focus();
+    return;
+  }
+  status.textContent = '';
+  confirmation.showModal();
+};
+$('cancel-submit').onclick = () => confirmation.close();
+$('confirm-submit').onclick = async () => {
+  if (!confirmation.open || $('submit').disabled) return;
+  confirmation.close();
+  confirmedAt = Date.now();
+  const status = $('submission-status');
+  const form = new URLSearchParams({
+    'entry.90557580': state.name.trim(),
+    'entry.1597052327': 'Pre AP',
+    'entry.176698032': 'Pending teacher grading (restricted test: Parts 3, 7, 8, 9)' +
+      '\nElapsed time (HH:MM:SS): ' + elapsedTime(confirmedAt) +
+      '\nOpened (UTC): ' + new Date(openedAt).toISOString() +
+      '\nSubmission confirmed (UTC): ' + new Date(confirmedAt).toISOString()
+  });
+  for (let part = 1; part <= fields.length; part++) {
+    const section = sections.find(section => section.num === part);
+    form.set('entry.'+fields[part-1], section ? responseFor(section) : 'Part '+part+' — [Locked; not available in this version]');
+  }
+  const button = $('submit');
+  button.disabled = true;
+  status.textContent='Sending your test…';
+  try {
+    await fetch(formEndpoint,{method:'POST',mode:'no-cors',body:form});
+    submissionSent = true;
+    $('submit-reminder').hidden = true;
+    status.textContent='Submission sent to Google Forms. Your teacher can verify receipt.';
+  } catch {
+    confirmedAt = null;
+    button.disabled=false;
+    status.textContent='The test could not be sent. Your answers are still on this device. Try again when connected.';
+  }
+};
+show(0,false);
+</script>
+</body>
+</html>
