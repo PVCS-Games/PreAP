@@ -1,19 +1,447 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pre-AP Fall Test</title><style>*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#203047;font:16px Arial,sans-serif}main{max-width:1000px;margin:auto;padding:20px}section,header{background:white;border:1px solid #dbe3ee;border-radius:14px;padding:20px;margin-bottom:16px}h1{font-size:24px;margin:0 0 8px}h2{font-size:20px;margin:0 0 12px}nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}button{cursor:pointer;border:1px solid #b8c8dc;background:white;border-radius:8px;padding:9px 13px;color:#24476e;font-weight:600}button.primary{background:#24578b;color:white;border-color:#24578b}button:disabled{opacity:.45;cursor:default}input[type=text]{padding:10px;border:1px solid #b8c8dc;border-radius:8px;min-width:160px} .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.cn{font-family:KaiTi,STKaiti,"Kaiti SC",serif;font-size:23px;line-height:1.8}ruby rt{font:12px Arial;color:#506780} .q{padding:14px 0;border-top:1px solid #e5eaf0}.opt{display:flex;align-items:center;gap:8px;padding:5px 8px;border-radius:7px}.opt:has(input:checked){background:#e8f1fc}.audio{padding:4px 8px;font-size:13px;vertical-align:middle;margin-right:8px}.muted{color:#63758b;font-size:14px}.good{color:#187546}.bad{color:#ab3030}progress{width:100%;height:10px} @media(max-width:550px){main{padding:10px}section,header{padding:13px}.cn{font-size:21px}}#passage.cn{line-height:2.8}#passage p{margin:20px 0 24px}.matchgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.matchrow{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #e5eaf0}.matchrow select{font:18px Arial;padding:8px;border:1px solid #b8c8dc;border-radius:8px;background:white}.matchrow .cn{font-size:21px}.response4{width:100%;font:20px KaiTi,serif;padding:12px;border:1px solid #b8c8dc;border-radius:8px}@media(max-width:650px){.matchgrid{grid-template-columns:1fr}}[hidden]{display:none!important}.essay9{line-height:2.5;margin:16px 0 24px}.blank9{display:inline-block;vertical-align:middle;resize:vertical;min-height:42px;width: min(100%, 330px);padding:6px 10px;border:1px solid #b8c8dc;border-radius:8px;background:#f8fbff;font:20px KaiTi,STKaiti,serif;line-height:1.5;color:#203047;margin:4px 5px;overflow:hidden}.blank9:focus{outline:2px solid #24578b}</style><main><header><h1>2026–2027 普慕纳中文学校 秋季考试 · Pre-AP</h1><p class="muted">December 12, 2026 · Interactive test</p><div class="bar"><label>Student name / 姓名 <input id="name" type="text" autocomplete="off"></label><span id="score" aria-live="polite">Score: — / 10</span></div><div class="bar" style="margin-top:12px"><button class="primary" id="submitTest">Submit entire test</button><span id="totalAuto" class="muted"></span></div><p class="muted" id="status">Google Form connected · Submit all 10 sections when finished.</p><progress id="progress" max="10" value="0"></progress><div id="count" class="muted">0 / 10 answered</div></header><nav id="nav"></nav><section><h2>Part 1. 餐桌礼仪 <small>（共 10 分）</small></h2><div class="bar"><button id="all">🔊 Read passage</button><button id="stop">Stop audio</button><label><input type="checkbox" id="py" checked> Pinyin</label></div><div id="passage" class="cn"></div></section><section id="questionSection"><h2>选择题</h2><p>请根据短文内容，圈出最合适的答案。</p><div id="questions" class="cn"></div><div id="open" hidden class="q"><h2>11. 开放题｜Open-Ended Question （4 分）</h2><p class="cn" id="prompt"></p><p>Why do you think Li Ziqi’s videos help people around the world learn about Chinese culture? Answer in two sentences and include one example from the passage.</p><textarea id="written" rows="5" style="width:100%;font-size:20px;padding:12px;border:1px solid #b8c8dc;border-radius:8px" placeholder="请用两句话回答"></textarea><p class="muted">4 points — teacher review required.</p></div><div id="match4" hidden></div><div id="open5" hidden class="q"><h2>二、简答题（4 分）</h2><p>请用完整的句子回答。</p><p class="cn" id="prompt5"></p><p>Which of these three songs is your favorite: “Kong Si Kong Si,” “Listen to Mom,” or “Childhood”? Briefly describe what the song is about and give two reasons why you like it.</p><textarea id="writing5" class="response4" rows="5" placeholder="请用完整的句子回答"></textarea><p class="muted">4 points — teacher review required.</p></div><div id="oral7" hidden></div><div id="write8" hidden></div><div id="write9" hidden></div><div id="extra10" hidden></div><button class="primary" id="bottom">Review score</button></section></main><script>let data={"paras": ["第一次到中国朋友家吃饭的同学，请注意下面的餐桌礼仪。我们要入乡随俗（rù xiāng suí sú），尊重（zūn zhòng）当地的用餐习惯。开始吃饭时，要让长辈（zhǎng bèi）先入座（rù zuò），小孩一般最后入座。大家按顺序入座，场面就会井然有序（jǐng rán yǒu xù）。", "吃饭时要细嚼慢咽（xì jiáo màn yàn），也不要一边吃饭一边看手机。如果嘴里有食物（shí wù），最好先吃完再说话。桌上的公筷（gōng kuài）是大家用来夹菜（jiā cài）的，一般不放到口里。如果有人给你夹菜，可以先说“谢谢”。筷子一定不能插在有食物的碗里。", "吃好以后，可以说“我吃饱了”。如果想离开餐桌（cān zhuō），要先告诉同桌的人，然后再离开。饮料可以自己选择，不一定要喝茶。"], "qs": [["第一次到中国朋友家吃饭，怎样做才算“入乡随俗（rù xiāng suí sú）”？", "请主人照自己的习惯做", "尊重（zūn zhòng）当地的用餐习惯", "只按自己的习惯吃饭"], ["吃饭时，应该让谁先入座（rù zuò）？", "长辈（zhǎng bèi）", "小孩", "最先到的人"], ["哪一种情况可以用“井然有序（jǐng rán yǒu xù）”来形容？", "大家抢着坐下", "大家站着等，谁也不坐", "大家按先后顺序（xiān hòu shùn xù）坐下"], ["“细嚼慢咽（xì jiáo màn yàn）”是什么意思？", "大口吃，赶快吞下去", "慢慢嚼，慢慢吞", "一边嚼，一边说话"], ["根据短文，吃饭时不应该做什么？", "慢慢吃东西", "用公筷（gōng kuài）夹菜（jiā cài）", "一边吃饭一边看手机"], ["嘴里还有食物（shí wù）时，如果想说话，应该怎么做？", "先把食物吃完再说", "马上开口说话", "捂着嘴边吃边说"], ["桌上的公筷是用来做什么的？", "插在饭碗里", "从公用的菜盘里夹菜", "把食物送进自己嘴里"], ["别人给你夹菜时，你可以说什么？", "“我吃饱了。”", "“请坐。”", "“谢谢。”"], ["如果你想离开餐桌（cān zhuō），应该先做什么？", "告诉同桌的人", "把筷子插在碗里", "拿出手机看一看"], ["在中国朋友家吃饭，一定要喝茶吗？", "一定要喝茶", "不一定，喝什么可以自己选", "只有小孩可以选别的饮料"]]};let key=[1,0,2,1,2,0,1,2,0,1];const parts=[data,{"paras": ["现在，很多年轻人喜欢看网红主播（wǎng hóng zhǔ bō）的视频。王老师请同学们以“中国网红主播”为话题做报告（bào gào）。刘月比较了几位网红主播，最后决定介绍李子柒。下面是她的报告。", "同学们好！今天我要介绍李子柒。她是我最喜欢的中国网红主播。她在 YouTube 上有很多粉丝。", "李子柒和奶奶住在四川的一个小山村里。她勤劳（qín láo）、善良，也很能干。她心灵手巧（xīn líng shǒu qiǎo），会做秋千（qiū qiān），也会做很多好吃的中国菜。", "她常常在乡村田园（tián yuán）里拍视频。那里的风景如诗如画（rú shī rú huà）。她穿着中国传统服装，给大家看她怎样做各种美食。世界各地的人可以通过她的视频（tōng guò tā de shì pín）了解中国的乡村生活。", "我很喜欢李子柒的视频。看了她的视频，我越来越爱中国文化了。"], "qs": [["王老师让学生以什么为话题做报告？", "中国网红主播", "中国传统节日", "中国城市生活", "中国传统美食"], ["刘月比较了一些网红主播后，决定介绍谁？", "王老师", "李子柒", "自己的奶奶", "一位同学"], ["根据课文，李子柒在哪个平台上拥有很多粉丝？", "微信", "微博", "YouTube", "抖音"], ["李子柒跟谁生活在四川的小山村里？", "她的父母", "她的朋友", "她的老师", "她的奶奶"], ["下面哪一组最符合课文对李子柒的描述？", "勤劳、善良、能干", "勤劳、严肃、害羞", "善良、安静、紧张", "能干、骄傲、着急"], ["李子柒在视频中主要展示什么？", "城市里的现代建筑", "传统服装和各种美食", "学校里的学习活动", "世界各地的旅行"], ["李子柒做视频的主要场景是什么？", "城市的高楼大厦", "现代的购物中心", "美丽的乡村田园", "学校的中文教室"], ["李子柒的视频对刘月有什么影响？", "让她想搬到城市", "让她对传统文化失去兴趣", "让她只关注粉丝的数量", "让她越来越爱中国文化"], ["哪一项最能看出李子柒“心灵手巧”？", "她和奶奶住在一起", "她会做秋千，也会做很多好吃的菜", "她住在四川的小山村里", "她在 YouTube 上有很多粉丝"], ["文中用“如诗如画”来形容什么？", "李子柒做的美食", "李子柒穿的衣服", "小山村的美丽风景", "刘月的课堂报告"]]},{"paras": ["从前，有一个人叫公明仪。他很会弹琴。一天，他看见一头牛正在吃草，就弹了一首曲子给它听。琴声像万马奔腾（wàn mǎ bēn téng）一样响亮。可是，牛还是低着头吃草。公明仪自言自语（zì yán zì yǔ）：“我弹得这么好听，它怎么不抬头呢？”于是，他换了一种弹法，用琴声模仿小牛的叫声。牛一听，就抬起头，朝他走了过来。原来，这是牛熟悉的声音。后来，人们用“对牛弹琴（duì niú tán qín）”来比喻对听不懂或不感兴趣的人讲道理。跟别人说话时，可以用对方听得懂的方式来说。"], "qs": [["公明仪最会做什么", "画画", "弹琴", "跳舞", "唱歌"], ["公明仪看到牛的时候，牛正在做什么？", "睡觉", "喝水", "吃草", "跑步"], ["文中用“万马奔腾”来形容什么？", "响亮的琴声", "牛走路的样子", "田野里的风景", "小牛的叫声"], ["公明仪第一次弹琴时，牛有什么反应？", "朝他走过来", "跑得很远", "抬头看他", "继续低头吃草"], ["公明仪“自言自语”是什么意思？", "跟朋友说话", "自己跟自己说话", "请大家一起唱", "学小牛的叫声"], ["公明仪后来用琴声模仿什么？", "鸟的叫声", "马跑步的声音", "小牛的叫声", "下雨的声音"], ["牛后来为什么抬起头？", "因为它听到了熟悉的声音", "因为它看到了新鲜的草", "因为公明仪走到了它面前", "因为周围突然安静了"], ["哪一种情况可以用“对牛弹琴”来形容？", "给喜欢音乐的同学弹一首歌", "用简单的话教弟弟做功课", "跟朋友聊两人都喜欢的游戏", "跟听不懂规则的人一直讲复杂的比赛规则"]]}, {paras:[],qs:Array.from({length:8},()=>[])},{"paras": ["周杰伦是台湾有名的歌手和音乐人。他从小学习钢琴，后来成为歌手，让更多人听到他的作品。他有些歌节奏很快，让人想跟着唱。和朋友一起唱这些歌，也能让彼此更亲近。", "他常常把中国传统音乐和现代音乐放在一起，创造出特别的声音。《青花瓷》让人想到美丽的瓷器，《稻香》鼓励大家珍惜生活中的快乐。周杰伦也用歌声表达对家人的爱。《听妈妈的话》就提醒大家关心妈妈，感谢妈妈的爱。"], "qs": [["周杰伦是哪里有名的歌手和音乐人？", "台湾", "北京", "上海", "美国"], ["周杰伦从小学习什么乐器？", "小提琴", "钢琴", "吉他", "二胡"], ["周杰伦后来做了什么，让更多人听到他的作品？", "成为画家", "成为老师", "成为歌手", "成为运动员"], ["周杰伦有的歌曲节奏很快，会让人怎么样？", "想睡觉", "想跟着唱", "觉得害怕", "不想听音乐"], ["周杰伦怎样创造出特别的声音？", "只唱外国歌曲", "只用一种乐器", "把中国传统音乐和现代音乐放在一起", "完全不使用旋律"], ["《青花瓷》让人想到什么？", "美丽的瓷器", "快乐的运动", "海边的风景", "学校的教室"], ["《稻香》鼓励人们做什么？", "天天练习钢琴", "珍惜生活中的快乐", "学习制作瓷器", "去很多地方旅行"], ["《听妈妈的话》主要提醒大家什么？", "学习一种新乐器", "写更多歌曲", "关心妈妈并感谢妈妈的爱", "每天听很快的音乐"]]},{"paras": ["王羲之（wáng xī zhī）从小就喜欢用毛笔写字。他每天练完字，就去水池边洗毛笔。过了很多年，墨汁把池水染黑了。大家就叫它“墨池（mò chí）”。王羲之的字越写越好。他还是天天练，也常常试试新的写法。", "有一天，他沉浸（chén jìn）在练字中，连午饭都忘了。他一边看着纸上的字，一边拿馒头蘸着（zhàn zhe）吃。妈妈走进来，看见他的嘴黑黑的。原来，他把墨汁当成了蒜泥（suàn ní）！", "妈妈问：“你已经写得很好了，为什么还要练？”他说：“只学别人，写不出自己的样子。我想试试自己的写法。”", "王羲之练了很多年，也试了很多种写法。后来，他的字有了自己的样子，他也成了一位有名的书法家。"], "qs": [["What is the story mostly about?", "Wang Xizhi liked to eat steamed buns.", "Wang Xizhi practiced hard and found his own way to write.", "Wang Xizhi liked to play by the pool.", "Wang Xizhi learned from many teachers."], ["Why did people call the pool “墨池”?", "Wang Xizhi wrote words beside it.", "Children played in it.", "Ink from his brush made the water black.", "People filled it with clean water."], ["What does “沉浸” mean in paragraph 2?", "To be so focused that you forget other things", "To finish something very fast", "To feel scared", "To want to stop"], ["Why did Wang Xizhi keep practicing?", "He wanted to copy other people’s writing.", "He wanted a new brush.", "He wanted to write faster.", "He wanted to find his own way to write."], ["What can we learn from the story?", "Keep practicing and try new ways to get better.", "Use a new brush every day.", "Stop practicing once you do well.", "Learn one way and use it every time."], ["What did Wang Xizhi think was garlic paste?", "Water", "A piece of steamed bun", "Ink", "Soy sauce"], ["What did Wang Xizhi do after practicing each day?", "He washed his brush by the pool.", "He went home to eat lunch.", "He bought a new brush.", "He showed his writing to his mother."], ["What did Wang Xizhi’s mother notice when she walked in?", "His hands were wet.", "His brush was broken.", "His clothes were dirty.", "His mouth was black."], ["What did Wang Xizhi become after years of practice?", "A famous painter", "A famous calligrapher", "A famous cook", "A famous musician"]]},{paras:[],qs:[]},{paras:[],qs:[]},{paras:[],qs:[]},{paras:[],qs:[]}];const keys=[key,[0,1,2,3,0,1,2,3,1,2],[1,2,0,3,1,2,0,3],[2,0,3,1,5,7,4,6],[0,1,2,1,2,0,1,2],[1,2,0,3,0,2,0,3,1],[],[],[],[]];let part=0;const $=id=>document.getElementById(id);let saved={};try{saved=JSON.parse(localStorage.getItem('preap-dec2026-v1')||'{}')}catch{};let banks=[saved.answers||{},saved.part2||{},saved.part3||{},saved.part4||{},saved.part5||{},saved.part6||{},saved.part7||{},saved.part8||{},saved.part9||{},saved.part10||{}];let writing5=saved.writing5||"";let writing4=saved.writing4||["",""];let answers=banks[0];let written=saved.written||"";$('name').value=saved.name||'';function save(){try{localStorage.setItem('preap-dec2026-v1',JSON.stringify({name:$('name').value,answers:banks[0],part2:banks[1],part3:banks[2],part4:banks[3],part5:banks[4],part6:banks[5],part7:banks[6],part8:banks[7],part9:banks[8],part10:banks[9],writing5,writing4,written}))}catch{}}function speak(t){if(!window.speechSynthesis){alert('Audio is not supported in this browser.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/（[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüńňǹ\s]+）/gi,''));u.lang=(part===5||part===6||part===7||part===9)&&/^[A-Za-z]/.test(t)?'en-US':'zh-CN';u.rate=.85;const v=speechSynthesis.getVoices().find(x=>x.lang===u.lang);if(v)u.voice=v;speechSynthesis.speak(u)}function text(t){let f=document.createDocumentFragment(),last=0;const re=/([\u4e00-\u9fff]+)（([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü\s]+)）/gi;for(const m of t.matchAll(re)){let n=m[2].trim().split(/\s+/).length;let word=m[1].slice(-n);f.append(t.slice(last,m.index)+m[1].slice(0,-n));let r=document.createElement('ruby');r.append(word);let rt=document.createElement('rt');rt.textContent=m[2];rt.hidden=!$('py').checked;r.append(rt);f.append(r);last=m.index+m[0].length}f.append(t.slice(last));return f}function audio(t){let b=document.createElement('button');b.className='audio';b.textContent='🔊';b.title='Listen';b.setAttribute('aria-label','Listen');b.onclick=()=>speak(t);return b}function render(){if(part===9){render10();return;}if(part===8){render9();return;}if(part===7){render8();return;}if(part===6){render7();return;}if(part===3){render4();return;} $('passage').replaceChildren();for(const p of data.paras){let el=document.createElement('p');for(const line of p.match(/[^。！？]+[。！？]?/g)||[p]){let span=document.createElement('span');span.append(audio(line),text(line));el.append(span)}$('passage').append(el)}$('questions').replaceChildren();data.qs.forEach((q,i)=>{let d=document.createElement('div');d.className='q';let title=document.createElement('div');title.append(audio(q[0]),document.createTextNode((i+1)+'. '),text(q[0]));d.append(title);q.slice(1).forEach((o,j)=>{let l=document.createElement('div');l.className='opt';let r=document.createElement('input');r.type='radio';r.name='q'+i;r.id='q'+i+'-'+j;r.checked=answers[i]===j;r.onchange=()=>{answers[i]=j;save();update();clearScore()};let lab=document.createElement('label');lab.htmlFor=r.id;lab.append('ABCD'[j]+'. ',text(o));l.append(r,lab,audio(o));d.append(l)});$('questions').append(d)});update()}function update(){if(part===9){let n=[0,1].filter(i=>answers["choice"+i]&&(answers["response"+i]||"").trim()).length;$("progress").max=2;$("progress").value=n;$("count").textContent=n+" / 2 items completed";return;}if(part===8){let n=Array.from({length:17},(_,i)=>i).filter(i=>(answers[i]||"").trim()).length;$("progress").max=17;$("progress").value=n;$("count").textContent=n+" / 17 blanks completed";return;}if(part===7){let n=[0,1].filter(i=>(answers[i]||" ").trim()).length;$("progress").max=2;$("progress").value=n;$("count").textContent=n+" / 2 responses";return;}if(part===6){$("progress").max=1;$("progress").value=answers.ready?1:0;$("count").textContent=answers.ready?"Ready to present":"Oral presentation — preparation pending";return;}if(part===3){let done=Object.keys(answers).length+writing4.filter(x=>x.trim()).length;$("progress").max=10;$("progress").value=done;$("count").textContent=done+" / 10 answered";return;}let n=Object.keys(answers).length,extra=(part===1||part===4)?1:0,total=data.qs.length+extra,done=n+(extra&&(part===4?writing5:written).trim()?1:0);$('progress').max=total;$('progress').value=done;$('count').textContent=done+' / '+total+' answered'}function check(){if(part===9){if([0,1].some(i=>!answers["choice"+i]||!(answers["response"+i]||"").trim())||answers.choice0===answers.choice1){alert("Please choose two different items and complete both responses.");return;}$("score").textContent="Extra credit: teacher grading pending / 5";window.scrollTo({top:0,behavior:"smooth"});return;}if(part===8){if(Array.from({length:17},(_,i)=>i).some(i=>!(answers[i]||"").trim())){alert("Please complete all 17 blanks.");return;}$("score").textContent="Essay: teacher grading pending / 25";window.scrollTo({top:0,behavior:"smooth"});return;}if(part===7){if([0,1].some(i=>!(answers[i]||"").trim())){alert("Please complete both responses.");return;}$("score").textContent="Written responses: teacher grading pending / 4";window.scrollTo({top:0,behavior:"smooth"});return;}if(part===6){$("score").textContent="Oral presentation: teacher grading pending / 10";window.scrollTo({top:0,behavior:"smooth"});return;}if(part===3){if(Object.keys(answers).length!==8||writing4.some(x=>!x.trim())){alert("Please complete all matching answers and both sentences.");return;}let n=key.filter((a,i)=>answers[i]===a).length;$("score").textContent="Score: "+n+" / 8 · writing pending / 4";window.scrollTo({top:0,behavior:"smooth"});return;}if(Object.keys(answers).length<data.qs.length){alert('Please answer all '+data.qs.length+' questions first.');return}if(part===1&&!written.trim()){alert('Please answer question 11 first.');return}if(part===4&&!writing5.trim()){alert("Please answer question 9 first.");return;}let n=key.filter((a,i)=>answers[i]===a).length;$('score').textContent='Score: '+n+' / '+data.qs.length+((part===1||part===4)?' · written response pending / 4':'');window.scrollTo({top:0,behavior:'smooth'})}const titles=['餐桌礼仪','中国网红主播','对牛弹琴','音乐的好处','周杰伦','王羲之学书法','我设计的乐器','乐器和歌曲','最喜欢的 YouTuber','Extra Credit'];titles.forEach((t,i)=>{let b=document.createElement('button');b.textContent=(i+1)+'. '+t;b.disabled=false;if(!i)b.className='primary';b.onclick=()=>switchPart(i);$('nav').append(b)});$('name').oninput=save;$('py').onchange=render;$('all').onclick=()=>speak(data.paras.join('。'));$('stop').onclick=()=>window.speechSynthesis?.cancel();$('bottom').onclick=check;function clearScore(){if(part===9){$("score").textContent="Extra credit: — / 5";return;}if(part===8){$("score").textContent="Score: — / 25";return;}if(part===7){$("score").textContent="Score: — / 4";return;}if(part===6){$("score").textContent="Score: — / 10";return;}$('score').textContent='Score: — / '+((part===3||part===4)?12:part===1?14:data.qs.length)}const prompt='你觉得李子柒的视频为什么能让世界各地的人了解中国文化？请用两句话回答，并举出课文中的一个例子。';$('prompt').append(audio(prompt),text(prompt));$('written').value=written;$('written').oninput=()=>{written=$('written').value;save();update();clearScore()};function switchPart(i){window.speechSynthesis?.cancel();part=i;data=parts[i];key=keys[i];answers=banks[i];document.querySelector('section h2').textContent=['Part 1. 餐桌礼仪 （共 10 分）','Part 2. 《中国网红主播》阅读理解 （共 14 分）','Part 3. 《对牛弹琴》阅读理解 （共 8 分）','Part 4. 音乐的好处｜配对题（共 12 分）','Part 5. 周杰伦：用音乐表达故事（共 12 分）','Part 6. 王羲之学书法（共 9 分）','Part 7. 口头报告——我设计的乐器（共 10 分）','Part 8. 乐器和歌曲介绍 · Instrument and Song（共 4 分）','Part 9. 最喜欢的 YouTuber（共 25 分）','Part 10. Extra Credit 加分题（共 5 分）'][i];$('open').hidden=i!==1;$('open5').hidden=i!==4;$('match4').hidden=i!==3;$('oral7').hidden=i!==6;$('write8').hidden=i!==7;$('write9').hidden=i!==8;$('extra10').hidden=i!==9;$('questions').hidden=i===3||i===6||i===7||i===8||i===9;$('questions').style.fontFamily=i===5?'Arial,sans-serif':'';$('questions').style.fontSize=i===5?'18px':'';$('questionSection').querySelector('p').textContent=i===5?'Choose the best answer.':'请根据短文内容，圈出最合适的答案。';$('questionSection').querySelector('h2').hidden=i===3||i===6||i===7||i===8||i===9;$('questionSection').querySelector('p').hidden=i===3||i===6||i===7||i===8||i===9;$('all').hidden=i===3||i===6||i===7||i===8||i===9;$('passage').hidden=i===3||i===6||i===7||i===8||i===9;Array.from($('nav').children).forEach((b,j)=>b.classList.toggle('primary',j===i));clearScore();render();window.scrollTo({top:0,behavior:'smooth'})}const terms4=['放松身心（fàng sōng shēn xīn）','表达感情（biǎo dá gǎn qíng）','引起共鸣（yǐn qǐ gòng míng）','集中注意力（jí zhōng zhù yì lì）','增强记忆力（zēng qiáng jì yì lì）','传承文化（chuán chéng wén huà）','了解历史（liǎo jiě lì shǐ）','增进友谊（zēng jìn yǒu yì）'];const defs4=['用歌声告诉别人自己是开心还是难过。','专心做一件事，不容易分心。','听了音乐，没那么紧张，心情也变好了。','听到一首歌，觉得它唱出了自己的心情。','从老歌里知道以前的人怎么生活。','更容易记住学过的东西。','和朋友一起唱歌，让彼此更亲近。','把传统的歌曲教给下一代，让他们也会唱。'];function render4(){const root=$('match4');root.replaceChildren();const title=document.createElement('h2');title.textContent='一、配对题（8 分）';root.append(title);for(let g=0;g<2;g++){let grid=document.createElement('div');grid.className='matchgrid';let left=document.createElement('div'),right=document.createElement('div');left.innerHTML='<h3>词语和拼音</h3>';right.innerHTML='<h3>简单的意思</h3>';for(let i=g*4;i<g*4+4;i++){let row=document.createElement('div');row.className='matchrow';let sel=document.createElement('select');sel.setAttribute('aria-label','Question '+(i+1));sel.add(new Option('—',''));for(let j=g*4;j<g*4+4;j++)sel.add(new Option('ABCDEFGH'[j],j));sel.value=answers[i]??'';sel.onchange=()=>{if(sel.value==='')delete answers[i];else answers[i]=Number(sel.value);save();update();clearScore()};let word=document.createElement('span');word.className='cn';word.append((i+1)+'. ',text(terms4[i]));row.append(sel,word,audio(terms4[i]));left.append(row);let def=document.createElement('div');def.className='matchrow';let label=document.createElement('span');label.className='cn';label.append('ABCDEFGH'[i]+'. '+defs4[i]);def.append(label,audio(defs4[i]));right.append(def)}grid.append(left,right);root.append(grid)}let heading=document.createElement('h2');heading.textContent='二、写作题（4 分）';root.append(heading);let prompt=document.createElement('p');prompt.className='cn';let instruction='9. 音乐让你有什么感觉？ 从第 1–8 题中选两个词语，用「首先」和「另外」各写一句话。每句用一个你选的词语。每句 2 分。';prompt.append(audio(instruction),instruction);root.append(prompt);['首先，','另外，'].forEach((prefix,i)=>{let lab=document.createElement('label');lab.className='cn';lab.textContent=prefix;let area=document.createElement('textarea');area.className='response4';area.rows=2;area.value=writing4[i];area.oninput=()=>{writing4[i]=area.value;save();update();clearScore()};lab.append(area);root.append(lab)});let ex=document.createElement('p');ex.className='cn';let example='首先，听轻柔的音乐能让我放松身心，让我没那么紧张。另外，有些歌会引起共鸣，让我觉得有人懂我的心情。';ex.append('范例一 ',audio(example),example);root.append(ex);let note=document.createElement('p');note.className='muted';note.textContent='Writing: 4 points — teacher review required.';root.append(note);update()}const prompt5="9. 在《恭喜恭喜》《听妈妈的话》和《童年》这三首歌中，你最喜欢哪一首？请简单说说这首歌讲了什么，并给出两个你喜欢它的理由。";$("prompt5").append(audio(prompt5),text(prompt5));$("writing5").value=writing5;$("writing5").oninput=()=>{writing5=$("writing5").value;save();update();clearScore()};function render7(){const root=$('oral7');root.replaceChildren();const cn='参考 Caleb 的作业，设计一件自己的乐器。请带上你画的设计图，一边展示，一边介绍你的乐器长什么样、怎么演奏，以及它能发出什么样的声音。';const en='Oral Presentation — Your Musical Invention. Use Caleb’s homework as a starting point to design your own musical invention. Bring your drawing and use it to explain what your invention does.';for(const [t,c] of [[cn,'cn'],[en,'']]){let p=document.createElement('p');p.className=c;p.append(audio(t),t);root.append(p)}let h=document.createElement('h2');h.textContent='Presentation preparation / 口头报告准备（optional）';root.append(h);['我的乐器长什么样？ / What does it look like?','怎么演奏？ / How do you play it?','它能发出什么样的声音？ / What sounds does it make?'].forEach((t,i)=>{let label=document.createElement('label');label.style.display='block';label.style.margin='12px 0';label.append(audio(t.split(' / ')[0]),t);let a=document.createElement('textarea');a.className='response4';a.rows=2;a.value=answers['note'+i]||'';a.oninput=()=>{answers['note'+i]=a.value;save()};label.append(a);root.append(label)});let l=document.createElement('label');let c=document.createElement('input');c.type='checkbox';c.checked=!!answers.ready;c.onchange=()=>{answers.ready=c.checked;save();update()};l.append(c,' I have my drawing and am ready to present.');root.append(l);let p=document.createElement('p');p.className='muted';p.textContent='10 points — oral presentation graded by the teacher. Preparation notes are optional and saved in this browser.';root.append(p);update()}function render8(){const root=$('write8');root.replaceChildren();const cn='我们在课堂上讨论过春节表演。你想介绍哪一种乐器和哪一首歌？你可以选一首适合春节的歌，也可以选一首关于爱的歌。请简单介绍你选的乐器和歌曲，并各写两个选择的理由。';const en='In class, we discussed Chinese New Year performances. What instrument and song would you like to introduce? Choose a Chinese New Year song or a love song. Briefly introduce both and give two reasons for each choice.';for(const [t,c] of [[cn,'cn'],[en,'']]){let p=document.createElement('p');p.className=c;p.append(audio(t),t);root.append(p)}['乐器介绍 / Instrument','歌曲介绍 / Song'].forEach((t,i)=>{let label=document.createElement('label');label.style.display='block';label.style.margin='18px 0';let heading=document.createElement('h3');heading.append(audio(t.split(' / ')[0]),t);let hint=document.createElement('p');hint.className='muted';hint.textContent='简单介绍，并写出两个选择的理由。 / Briefly introduce your choice and give two reasons.';let a=document.createElement('textarea');a.className='response4';a.rows=4;a.value=answers[i]||'';a.setAttribute('aria-label',t);a.oninput=()=>{answers[i]=a.value;save();update();clearScore()};label.append(heading,hint,a);root.append(label)});let p=document.createElement('p');p.className='muted';p.textContent='4 points — teacher review required. Responses are saved in this browser.';root.append(p);update()}const essay9=[["我最喜欢的 YouTuber 是", "。他／她常常拍", "的影片。我喜欢他／她，因为", "。"], ["我最喜欢的一部影片是", "。这部影片里，", "。我看的时候觉得很", "，因为", "。我从影片里学到了", "。"], ["如果我可以和他／她一起拍影片，我想拍", "，因为", "。"], ["我的同学", "最喜欢的 YouTuber 是", "。他们的影片都", "。"], ["不一样的是，我喜欢的 YouTuber 是", "，同学喜欢的 YouTuber 是", "。"], ["我会推荐", "给朋友，因为", "。"]];function render9(){const root=$('write9');root.replaceChildren();let intro=document.createElement('p');intro.className='muted';intro.textContent='Complete the original essay template. Your answers are saved in this browser.';root.append(intro);let index=0;essay9.forEach((segments,g)=>{let p=document.createElement('p');p.className='cn essay9';p.append(audio(segments.join('，')));segments.forEach((chunk,j)=>{p.append(chunk);if(j===segments.length-1)return;let i=index++;let a=document.createElement('textarea');a.className='blank9';a.rows=1;a.value=answers[i]||'';a.placeholder='填写';a.setAttribute('aria-label','Essay blank '+(i+1));function resize(){a.style.height='auto';a.style.height=Math.max(42,a.scrollHeight)+'px'}a.oninput=()=>{answers[i]=a.value;resize();save();update();clearScore()};p.append(a);requestAnimationFrame(resize)});root.append(p);if(g===1){let note=document.createElement('p');note.className='muted';note.textContent='歌曲 Song, 视频 Video, 画作 Painting';root.append(note)}});let note=document.createElement('p');note.className='muted';note.textContent='25 points — teacher review required.';root.append(note);update()}
-function render10(){const root=$('extra10');root.replaceChildren();const cn='选两项（歌曲、视频、画作）。简单介绍每一项，写一些你喜欢或不喜欢，并各给两个具体理由。可用汉字、拼音或英文作答。';const en='Choose two items (Song, Video, Painting). Briefly describe each one, write whether you liked or disliked it, and give two specific reasons for each. You may answer in Chinese characters, pinyin, or English.';for(const [t,c] of [[cn,'cn'],[en,'']]){let p=document.createElement('p');p.className=c;p.append(audio(t),t);root.append(p)}const choices=['歌曲 / Song','视频 / Video','画作 / Painting'];let selects=[];function refresh(){selects.forEach((sel,i)=>Array.from(sel.options).forEach(o=>{o.disabled=!!o.value&&o.value===answers['choice'+(1-i)]}))}for(let i=0;i<2;i++){let block=document.createElement('div');block.className='q';let h=document.createElement('h3');h.textContent='第 '+(i+1)+' 项 / Item '+(i+1);let sel=document.createElement('select');sel.style.cssText='padding:10px;border:1px solid #b8c8dc;border-radius:8px;font-size:16px;margin-bottom:12px;max-width:100%';sel.setAttribute('aria-label','Choose item '+(i+1));sel.add(new Option('请选择 / Choose an item',''));choices.forEach(c=>sel.add(new Option(c,c)));sel.value=answers['choice'+i]||'';selects.push(sel);sel.onchange=()=>{answers['choice'+i]=sel.value;refresh();save();update();clearScore()};let hint=document.createElement('p');hint.className='muted';hint.textContent='简单介绍 + 喜欢或不喜欢 + 两个具体理由 / Description + liked or disliked + two specific reasons';let a=document.createElement('textarea');a.className='response4';a.rows=5;a.value=answers['response'+i]||'';a.setAttribute('aria-label','Response for item '+(i+1));a.oninput=()=>{answers['response'+i]=a.value;save();update();clearScore()};block.append(h,sel,hint,a);root.append(block)}refresh();let note=document.createElement('p');note.className='muted';note.textContent='Extra credit: 5 points — teacher review required. Responses are saved in this browser.';root.append(note);update()}
-render();
-const submissionData=parts;
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026–2027 Pre-AP Final Interactive Test</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f9;color:#203047;font:16px/1.55 Arial,sans-serif}
+main{width:min(100%,1020px);margin:auto;padding:clamp(10px,3vw,26px)}
+header,section{background:#fff;border:1px solid #d8e1ed;border-radius:14px;padding:clamp(15px,3vw,24px);margin-bottom:16px}
+h1,h2,h3,p{margin:0 0 12px}
+h1{font-size:clamp(21px,4vw,28px)}
+h2{font-size:clamp(20px,3vw,25px)}
+h3{font-size:19px}
+button,input,select,textarea{font:inherit}
+button,select,input[type=text],textarea{border:1px solid #879db8;border-radius:7px;padding:7px 10px;background:white;color:#203047}
+button{font-weight:600;color:#214a74;cursor:pointer}
+button:disabled{cursor:default;opacity:.55}
+button.primary,button[aria-pressed=true]{background:#24578b;color:white;border-color:#24578b}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #488cbd;outline-offset:2px}
+.row,nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+nav{margin-top:16px;gap:6px}
+nav button{padding:6px 11px}
+.cn{font-family:KaiTi,STKaiti,"Kaiti SC","Noto Serif CJK SC",serif;font-size:clamp(20px,3vw,23px);line-height:1.95}
+.en{font-size:17px;line-height:1.65}
+ruby rt{font:12px Arial,sans-serif;color:#456280}
+.audio{font:600 13px/1.2 Arial,sans-serif;padding:5px 8px;white-space:nowrap;align-self:start;margin-top:5px}
+.audio.playing{background:#d9eaff}
+.listen{display:flex;gap:9px;align-items:baseline;margin:3px 0}
+.passage{padding:15px;background:#f6f9fd;border:1px solid #e0e9f4;border-radius:9px;margin:16px 0}
+.passage .listen+.listen{margin-top:4px}
+.passage .paragraph+.paragraph{margin-top:14px}
+fieldset{margin:14px 0 0;padding:12px 0;border:0;border-top:1px solid #dce5ef;min-width:0}
+legend{padding:0 5px 0 0;max-width:100%}
+.option{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:8px;padding:3px 8px;border-radius:7px}
+.option:has(input:checked){background:#e7f0fc}
+.option label{cursor:pointer}
+.option input{accent-color:#24578b}
+.writing{margin-top:20px}
+textarea{display:block;width:100%;min-height:90px;resize:vertical;margin:5px 0 14px}
+.essay{line-height:2.45;margin:.6em 0}
+.essay input{font-family:inherit;font-size:.9em;width:min(100%,14em);padding:.11em .45em;vertical-align:baseline;margin:.16em .22em;background:#fbfdff}
+.match-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:15px;margin:12px 0}
+.match-row{display:flex;align-items:baseline;gap:7px;border-bottom:1px solid #e6ecf3;padding:6px 0;min-width:0}
+.match-row .listen{margin:0}
+select{min-width:3.5em}
+.status{color:#465f78;font-size:14px;margin-top:8px}
+.status:empty{display:none}
+footer{margin-top:20px}
+dialog{width:min(92vw,460px);border:1px solid #d8e1ed;border-radius:14px;padding:24px;color:#203047;background:#fff;box-shadow:0 14px 50px #20304733}
+dialog::backdrop{background:#20304799}
+dialog .row{justify-content:flex-end;margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:620px){.match-grid{grid-template-columns:1fr}.audio{font-size:12px}.option{padding-inline:4px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>2026–2027 普慕纳中文学校秋季考试 · Pre‑AP</h1>
+<p>December 12, 2026</p>
+<div class="row">
+<label for="student-name">Student name / 姓名</label>
+<input id="student-name" type="text" autocomplete="name" maxlength="120">
+<button class="primary" type="button" id="submit">Submit Test / 提交</button>
+</div>
+<div id="submission-status" class="status" role="status"></div>
+<nav id="parts" aria-label="Test sections"></nav>
+</header>
+<section id="exam" aria-labelledby="heading">
+<h2 id="heading" tabindex="-1"></h2>
+<div class="row">
+<button type="button" id="play-passage">🔊 Read passage</button>
+<button type="button" id="stop">Stop audio</button>
+<label for="speed">Speed</label>
+<select id="speed"><option value="0.85">Slow</option><option value="1">Normal</option></select>
+</div>
+<div id="audio-status" class="status" role="status"></div>
+<div id="section-body"></div>
+<footer class="row">
+<button id="previous" type="button">Previous part</button>
+<button id="next" type="button">Next part</button>
+</footer>
+</section>
+</main>
+<dialog id="submit-confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-description">
+  <h2 id="confirm-title">Submit your test? / 确认提交？</h2>
+  <p id="confirm-description">Your current answers will be sent to your teacher, including any unanswered questions.</p>
+  <p class="cn">你的答案将提交给老师，未完成的题目也会一并提交。</p>
+  <div class="row">
+    <button type="button" id="cancel-submit" autofocus>Cancel / 继续作答</button>
+    <button class="primary" type="button" id="confirm-submit">Confirm Submission / 确认提交</button>
+  </div>
+</dialog>
+<script>
+'use strict';
+const sections = [{"title": "Part 1. 餐桌礼仪", "num": 1, "points": 15, "passages": ["第一次到中国朋友家吃饭的同学，请注意下面的餐桌礼仪。我们要入乡随俗（rù xiāng suí sú），尊重（zūn zhòng）当地的用餐习惯。开始吃饭时，要让长辈（zhǎng bèi）先入座（rù zuò），小孩一般最后入座。大家按顺序入座，场面就会井然有序（jǐng rán yǒu xù）。", "吃饭时要细嚼慢咽（xì jiáo màn yàn），也不要一边吃饭一边看手机。如果嘴里有食物（shí wù），最好先吃完再说话。桌上的公筷（gōng kuài）是大家用来夹菜（jiā cài）的，一般不放到口里。如果有人给你夹菜，可以先说“谢谢”。筷子一定不能插在有食物的碗里。", "吃好以后，可以说“我吃饱了”。如果想离开餐桌（cān zhuō），要先告诉同桌的人，然后再离开。饮料可以自己选择，不一定要喝茶。"], "intro": "选择题：请根据短文内容，圈出最合适的答案。（共15分）", "questions": [["1. 第一次到中国朋友家吃饭，怎样做才算“入乡随俗（rù xiāng suí sú）”？", ["A. 请主人照自己的习惯做", "B. 尊重（zūn zhòng）当地的用餐习惯", "C. 只按自己的习惯吃饭"]], ["2. 吃饭时，应该让谁先入座（rù zuò）？", ["A. 长辈（zhǎng bèi）", "B. 小孩", "C. 最先到的人"]], ["3. 哪一种情况可以用“井然有序（jǐng rán yǒu xù）”来形容？", ["A. 大家抢着坐下", "B. 大家站着等，谁也不坐", "C. 大家按先后顺序（xiān hòu shùn xù）坐下"]], ["4. “细嚼慢咽（xì jiáo màn yàn）”是什么意思？", ["A. 大口吃，赶快吞下去", "B. 慢慢嚼，慢慢吞", "C. 一边嚼，一边说话"]], ["5. 根据短文，吃饭时不应该做什么？", ["A. 慢慢吃东西", "B. 用公筷（gōng kuài）夹菜（jiā cài）", "C. 一边吃饭一边看手机"]], ["6. 嘴里还有食物（shí wù）时，如果想说话，应该怎么做？", ["A. 先把食物吃完再说", "B. 马上开口说话", "C. 捂着嘴边吃边说"]], ["7. 桌上的公筷是用来做什么的？", ["A. 插在饭碗里", "B. 从公用的菜盘里夹菜", "C. 把食物送进自己嘴里"]], ["8. 别人给你夹菜时，你可以说什么？", ["A. “我吃饱了。”", "B. “请坐。”", "C. “谢谢。”"]], ["9. 如果你想离开餐桌（cān zhuō），应该先做什么？", ["A. 告诉同桌的人", "B. 把筷子插在碗里", "C. 拿出手机看一看"]], ["10. 在中国朋友家吃饭，一定要喝茶吗？", ["A. 一定要喝茶", "B. 不一定，喝什么可以自己选", "C. 只有小孩可以选别的饮料"]]]}, {"title": "Part 2. 《中国网红主播》阅读理解（共 15 分）", "num": 2, "points": 15, "passages": ["现在，很多年轻人喜欢看网红主播（wǎng hóng zhǔ bō）的视频。王老师请同学们以“中国网红主播”为话题做报告（bào gào）。刘月比较了几位网红主播，最后决定介绍李子柒。下面是她的报告。", "同学们好！今天我要介绍李子柒。她是我最喜欢的中国网红主播。她在 YouTube 上有很多粉丝。", "李子柒和奶奶住在四川的一个小山村里。她勤劳（qín láo）、善良，也很能干。她心灵手巧（xīn líng shǒu qiǎo），会做秋千（qiū qiān），也会做很多好吃的中国菜。", "她常常在乡村田园（tián yuán）里拍视频。那里的风景如诗如画（rú shī rú huà）。她穿着中国传统服装，给大家看她怎样做各种美食。世界各地的人可以通过她的视频（tōng guò tā de shì pín）了解中国的乡村生活。", "我很喜欢李子柒的视频。看了她的视频，我越来越爱中国文化了。"], "intro": "圈出每题最合适的答案。", "questions": [["1. 王老师让学生以什么为话题做报告？", ["A. 中国网红主播", "B. 中国传统节日", "C. 中国城市生活", "D. 中国传统美食"]], ["2. 刘月比较了一些网红主播后，决定介绍谁？", ["A. 王老师", "B. 李子柒", "C. 自己的奶奶", "D. 一位同学"]], ["3. 根据课文，李子柒在哪个平台上拥有很多粉丝？", ["A. 微信", "B. 微博", "C. YouTube", "D. 抖音"]], ["4. 李子柒跟谁生活在四川的小山村里？", ["A. 她的父母", "B. 她的朋友", "C. 她的老师", "D. 她的奶奶"]], ["5. 下面哪一组最符合课文对李子柒的描述？", ["A. 勤劳、善良、能干", "B. 勤劳、严肃、害羞", "C. 善良、安静、紧张", "D. 能干、骄傲、着急"]], ["6. 李子柒在视频中主要展示什么？", ["A. 城市里的现代建筑", "B. 传统服装和各种美食", "C. 学校里的学习活动", "D. 世界各地的旅行"]], ["7. 李子柒做视频的主要场景是什么？", ["A. 城市的高楼大厦", "B. 现代的购物中心", "C. 美丽的乡村田园", "D. 学校的中文教室"]], ["8. 李子柒的视频对刘月有什么影响？", ["A. 让她想搬到城市", "B. 让她对传统文化失去兴趣", "C. 让她只关注粉丝的数量", "D. 让她越来越爱中国文化"]], ["9. 哪一项最能看出李子柒“心灵手巧”？", ["A. 她和奶奶住在一起", "B. 她会做秋千，也会做很多好吃的菜", "C. 她住在四川的小山村里", "D. 她在 YouTube 上有很多粉丝"]], ["10. 文中用“如诗如画”来形容什么？", ["A. 李子柒做的美食", "B. 李子柒穿的衣服", "C. 小山村的美丽风景", "D. 刘月的课堂报告"]]]}, {"title": "Part 3. 音乐的好处｜配对题（共 16分）", "num": 3, "points": 16, "matches": [["1.（　　）放松身心（fàng sōng shēn xīn）", "A. 用歌声告诉别人自己是开心还是难过。", ["开心", "难过"], "放松"], ["2.（　　）表达感情（biǎo dá gǎn qíng）", "B. 专心做一件事，不容易分心。", ["专心做一件事"], "感情"], ["3.（　　）引起共鸣（yǐn qǐ gòng míng）", "C. 听了音乐，没那么紧张，心情也变好了。", ["没那么紧张"], "共鸣"], ["4.（　　）集中注意力（jí zhōng zhù yì lì）", "D. 听到一首歌，觉得它唱出了自己的心情。", ["唱出了自己的心情"], "注意力"], ["5.（　　）增强记忆力（zēng qiáng jì yì lì）", "E. 听讲述历史故事的歌曲，可以知道以前发生过什么。", ["历史"], "记忆"], ["6.（　　）传承文化（chuán chéng wén huà）", "F. 更容易记住学过的东西。", ["记住学过的东西"], "文化"], ["7.（　　）了解历史（liǎo jiě lì shǐ）", "G. 和朋友一起唱歌，让彼此更亲近。", ["让彼此更亲近"], "历史"], ["8.（　　）增进友谊（zēng jìn yǒu yì）", "H. 教下一代唱老歌，让传统文化传下去。", ["文化"], "友谊"]], "writing": ["二、写作题 (4分)", "9. 音乐让你有什么感觉？ 从第 1–8 题中选两个词语，用「首先」和「另外」各写一句话。每句用一个你选的词语。每句 2 分。"], "example": ["范例一", "首先，听轻柔的音乐能让我放松身心，让我没那么紧张。另外，有些歌会引起共鸣，让我觉得有人懂我的心情。"]}, {"title": "Part 4. 周杰伦：用音乐表达故事（共 16 分）", "num": 4, "points": 16, "passages": ["周杰伦是台湾有名的歌手和音乐人。他从小学习钢琴，后来成为歌手，让更多人听到他的作品。他有些歌节奏很快，让人想跟着唱。和朋友一起唱这些歌，也能让彼此更亲近。 他常常把中国传统音乐和现代音乐放在一起，创造出特别的声音。《青花瓷》让人想到美丽的瓷器，《稻香》鼓励大家珍惜生活中的快乐。周杰伦也用歌声表达对家人的爱。《听妈妈的话》就提醒大家关心妈妈，感谢妈妈的爱。"], "intro": "一、选择题 圈出每题最合适的答案。（12分）", "questions": [["1. 周杰伦是哪里有名的歌手和音乐人？", ["A. 台湾", "B. 北京", "C. 上海", "D. 美国"]], ["2. 周杰伦从小学习什么乐器？", ["A. 小提琴", "B. 钢琴", "C. 吉他", "D. 二胡"]], ["3. 周杰伦后来做了什么，让更多人听到他的作品？", ["A. 成为画家", "B. 成为老师", "C. 成为歌手", "D. 成为运动员"]], ["4. 周杰伦有的歌曲节奏很快，会让人怎么样？", ["A. 想睡觉", "B. 想跟着唱", "C. 觉得害怕", "D. 不想听音乐"]], ["5. 周杰伦怎样创造出特别的声音？", ["A. 只唱外国歌曲", "B. 只用一种乐器", "C. 把中国传统音乐和现代音乐放在一起", "D. 完全不使用旋律"]], ["6. 《青花瓷》让人想到什么？", ["A. 美丽的瓷器", "B. 快乐的运动", "C. 海边的风景", "D. 学校的教室"]], ["7. 《稻香》鼓励人们做什么？", ["A. 天天练习钢琴", "B. 珍惜生活中的快乐", "C. 学习制作瓷器", "D. 去很多地方旅行"]], ["8. 《听妈妈的话》主要提醒大家什么？", ["A. 学习一种新乐器", "B. 写更多歌曲", "C. 关心妈妈并感谢妈妈的爱", "D. 每天听很快的音乐"]]], "writing": ["二、简答题 请用完整的句子回答。（4分）", "9. 在《恭喜恭喜》《听妈妈的话》和《童年》这三首歌中，你最喜欢哪一首？请简单说说这首歌讲了什么，并给出两个你喜欢它的理由。", "Which of these three songs is your favorite: “Kong Si Kong Si,” “Listen to Mom,” or “Childhood”? Briefly describe what the song is about and give two reasons why you like it."]}, {"title": "Part 5. 王羲之学书法 （共9分）", "num": 5, "points": 9, "passages": ["王（wáng）羲（xī）之（zhī）从小就喜欢用毛笔写字。他每天练完字，就去水池边洗毛笔。过了很多年，墨汁把池水染黑了。大家就叫它“墨（mò）池（chí）” 。王羲之的字越写越好。他还是天天练，也常常试试新的写法。", "有一天，他沉（chén）浸（jìn）在练字中，连午饭都忘了。他一边看着纸上的字，一边拿馒头蘸（zhàn）着（zhe）吃。妈妈走进来，看见他的嘴黑黑的。原来，他把墨汁当成了蒜（suàn）泥（ní）！ 妈妈问：“你已经写得很好了，为什么还要练？”他说：“只学别人，写不出自己的样子。我想试试自己的写法。”", "王羲之练了很多年，也试了很多种写法。后来，他的字有了自己的样子，他也成了一位有名的书法家。"], "questions": [["1. What is the story mostly about?", ["(A) Wang Xizhi liked to eat steamed buns.", "(B) Wang Xizhi practiced hard and found his own way to write.", "(C) Wang Xizhi liked to play by the pool.", "(D) Wang Xizhi learned from many teachers."]], ["2. Why did people call the pool “墨池”?", ["(A) Wang Xizhi wrote words beside it.", "(B) Children played in it.", "(C) Ink from his brush made the water black.", "(D) People filled it with clean water."]], ["3. What does “沉浸” mean in paragraph 2?", ["(A) To be so focused that you forget other things", "(B) To finish something very fast", "(C) To feel scared", "(D) To want to stop"]], ["4. Why did Wang Xizhi keep practicing?", ["(A) He wanted to copy other people’s writing.", "(B) He wanted a new brush.", "(C) He wanted to write faster.", "(D) He wanted to find his own way to write."]], ["5. What can we learn from the story?", ["(A) Keep practicing and try new ways to get better.", "(B) Use a new brush every day.", "(C) Stop practicing once you do well.", "(D) Learn one way and use it every time."]], ["6. What did Wang Xizhi think was garlic paste?", ["(A) Water", "(B) A piece of steamed bun", "(C) Ink", "(D) Soy sauce"]], ["7. What did Wang Xizhi do after practicing each day?", ["A. He washed his brush by the pool.", "B. He went home to eat lunch.", "C. He bought a new brush.", "D. He showed his writing to his mother."]], ["8. What did Wang Xizhi’s mother notice when she walked in?", ["A. His hands were wet.", "B. His brush was broken.", "C. His clothes were dirty.", "D. His mouth was black."]], ["9. What did Wang Xizhi become after years of practice?", ["A. A famous painter", "B. A famous calligrapher", "C. A famous cook", "D. A famous musician"]]]}, {"title": "Part 6. 口头报告——我设计的乐器（共 5 分）", "num": 6, "points": 5, "writing": ["参考 Caleb 的作业，设计一件自己的乐器。请带上你画的设计图，一边展示，一边介绍你的乐器长什么样、怎么演奏，以及它能发出什么样的声音。", "Oral Presentation — Your Musical Invention\nUse Caleb’s homework as a starting point to design your own musical invention. Bring your drawing and use it to explain what your invention does."]}, {"title": "Part 7. 乐器和歌曲介绍 · Instrument and Song (共4分)", "num": 7, "points": 4, "writing": ["我们在课堂上讨论过春节表演。你想介绍哪一种乐器和哪一首歌？你可以选一首适合春节的歌，也可以选一首关于爱的歌。请简单介绍你选的乐器和歌曲，并各写两个选择的理由。", "In class, we discussed Chinese New Year performances. What instrument and song would you like to introduce? Choose a Chinese New Year song or a love song. Briefly introduce both and give two reasons for each choice. You may write in English."]}, {"title": "Part 8. 最喜欢的 YouTuber (共 20分)", "num": 8, "points": 20, "essay": ["我最喜欢的 YouTuber 是＿＿＿＿＿＿＿＿。他／她常常拍＿＿＿＿＿＿＿＿的影片。我喜欢他／她，因为_____________________________________。", "我最喜欢的一部影片是＿＿＿＿＿＿＿＿。这部影片里，＿＿＿＿＿＿＿＿。我看的时候觉得很＿＿＿＿＿＿＿＿，因为_______________________________。我从影片里学到了________________________________________________________。", "如果我可以和他／她一起拍影片，我想拍____________________________，因为______________________________________。", "我的同学＿＿＿＿＿＿最喜欢的 YouTuber 是＿＿＿＿＿＿。他们的影片都＿＿＿＿＿＿＿。", "不一样的是，我喜欢的 YouTuber 是＿＿＿＿＿＿＿，同学喜欢的 YouTuber 是＿＿＿＿＿＿。", "我会推荐＿＿＿＿＿＿＿＿给朋友，因为___________________________________＿＿＿＿＿。"]}, {"title": "Part 9. Extra Credit 加分题（可用汉字、拼音或英文作答）（共5分）", "num": 9, "points": 5, "writing": ["选两项 （歌曲, 视频, 画作）。简单介绍每一项，写一些你喜欢或不喜欢，并各给两个具体理由。", "Choose two items (Song, Video, Painting. Briefly describe each one, write whether you liked or disliked it, and give two specific reasons for each.  You may answer in Chinese characters, pinyin, or English."]}];
+const answerKeys = {"1": "BACBCABCAB", "2": "ABCDABCDBC", "3": "CADBFHEG", "4": "ABCBCABC", "5": "BCADACADB"};
+const storeKey = 'pvcs-preap-final-2026-2027-word-v1';
+const letters = 'ABCDEFGH';
+const fields = ['359354765','814696726','130139712','1393175','1565507108',
+  '319887422','1185713746','712873246','1500013165'];
+const formEndpoint = 'https://docs.google.com/forms/d/e/1FAIpQLSfAo7JyaYeEzBSbPs5vBAOV9oui5lltssbpjVPRvsj89FoGiw/formResponse';
+const $ = id => document.getElementById(id);
+const sectionBody = $('section-body');
+let index = 0;
+let state = {name:'', answers:{}};
+try {
+  const saved = JSON.parse(localStorage.getItem(storeKey));
+  if (saved?.answers && typeof saved.answers === 'object') {
+    state = saved;
+    // Keep extra-credit drafts saved before the section was renumbered.
+    if (state.answers[10]) {
+      state.answers[9] = {...state.answers[10], ...state.answers[9]};
+      delete state.answers[10];
+    }
+  }
+} catch {}
+$('student-name').value = state.name;
+function save() {
+  try { localStorage.setItem(storeKey, JSON.stringify(state)); } catch {}
+}
+$('student-name').oninput = event => { state.name = event.target.value; save(); };
+function element(tag, className='', content='') {
+  const node = document.createElement(tag);
+  node.className = className;
+  node.textContent = content;
+  return node;
+}
+const chinese = /[\u3400-\u9fff]/;
+const annotation = /([\u3400-\u9fff]+)（([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüńňǹê\s]+)）/gi;
+function textMarkup(node, source, emphasis = []) {
+  function appendHighlighted(target, text) {
+    let cursor = 0;
+    for (const clue of emphasis) {
+      const start = text.indexOf(clue, cursor);
+      if (start === -1) continue;
+      target.append(text.slice(cursor, start), element('strong','',clue));
+      cursor = start + clue.length;
+    }
+    target.append(text.slice(cursor));
+  }
 
-const formBase='https://docs.google.com/forms/d/e/1FAIpQLSfAo7JyaYeEzBSbPs5vBAOV9oui5lltssbpjVPRvsj89FoGiw';
-const fieldIds=['359354765','814696726','130139712','1393175','1565507108','319887422','1185713746','712873246','1500013165','339880467'];
-function autoTotal(){return keys.slice(0,6).reduce((sum,k,p)=>sum+k.filter((a,i)=>banks[p][i]===a).length,0)}
-function refreshTotal(){$('totalAuto').textContent='Auto-graded: '+autoTotal()+' / 53 · 51 regular points + 5 extra credit pending teacher grading';}
-function responseFor(p){const b=banks[p];let lines=[];if(p<6){lines=keys[p].map((a,i)=>{const v=b[i];const choice=Number.isInteger(v)?'ABCDEFGH'[v]:'Unanswered';const detail=Number.isInteger(v)?(p===3?defs4[v]:datasetsForSubmission(p,i,v)):'';return (i+1)+'. '+choice+(detail?' — '+detail:'');});lines.unshift('Auto score: '+keys[p].filter((a,i)=>b[i]===a).length+' / '+keys[p].length);}
-if(p===1)lines.push('11. '+(written||'Unanswered'));if(p===3)lines.push('9. 首先，'+writing4[0]+'\n另外，'+writing4[1]);if(p===4)lines.push('9. '+(writing5||'Unanswered'));if(p===6)lines.push('Ready to present: '+(b.ready?'Yes':'No'),...['Appearance','How to play','Sound'].map((t,i)=>t+': '+(b['note'+i]||'')));if(p===7)lines.push('乐器介绍: '+(b[0]||''),'歌曲介绍: '+(b[1]||''));if(p===8){let n=0;lines=essay9.map(seg=>seg.map((t,i)=>t+(i<seg.length-1?(b[n++]||'［未填写］'):'')).join(''));}if(p===9)lines=[0,1].map(i=>'Item '+(i+1)+': '+(b['choice'+i]||'Not selected')+'\n'+(b['response'+i]||''));return lines.join('\n');}
-function datasetsForSubmission(p,i,v){return submissionData[p]?.qs[i]?.[v+1]||'';}
-function formPayload(){const f=new URLSearchParams();f.set('entry.90557580',$('name').value.trim());f.set('entry.1597052327','Pre AP');f.set('entry.176698032',autoTotal()+'/53 (auto-graded only; final score pending)');fieldIds.forEach((id,p)=>f.set('entry.'+id,responseFor(p)));return f;}
-function missingParts(){let m=[];for(let p=0;p<6;p++)if(keys[p].some((_,i)=>!Number.isInteger(banks[p][i]))||(p===1&&!written.trim())||(p===3&&writing4.some(t=>!t.trim()))||(p===4&&!writing5.trim()))m.push(p+1);if([0,1].some(i=>!(banks[7][i]||'').trim()))m.push(8);if(Array.from({length:17},(_,i)=>i).some(i=>!(banks[8][i]||'').trim()))m.push(9);return m;}
-function validateSubmit(){if(!$('name').value.trim()){alert('Please enter your student name.');$('name').focus();return false;}let m=missingParts();if(m.length){alert('Please finish Parts '+m.join(', ')+' before submitting.');switchPart(m[0]-1);return false;}const b=banks[9];if(Object.values(b).some(Boolean)&&([0,1].some(i=>!b['choice'+i]||!(b['response'+i]||'').trim())||b.choice0===b.choice1)){alert('Complete both extra credit items or reset Part 10 to skip it.');switchPart(9);return false;}return true;}
-$('submitTest').onclick=async()=>{if(!validateSubmit()||!confirm('Submit your entire Pre-AP test to the teacher?'))return;save();const btn=$('submitTest');btn.disabled=true;$('status').textContent='Sending responses…';try{await fetch(formBase+'/formResponse',{method:'POST',mode:'no-cors',body:formPayload()});$('status').textContent='Submission request sent. Google Forms does not provide confirmation to this page. Ask your teacher to verify receipt before submitting again.';}catch(e){$('status').textContent='Automatic submission could not be sent. Check your internet connection and try Submit entire test again.';btn.disabled=false;}};
-const originalSave=save;save=function(){originalSave();refreshTotal()};refreshTotal();
-
-</script></html>
+  let offset = 0;
+  for (const match of source.matchAll(annotation)) {
+    const length = match[2].trim().split(/\s+/).length;
+    appendHighlighted(node, source.slice(offset, match.index) + match[1].slice(0, -length));
+    const ruby = element('ruby');
+    appendHighlighted(ruby, match[1].slice(-length));
+    ruby.append(element('rt', '', match[2]));
+    node.append(ruby);
+    offset = match.index + match[0].length;
+  }
+  appendHighlighted(node, source.slice(offset));
+}
+function plainSpeech(source) {
+  return source.replace(annotation, '$1').replace(/[_＿]{2,}/g, '，')
+    .replace(/^\s*\d+[.．]\s*/, '').replace(/[ \t]+/g, ' ').trim();
+}
+const synth = window.speechSynthesis;
+let audioRun = 0;
+let activeButton;
+function stopAudio() {
+  audioRun++;
+  if (synth) synth.cancel();
+  if (activeButton) activeButton.classList.remove('playing');
+  activeButton = null;
+  $('audio-status').textContent = '';
+}
+function playAudio(sources, button) {
+  const same = activeButton === button;
+  stopAudio();
+  if (same) return;
+  if (!synth || !window.SpeechSynthesisUtterance) {
+    $('audio-status').textContent = 'Audio needs a browser with text-to-speech support.';
+    return;
+  }
+  const run = audioRun;
+  activeButton = button;
+  button.classList.add('playing');
+  const queue = sources.map(plainSpeech).filter(Boolean);
+  function next() {
+    if (run !== audioRun) return;
+    if (!queue.length) { stopAudio(); return; }
+    const text = queue.shift();
+    const isChinese = chinese.test(text) && !/^[A-Za-z]{2,}\s/.test(text);
+    const lang = isChinese ? 'zh-CN' : 'en-US';
+    const utterance = new SpeechSynthesisUtterance(text);
+    const voices = synth.getVoices();
+    const voice = voices.find(voice => voice.lang.toLowerCase() === lang.toLowerCase()) ??
+      voices.find(voice => voice.lang.toLowerCase().startsWith(lang.slice(0,2)));
+    if (isChinese && !voice && voices.length) {
+      stopAudio();
+      $('audio-status').textContent = 'Install or enable a Mandarin text-to-speech voice on this device.';
+      return;
+    }
+    utterance.lang = lang;
+    utterance.rate = Number($('speed').value);
+    if (voice) utterance.voice = voice;
+    utterance.onend = () => setTimeout(next, 80);
+    utterance.onerror = () => {
+      if (run !== audioRun) return;
+      stopAudio();
+      $('audio-status').textContent = 'Audio could not play. Check the Mandarin or English voice settings on this device.';
+    };
+    synth.speak(utterance);
+  }
+  next();
+}
+$('stop').onclick = stopAudio;
+function audioButton(source) {
+  const button = element('button','audio','🔊');
+  button.type = 'button';
+  button.setAttribute('aria-label', 'Listen / 朗读');
+  button.title = 'Listen / 朗读';
+  button.onclick = () => playAudio([source], button);
+  return button;
+}
+function listenLine(source, emphasis = []) {
+  const line = element('div','listen');
+  const text = element('span',chinese.test(source) ? 'cn' : 'en');
+  textMarkup(text, source, emphasis);
+  line.append(audioButton(source),text);
+  return line;
+}
+function write(part, key, value) {
+  (state.answers[part] ??= {})[key] = value;
+  save();
+}
+function value(part,key) { return state.answers[part]?.[key] ?? ''; }
+function written(parent,part,key,label) {
+  const id = 'response-' + part + '-' + key;
+  const caption = element('label','en',label);
+  caption.htmlFor = id;
+  const box = element('textarea','cn');
+  box.id = id;
+  box.value = value(part,key);
+  box.oninput = () => write(part,key,box.value);
+  parent.append(caption,box);
+}
+function sentences(source) {
+  return (source.match(/[^。！？]+[。！？]*[”’」]?/g) ?? [source]).map(s=>s.trim()).filter(Boolean);
+}
+function renderQuestions(section) {
+  if (section.intro) sectionBody.append(listenLine(section.intro));
+  section.questions.forEach(([prompt,options],i) => {
+    const question = element('fieldset');
+    const legend = element('legend');
+    legend.append(listenLine(prompt));
+    question.append(legend);
+    const key = 'q' + (i+1);
+    options.forEach((option,j) => {
+      const row = element('div','option');
+      const radio = element('input');
+      radio.type = 'radio';
+      radio.name = 'part' + section.num + '-' + key;
+      radio.id = radio.name + '-' + j;
+      radio.value = letters[j];
+      radio.checked = value(section.num,key) === radio.value;
+      radio.onchange = () => write(section.num,key,radio.value);
+      const label = element('label',chinese.test(option) ? 'cn' : 'en');
+      label.htmlFor = radio.id;
+      textMarkup(label,option);
+      row.append(radio,label,audioButton(option));
+      question.append(row);
+    });
+    sectionBody.append(question);
+  });
+}
+function renderMatching(section) {
+  const selectors = [];
+  function syncMatching() {
+    const used = new Set(selectors.map(select => select.value).filter(Boolean));
+    selectors.forEach(select => Array.from(select.options).forEach(option => {
+      option.disabled = !!option.value && option.value !== select.value && used.has(option.value);
+    }));
+  }
+  for (let group=0;group<2;group++) {
+    const grid = element('div','match-grid');
+    const words = element('div');
+    const meanings = element('div');
+    words.append(element('h3','','词语和拼音'));
+    meanings.append(element('h3','','简单的意思'));
+    section.matches.slice(group*4,group*4+4).forEach(([term,meaning,clues,keyword],j) => {
+      const number = group*4+j+1;
+      const key = 'q' + number;
+      const row = element('div','match-row');
+      const select = element('select');
+      select.setAttribute('aria-label','第 ' + number + ' 题配对答案');
+      ['',...letters.slice(group*4,group*4+4)].forEach(letter => {
+        const option = element('option','',letter || '—');
+        option.value = letter;
+        select.append(option);
+      });
+      select.value = value(section.num,key);
+      select.onchange = () => { write(section.num,key,select.value); syncMatching(); };
+      selectors.push(select);
+      row.append(select,listenLine(term.replace(/（[　 ]+）/,''),[keyword]));
+      words.append(row);
+      meanings.append(listenLine(meaning,clues));
+    });
+    grid.append(words,meanings);
+    sectionBody.append(grid);
+  }
+  syncMatching();
+}
+function renderWriting(section) {
+  const block = element('div','writing');
+  section.writing.forEach(chunk => chunk.split('\n').filter(Boolean).forEach(line => block.append(listenLine(line))));
+  if (section.num === 3) {
+    written(block,3,'first','首先，');
+    written(block,3,'also','另外，');
+    section.example.forEach(line => block.append(listenLine(line)));
+  }
+  if (section.num === 4) written(block,4,'song','第 9 题答案');
+  if (section.num === 7) written(block,7,'response','乐器和歌曲介绍 / Your response');
+  if (section.num === 9) {
+    written(block,9,'item1','第一项 / First item (optional)');
+    written(block,9,'item2','第二项 / Second item (optional)');
+  }
+  sectionBody.append(block);
+}
+function renderEssay(section) {
+  sectionBody.append(element('p','status','Type your answers directly in the blanks. 请直接在空格中输入答案。'));
+  let blank = 0;
+  section.essay.forEach(source => {
+    const line = element('div','listen essay');
+    const text = element('div','cn');
+    line.append(audioButton(source),text);
+    for (const segment of source.split(/([_＿]{2,})/)) {
+      if (!/^[_＿]{2,}$/.test(segment)) { text.append(segment); continue; }
+      const key = 'blank' + (++blank);
+      const input = element('input');
+      input.type = 'text';
+      input.setAttribute('aria-label','写作第 ' + blank + ' 空');
+      input.value = value(8,key);
+      input.onpaste = event => event.preventDefault();
+      input.ondrop = event => event.preventDefault();
+      input.onbeforeinput = event => {
+        if (event.inputType.startsWith('insertFromPaste') || event.inputType === 'insertFromDrop') {
+          event.preventDefault();
+        }
+      };
+      input.oninput = () => write(8,key,input.value);
+      text.append(input);
+    }
+    sectionBody.append(line);
+  });
+}
+const navButtons = sections.map((section,i) => {
+  const button = element('button','','Part ' + section.num);
+  button.type = 'button';
+  button.onclick = () => show(i);
+  $('parts').append(button);
+  return button;
+});
+function show(i, announce=true) {
+  index = i;
+  stopAudio();
+  const section = sections[i];
+  $('heading').textContent = section.title;
+  navButtons.forEach((button,n) => button.setAttribute('aria-pressed', String(n === i)));
+  sectionBody.replaceChildren();
+  $('play-passage').hidden = !section.passages;
+  $('previous').disabled = i === 0;
+  $('next').disabled = i === sections.length-1;
+  if (section.passages) {
+    const passage = element('div','passage');
+    section.passages.forEach(source => {
+      const paragraph = element('div','paragraph');
+      paragraph.append(...sentences(source).map(sentence => listenLine(sentence)));
+      passage.append(paragraph);
+    });
+    sectionBody.append(passage);
+    $('play-passage').onclick = () => playAudio(section.passages.flatMap(sentences), $('play-passage'));
+  }
+  if (section.questions) renderQuestions(section);
+  if (section.matches) renderMatching(section);
+  if (section.writing) renderWriting(section);
+  if (section.essay) renderEssay(section);
+  if (announce) $('heading').focus();
+}
+$('previous').onclick = () => show(index-1);
+$('next').onclick = () => show(index+1);
+const writtenResponseKeys = {3:['first','also'],4:['song'],7:['response'],9:['item1','item2']};
+const responseLabels = {first:'首先',also:'另外',song:'9',response:'乐器和歌曲',item1:'第一项',item2:'第二项'};
+function responseFor(section) {
+  const objective = section.questions ?? section.matches ?? [];
+  const lines = objective.map((item,i) => {
+    const choice = value(section.num,'q'+(i+1));
+    const selected = section.questions ? item[1][letters.indexOf(choice)] :
+      section.matches[letters.indexOf(choice)]?.[1];
+    return (i+1)+'. '+(choice ? (selected ?? choice) : '[Unanswered]');
+  });
+  if (section.num === 6) lines.push('Oral presentation graded separately by the teacher.');
+  if (section.num === 8) lines.push(...section.essay.map((line,i) => {
+    const indexBefore = section.essay.slice(0,i).join('').match(/[_＿]{2,}/g)?.length ?? 0;
+    let blank = indexBefore;
+    return line.replace(/[_＿]{2,}/g, () => value(8,'blank'+(++blank)).trim() || '[Unanswered]');
+  }));
+  const textKeys = writtenResponseKeys[section.num] ?? [];
+  textKeys.forEach(key => lines.push(responseLabels[key]+' '+(value(section.num,key).trim() || '[Unanswered]')));
+  return section.title+'\n'+lines.join('\n');
+}
+function objectiveScore() {
+  return Object.entries(answerKeys).reduce((sum,[part,key]) =>
+    sum + [...key].filter((letter,i)=>value(part,'q'+(i+1))===letter).length * (part==='5' ? 1 : 1.5), 0);
+}
+const confirmation = $('submit-confirmation');
+$('submit').onclick = () => {
+  const status = $('submission-status');
+  if (!state.name.trim()) {
+    status.textContent='Enter your name before submitting.';
+    $('student-name').focus();
+    return;
+  }
+  status.textContent = '';
+  confirmation.showModal();
+};
+$('cancel-submit').onclick = () => confirmation.close();
+$('confirm-submit').onclick = async () => {
+  if (!confirmation.open || $('submit').disabled) return;
+  confirmation.close();
+  const status = $('submission-status');
+  const score = objectiveScore();
+  const form = new URLSearchParams({
+    'entry.90557580': state.name.trim(),
+    'entry.1597052327': 'Pre AP',
+    'entry.176698032': score + '/63 auto-graded; final score out of 100 pending (37 teacher-graded points; up to 5 extra-credit points)'
+  });
+  sections.forEach(section => form.set('entry.'+fields[section.num-1], responseFor(section)));
+  const button = $('submit');
+  button.disabled = true;
+  status.textContent='Sending your test…';
+  try {
+    await fetch(formEndpoint,{method:'POST',mode:'no-cors',body:form});
+    status.textContent='Submission sent to Google Forms. Your teacher can verify receipt.';
+  } catch {
+    button.disabled=false;
+    status.textContent='The test could not be sent. Your answers are still on this device. Try again when connected.';
+  }
+};
+show(0,false);
+</script>
+</body>
+</html>
