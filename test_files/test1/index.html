@@ -64,6 +64,7 @@ dialog .row{justify-content:flex-end;margin-top:20px}
 <label for="student-name">Student name / 姓名</label>
 <input id="student-name" type="text" autocomplete="name" maxlength="120">
 <button class="primary" type="button" id="submit">Submit Test / 提交</button>
+<button type="button" id="clear-answers">Clear Answers / 清除答案</button>
 </div>
 <div id="submission-status" class="status" role="status"></div>
 <nav id="parts" aria-label="Test sections"></nav>
@@ -407,6 +408,20 @@ function objectiveScore() {
   return Object.entries(answerKeys).reduce((sum,[part,key]) =>
     sum + [...key].filter((letter,i)=>value(part,'q'+(i+1))===letter).length * (part==='5' ? 1 : 1.5), 0);
 }
+$('clear-answers').onclick = () => {
+  if (!window.confirm('Clear your name and ALL answers for this test? This cannot be undone.\n\n清除姓名和所有答案？此操作无法撤销。')) return;
+  state = {name:'', answers:{}};
+  $('student-name').value = '';
+  $('submit').disabled = false;
+  const status = $('submission-status');
+  try {
+    localStorage.removeItem(storeKey);
+    status.textContent = 'All answers cleared. / 所有答案已清除。';
+  } catch {
+    status.textContent = 'Answers cleared on this page, but saved browser data could not be removed.';
+  }
+  show(0);
+};
 const confirmation = $('submit-confirmation');
 $('submit').onclick = () => {
   const status = $('submission-status');
@@ -432,6 +447,7 @@ $('confirm-submit').onclick = async () => {
   sections.forEach(section => form.set('entry.'+fields[section.num-1], responseFor(section)));
   const button = $('submit');
   button.disabled = true;
+  $('clear-answers').disabled = true;
   status.textContent='Sending your test…';
   try {
     await fetch(formEndpoint,{method:'POST',mode:'no-cors',body:form});
@@ -439,6 +455,8 @@ $('confirm-submit').onclick = async () => {
   } catch {
     button.disabled=false;
     status.textContent='The test could not be sent. Your answers are still on this device. Try again when connected.';
+  } finally {
+    $('clear-answers').disabled = false;
   }
 };
 show(0,false);
